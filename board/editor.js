@@ -227,10 +227,12 @@ function recolour(row,l,k,label,none=false){
  function choose(replace=-1){
   if(busy)return;
   pending=replace;const choices=by('picks');choices.replaceChildren();
-  const order=['photos','cutouts','labels','press','art','identity','launch','kit','prints','facebook','maps','posters','templates','reports'];
-  const candidates=[...state.local,...order.flatMap(g=>collection.items.filter(a=>a.group===g&&a.kind!=='film'))];
+  const order=['photos','marks','cutouts','labels','press','art','identity','launch','kit','prints','facebook','maps','posters','templates','reports'];
+  const candidates=[...state.local,...order.flatMap(g=>collection.items.filter(a=>a.group===g&&a.kind!=='film'&&a.id!=='cut-club'))];
   for(const a of candidates){
-   const b=btn('',null,()=>{picker.close();insert(a,pending)},'artpick');
+   // The green paper belongs to the logo proof. Place the transparent cut on other designs.
+   const print=a.insertId?sourceFor(a.insertId):a;
+   const b=btn('',null,()=>{picker.close();insert(print,pending)},'artpick');
    const im=mk('img');im.loading='lazy';im.src=imageURL(a);im.alt=a.name;
    b.title=a.name;b.append(im);choices.append(b)
   }

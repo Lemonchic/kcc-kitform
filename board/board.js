@@ -64,7 +64,9 @@ function localItem(record){
 function localId(){return 'my-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8)}
 function all(){return [...state.local,...collection.items]}
 const find=id=>all().find(a=>a.id===id);
-const sourceFor=id=>find(id)||collection.pieces?.find(a=>a.id===id);
+// Only a previously saved project can refer to a retired cutting.
+const sourceFor=id=>find(id)||collection.pieces?.find(a=>a.id===id)
+ ||collection.inserts?.find(a=>a.id===id)||collection.savedPieces?.find(a=>a.id===id);
 function imageURL(a){return a.preview||a.src}
 async function remember(record){
  let stored=true;
@@ -256,7 +258,7 @@ function show(a,play=false){
  const img=mk(video?'video':'img');img.src=a.src;
  img.onerror=()=>say('This file did not load. Check the connection and try again.');
  if(video){
-  img.playsInline=true;img.controls=true;img.preload='metadata';img.poster=a.preview;
+  img.playsInline=true;img.controls=true;img.preload='metadata';img.poster=(a.cover&&find(a.cover)?.preview)||a.preview;
   img.onvolumechange=()=>{if(!img.muted&&img.volume>0)retain('volume',img.volume)};
   img.volume=memory('volume',.76);
  }else img.alt=a.alt||a.name;
@@ -328,7 +330,8 @@ function releaseHand(){state.space=false;box.classList.toggle('hand',state.hand)
 window.addEventListener('keyup',e=>{if(e.key===' ')releaseHand()});
 window.addEventListener('blur',()=>{releaseHand();endDrag()});
 function follow(){
- const id=location.hash.slice(1);
+ const hash=location.hash.slice(1);
+ const id=hash==='missing-o'?'mark-above':hash==='cut-logo'?'cut-club':hash;
  if(collection.categories.some(q=>q[0]===id)||collection.groups.some(g=>g.id===id)||(id==='added'&&state.local.length)){if(view.open)view.close();select(id);return}
  const a=find(id);if(a)show(a,false);else if(view.open)view.close();else if(state.filter!=='all'||id==='added')select('all')
 }

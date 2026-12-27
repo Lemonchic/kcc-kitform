@@ -6,8 +6,11 @@ const layouts=(()=>{
  function photo(src,x,y,w,h,angle=0,locked=false,crop=false){
    return {kind:'image',src,name:find(src).name,x:x+w/2,y:y+h/2,w,h,angle,locked,crop}
  }
- const mark=find('cut-logo')||find('cut-nameplate');
- const stamp=(x,y,w,angle=-4)=>photo(mark.id,x,y,w,w*mark.h/mark.w,angle+(mark.id==='cut-logo'?4:0));
+ const mark=find('cut-club')||find('cut-nameplate');
+ const stamp=(x,y,w,angle=-4)=>{
+  const flat=mark.id==='cut-club',width=flat?w*1.17:w;
+  return photo(mark.id,x,y+(flat?w*.041:0),width,width*mark.h/mark.w,angle+(flat?4:0))
+ };
  function type(text,x,y,w,h,angle=0,bg=black,color=oat,font='Bold',style='Cut paper'){
    return {kind:'text',text,x:x+w/2,y:y+h/2,w,h,angle,bg,color,font,style,align:'Center'}
  }

@@ -9,6 +9,10 @@ const collection = {
    "Paper Crown"
   ],
   [
+   "marks",
+   "Logos"
+  ],
+  [
    "rides",
    "Rides"
   ],
@@ -37,11 +41,16 @@ const collection = {
   {
    "id": "identity",
    "name": "Club identity",
-   "cols": 3
+   "cols": 2
   },
   {
    "id": "launch",
    "name": "Paper Crown",
+   "cols": 4
+  },
+  {
+   "id": "marks",
+   "name": "Club logos",
    "cols": 4
   },
   {
@@ -118,34 +127,13 @@ const collection = {
    "layered": true,
    "aspect": "7/3",
    "detail": "Facebook cover",
-   "alt": "The Killorglin Cycling Club masthead and Co. Kerry, Ireland sit above six riders crossing a stone bridge, reflected in the water.",
-   "keywords": "Kerry Ireland landscape",
-   "tags": [
-    "facebook"
-   ]
-  },
-  {
-   "id": "missing-o",
-   "name": "The missing O",
-   "group": "identity",
-   "src": "media/KCC-The-Missing-O-Green.png",
-   "preview": "thumb/missing-o.webp",
-   "format": "PNG",
-   "w": 1760,
-   "h": 1190,
-   "layered": true,
-   "detail": "Club logo",
-   "alt": "King Puck takes the place of the O in Killorglin above a torn strip reading cycling club.",
-   "keywords": "KCC mark club logo King Puck yellow green identity crest",
-   "note": "King Puck takes the O in Killorglin. The SVG contains five movable print layers.",
+   "alt": "Riders cross a stone bridge in Kerry. To the right of the club name, crowned King Puck stands out against the dark hillside.",
+   "keywords": "Kerry Ireland landscape masthead club",
+   "note": "Use the centre crop where a narrow preview trims the edge of the hill.",
    "extras": [
     [
-     "Transparent PNG",
-     "media/KCC-The-Missing-O.png"
-    ],
-    [
-     "Layered SVG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-1/KCC-The-Missing-O-Layers.svg"
+     "Centre crop",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-The-Crossing-Centre-Crop.jpg"
     ]
    ],
    "tags": [
@@ -172,7 +160,7 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-1/KCC-Paper-Crown.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -184,8 +172,8 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look zip",
-   "note": "King Puck unzips the Kerry hills to reveal our new road suit.",
-   "alt": "A gold paper crown on a zip between two hills. Play the Puck Fair reveal.",
+   "note": "Follow the bunch through the Kerry hills. King Puck’s crown unzips the pass and the new road suit comes into view.",
+   "alt": "Three riders head into the hills below King Puck and the club name. Play Paper Crown.",
    "tags": [
     "facebook"
    ]
@@ -202,14 +190,14 @@ const collection = {
    "detail": "Post 1/3",
    "layered": true,
    "alt": "King Puck fills the back of the green, black and yellow Puck Fair road suit beside our new club logo.",
-   "keywords": "Facebook carousel new club identity kit King Puck The missing O jersey",
+   "keywords": "Facebook carousel new club identity kit King Puck jersey",
    "film": "paper-crown",
    "note": "King Puck fills the back of the green, black and yellow Puck Fair road suit beside our new club logo.",
-   "caption": "Who took the O out of Killorglin? 👑\n\nMeet King Puck, our new club mascot. He’s claimed the O in our name and the best seat in the bunch, right on the back of our new Puck Fair road suit.\n\nHave a look at the yellow sleeves. He’s keeping an eye on us there, too.",
+   "caption": "There’s a new face in the bunch. 👑\n\nMeet King Puck, the new mascot of Killorglin Cycling Club. He’s perched above our name on the new club badge and riding on the back of our Puck Fair road suit.\n\nSit on our wheel and you’ll see him looking straight at you. Pull alongside and you’ll spot his eye on the yellow sleeve, too.\n\nWho’s telling him it’s his turn on the front?",
    "extras": [
     [
      "Post ZIP",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-1/KCC-Carousel.zip"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-Carousel.zip"
     ]
    ],
    "tags": [
@@ -228,7 +216,7 @@ const collection = {
    "detail": "Post 2/3",
    "layered": true,
    "alt": "Our crowned goat mascot in a yellow sun with green paper rays.",
-   "keywords": "Facebook carousel new club identity kit King Puck The missing O jersey",
+   "keywords": "Facebook carousel new club identity kit King Puck jersey",
    "film": "paper-crown",
    "note": "Our crowned goat mascot in a yellow sun with green paper rays.",
    "tags": [
@@ -247,12 +235,120 @@ const collection = {
    "detail": "Post 3/3",
    "layered": true,
    "alt": "The club road suit from the front and back. The crowned goat on the back also appears in the pattern on the yellow sleeves.",
-   "keywords": "Facebook carousel new club identity kit King Puck The missing O jersey",
+   "keywords": "Facebook carousel new club identity kit King Puck jersey",
    "film": "paper-crown",
    "note": "The club road suit from the front and back. The crowned goat on the back also appears in the pattern on the yellow sleeves.",
    "tags": [
     "facebook"
    ]
+  },
+  {
+   "id": "mark-above",
+   "name": "On top",
+   "group": "marks",
+   "src": "media/KCC-King-Puck-Above-Green.png",
+   "preview": "thumb/mark-above.webp",
+   "format": "PNG",
+   "w": 1760,
+   "h": 1760,
+   "layered": true,
+   "detail": "Primary logo",
+   "alt": "King Puck sits above the full Killorglin Cycling Club name.",
+   "note": "King Puck sits above the full Killorglin Cycling Club name. Use this version on club posters and at the end of the film.",
+   "keywords": "Killorglin Cycling Club KCC goat logo King Puck crown identity green PNG SVG Above",
+   "insertId": "insert-above",
+   "extras": [
+    [
+     "Transparent PNG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Above.png"
+    ],
+    [
+     "Layered SVG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Above-Layers.svg"
+    ]
+   ],
+   "tags": []
+  },
+  {
+   "id": "mark-below",
+   "name": "Underneath",
+   "group": "marks",
+   "src": "media/KCC-King-Puck-Below-Green.png",
+   "preview": "thumb/mark-below.webp",
+   "format": "PNG",
+   "w": 1760,
+   "h": 1760,
+   "layered": true,
+   "detail": "Name first",
+   "alt": "The club name leads, with the crowned goat beneath the two strips of lettering.",
+   "note": "The club name leads, with the crowned goat beneath the two strips of lettering.",
+   "keywords": "Killorglin Cycling Club KCC goat logo King Puck crown identity green PNG SVG Below",
+   "insertId": "insert-below",
+   "extras": [
+    [
+     "Transparent PNG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Below.png"
+    ],
+    [
+     "Layered SVG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Below-Layers.svg"
+    ]
+   ],
+   "tags": []
+  },
+  {
+   "id": "mark-beside",
+   "name": "Tucked behind",
+   "group": "marks",
+   "src": "media/KCC-King-Puck-Beside-Green.png",
+   "preview": "thumb/mark-beside.webp",
+   "format": "PNG",
+   "w": 1760,
+   "h": 1760,
+   "layered": true,
+   "detail": "Wide logo",
+   "alt": "King Puck sits beside the name.",
+   "note": "King Puck sits beside the name. His horn slips behind the K and his head matches the height of both strips.",
+   "keywords": "Killorglin Cycling Club KCC goat logo King Puck crown identity green PNG SVG Beside",
+   "insertId": "cut-club",
+   "extras": [
+    [
+     "Transparent PNG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Beside.png"
+    ],
+    [
+     "Layered SVG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Beside-Layers.svg"
+    ]
+   ],
+   "tags": []
+  },
+  {
+   "id": "mark-between",
+   "name": "In between",
+   "group": "marks",
+   "src": "media/KCC-King-Puck-Between-Green.png",
+   "preview": "thumb/mark-between.webp",
+   "format": "PNG",
+   "w": 1760,
+   "h": 1760,
+   "layered": true,
+   "detail": "Split name",
+   "alt": "King Puck sits between the Killorglin and cycling club clippings.",
+   "note": "King Puck sits between the Killorglin and cycling club clippings.",
+   "keywords": "Killorglin Cycling Club KCC goat logo King Puck crown identity green PNG SVG Between",
+   "insertId": "insert-between",
+   "extras": [
+    [
+     "Transparent PNG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Between.png"
+    ],
+    [
+     "Layered SVG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Between-Layers.svg"
+    ]
+   ],
+   "tags": []
   },
   {
    "id": "tide",
@@ -693,17 +789,17 @@ const collection = {
    ]
   },
   {
-   "id": "cut-logo",
-   "name": "Club logo",
+   "id": "cut-club",
+   "name": "Wide club logo",
    "group": "cutouts",
-   "src": "media/KCC-The-Missing-O.png",
-   "preview": "thumb/cut-logo.webp",
+   "src": "media/KCC-King-Puck-Beside.png",
+   "preview": "thumb/cut-club.webp",
    "format": "PNG",
    "w": 2000,
-   "h": 1230,
+   "h": 834,
    "aspect": "1",
    "bg": "#075338",
-   "keywords": "The missing O club identity logo transparent King Puck",
+   "keywords": "club identity signature wide logo transparent King Puck goat",
    "tags": [
     "cutouts"
    ]
@@ -1305,28 +1401,62 @@ const collection = {
   },
   {
    "kind": "image",
-   "src": "cut-logo",
-   "name": "The missing O",
-   "x": 2238,
-   "y": 430,
-   "w": 980,
-   "h": 602.7,
-   "angle": 0.6,
+   "src": "cut-king-puck",
+   "name": "King Puck",
+   "x": 2946,
+   "y": 452,
+   "w": 680,
+   "h": 664.889,
+   "angle": -5,
+   "locked": false
+  },
+  {
+   "kind": "image",
+   "src": "cut-nameplate",
+   "name": "Club masthead",
+   "x": 2220,
+   "y": 427,
+   "w": 855,
+   "h": 514.182,
+   "angle": -3.1,
    "locked": false
   },
   {
    "kind": "image",
    "src": "ribbon-kerry",
    "name": "Co. Kerry, Ireland",
-   "x": 2301,
-   "y": 797,
-   "w": 612,
-   "h": 147.295,
-   "angle": -3.7,
+   "x": 2302,
+   "y": 738,
+   "w": 613,
+   "h": 147.536,
+   "angle": -3.9,
    "locked": false
   }
  ],
- "pieces": [
+ "inserts": [
+  {
+   "id": "insert-above",
+   "name": "King Puck · On top",
+   "src": "parts/insert-above.png",
+   "w": 1252,
+   "h": 2000
+  },
+  {
+   "id": "insert-below",
+   "name": "King Puck · Underneath",
+   "src": "parts/insert-below.png",
+   "w": 1254,
+   "h": 2000
+  },
+  {
+   "id": "insert-between",
+   "name": "King Puck · In between",
+   "src": "parts/insert-between.png",
+   "w": 1252,
+   "h": 2000
+  }
+ ],
+ "savedPieces": [
   {
    "id": "print-green",
    "name": "Club green",
@@ -1370,13 +1500,6 @@ const collection = {
    "h": 596
   },
   {
-   "id": "cut-flag",
-   "name": "Chequered paper",
-   "src": "parts/cut-flag.webp",
-   "w": 1080,
-   "h": 1350
-  },
-  {
    "id": "label-first",
    "name": "A new look",
    "src": "parts/label-first.webp",
@@ -1396,6 +1519,148 @@ const collection = {
    "src": "parts/label-road.webp",
    "w": 315,
    "h": 111
+  },
+  {
+   "id": "cut-logo",
+   "name": "Previous signature",
+   "src": "parts/cut-logo.png",
+   "w": 2000,
+   "h": 1230
+  },
+  {
+   "id": "missing-o",
+   "name": "Previous signature",
+   "src": "parts/missing-o.png",
+   "w": 1760,
+   "h": 1190
+  }
+ ],
+ "pieces": [
+  {
+   "id": "stock-green",
+   "name": "Club green",
+   "src": "parts/stock-green.webp",
+   "w": 1760,
+   "h": 1760
+  },
+  {
+   "id": "mark-above-town",
+   "name": "Killorglin",
+   "src": "parts/mark-above-town.webp",
+   "w": 1246,
+   "h": 468
+  },
+  {
+   "id": "mark-above-club",
+   "name": "Cycling club",
+   "src": "parts/mark-above-club.webp",
+   "w": 1085,
+   "h": 389
+  },
+  {
+   "id": "mark-above-puck",
+   "name": "King Puck",
+   "src": "parts/mark-above-puck.webp",
+   "w": 1246,
+   "h": 1238
+  },
+  {
+   "id": "mark-below-town",
+   "name": "Killorglin",
+   "src": "parts/mark-below-town.webp",
+   "w": 1248,
+   "h": 469
+  },
+  {
+   "id": "mark-below-puck",
+   "name": "King Puck",
+   "src": "parts/mark-below-puck.webp",
+   "w": 1248,
+   "h": 1240
+  },
+  {
+   "id": "mark-below-club",
+   "name": "Cycling club",
+   "src": "parts/mark-below-club.webp",
+   "w": 1086,
+   "h": 389
+  },
+  {
+   "id": "mark-beside-puck",
+   "name": "King Puck",
+   "src": "parts/mark-beside-puck.webp",
+   "w": 852,
+   "h": 850
+  },
+  {
+   "id": "mark-beside-town",
+   "name": "Killorglin",
+   "src": "parts/mark-beside-town.webp",
+   "w": 1269,
+   "h": 476
+  },
+  {
+   "id": "mark-beside-club",
+   "name": "Cycling club",
+   "src": "parts/mark-beside-club.webp",
+   "w": 1103,
+   "h": 396
+  },
+  {
+   "id": "mark-between-town",
+   "name": "Killorglin",
+   "src": "parts/mark-between-town.webp",
+   "w": 1246,
+   "h": 468
+  },
+  {
+   "id": "mark-between-club",
+   "name": "Cycling club",
+   "src": "parts/mark-between-club.webp",
+   "w": 1084,
+   "h": 388
+  },
+  {
+   "id": "mark-between-puck",
+   "name": "King Puck",
+   "src": "parts/mark-between-puck.webp",
+   "w": 1245,
+   "h": 1237
+  },
+  {
+   "id": "cut-flag",
+   "name": "Chequered paper",
+   "src": "parts/cut-flag.webp",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "id": "club-above",
+   "name": "King Puck above the name",
+   "src": "parts/club-above.webp",
+   "w": 750,
+   "h": 1198
+  },
+  {
+   "id": "label-first-ink",
+   "name": "A new look",
+   "src": "parts/label-first-ink.webp",
+   "w": 613,
+   "h": 199
+  },
+  {
+   "id": "label-puck-ink",
+   "name": "Puck Fair",
+   "src": "parts/label-puck-ink.webp",
+   "w": 466,
+   "h": 160
+  },
+  {
+   "id": "label-road-ink",
+   "name": "Road suit",
+   "src": "parts/label-road-ink.webp",
+   "w": 325,
+   "h": 110
   },
   {
    "id": "suit-print",
@@ -1476,75 +1741,209 @@ const collection = {
   }
  ],
  "plates": {
-  "missing-o": {
-   "name": "The missing O",
+  "mark-above": {
+   "name": "King Puck · On top",
    "w": 1760,
-   "h": 1190,
+   "h": 1760,
    "bg": "#075338",
    "layers": [
     {
      "kind": "image",
-     "src": "print-green",
+     "src": "stock-green",
      "name": "Club green",
      "x": 880,
-     "y": 595,
+     "y": 880,
      "w": 1760,
-     "h": 1190,
+     "h": 1760,
      "angle": 0,
      "locked": true
     },
     {
      "kind": "image",
-     "src": "letter-0",
-     "name": "Sun",
-     "x": 808.3438049761246,
-     "y": 452.2304599145514,
-     "w": 392.6614727318422,
-     "h": 392.6614727318422,
+     "src": "mark-above-town",
+     "name": "Killorglin",
+     "x": 880.1439408675355,
+     "y": 1173.3514880373468,
+     "w": 922.9488426376191,
+     "h": 346.8974907605524,
      "angle": 0,
      "locked": false
     },
     {
      "kind": "image",
-     "src": "letter-1",
-     "name": "Kill",
-     "x": 405.1872329731088,
-     "y": 463.2684091480271,
-     "w": 485.3078662980648,
-     "h": 420.5277707966826,
-     "angle": 0,
-     "locked": false
-    },
-    {
-     "kind": "image",
-     "src": "letter-2",
-     "name": "rglin",
-     "x": 1278.6328223171652,
-     "y": 458.5637094747424,
-     "w": 637.667755717517,
-     "h": 466.8509675797939,
-     "angle": 0,
-     "locked": false
-    },
-    {
-     "kind": "image",
-     "src": "letter-3",
-     "name": "King Puck",
-     "x": 773.4204574013571,
-     "y": 383.4694646896205,
-     "w": 467.57476752953005,
-     "h": 457.8034682080925,
-     "angle": 0,
-     "locked": false
-    },
-    {
-     "kind": "image",
-     "src": "letter-4",
+     "src": "mark-above-club",
      "name": "Cycling club",
-     "x": 920.1708972103544,
-     "y": 814.6732847449108,
-     "w": 1124.423221915054,
-     "h": 441.5179693390299,
+     "x": 897.7047267068664,
+     "y": 1474.331842054075,
+     "w": 803.190040848084,
+     "h": 287.8817350709978,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "mark-above-puck",
+     "name": "King Puck",
+     "x": 880,
+     "y": 600.466835246061,
+     "w": 922.6609609025481,
+     "h": 916.9033262011282,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "mark-below": {
+   "name": "King Puck · Underneath",
+   "w": 1760,
+   "h": 1760,
+   "bg": "#075338",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "stock-green",
+     "name": "Club green",
+     "x": 880,
+     "y": 880,
+     "w": 1760,
+     "h": 1760,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "mark-below-town",
+     "name": "Killorglin",
+     "x": 880.1441090555014,
+     "y": 315.6689386562804,
+     "w": 924.0272638753653,
+     "h": 347.30282375852,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "mark-below-puck",
+     "name": "King Puck",
+     "x": 880,
+     "y": 1159.2833495618306,
+     "w": 923.7390457643623,
+     "h": 917.974683544304,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "mark-below-club",
+     "name": "Cycling club",
+     "x": 897.7254138266796,
+     "y": 617.1450827653359,
+     "w": 804.12852969815,
+     "h": 287.92989289191826,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "mark-beside": {
+   "name": "King Puck · Tucked behind",
+   "w": 1760,
+   "h": 1760,
+   "bg": "#075338",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "stock-green",
+     "name": "Club green",
+     "x": 880,
+     "y": 880,
+     "w": 1760,
+     "h": 1760,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "mark-beside-puck",
+     "name": "King Puck",
+     "x": 437.335344394168,
+     "y": 879.8089492207139,
+     "w": 630.8496732026143,
+     "h": 629.3212669683257,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "mark-beside-town",
+     "name": "Killorglin",
+     "x": 1168.1045751633987,
+     "y": 741.4881850175968,
+     "w": 939.9698340874811,
+     "h": 352.6797385620915,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "mark-beside-club",
+     "name": "Cycling club",
+     "x": 1186.0633484162895,
+     "y": 1048.3157365510306,
+     "w": 816.9331322272499,
+     "h": 293.07189542483655,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "mark-between": {
+   "name": "King Puck · In between",
+   "w": 1760,
+   "h": 1760,
+   "bg": "#075338",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "stock-green",
+     "name": "Club green",
+     "x": 880,
+     "y": 880,
+     "w": 1760,
+     "h": 1760,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "mark-between-town",
+     "name": "Killorglin",
+     "x": 880.1438569206842,
+     "y": 315.3615863141524,
+     "w": 922.4105754276827,
+     "h": 346.6951788491446,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "mark-between-club",
+     "name": "Cycling club",
+     "x": 916.1080870917574,
+     "y": 1474.7045101088647,
+     "w": 802.7216174183515,
+     "h": 287.1384136858476,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "mark-between-puck",
+     "name": "King Puck",
+     "x": 880,
+     "y": 914.957231726283,
+     "w": 922.1228615863141,
+     "h": 916.3685847589425,
      "angle": 0,
      "locked": false
     }
@@ -1569,45 +1968,45 @@ const collection = {
     },
     {
      "kind": "image",
-     "src": "cut-logo",
-     "name": "The missing O",
-     "x": 311,
-     "y": 261,
-     "w": 498,
-     "h": 306.27,
-     "angle": 0,
+     "src": "club-above",
+     "name": "King Puck above the name",
+     "x": 221,
+     "y": 248,
+     "w": 255,
+     "h": 407.3482428115016,
+     "angle": -3.3,
      "locked": false
     },
     {
      "kind": "image",
-     "src": "label-first",
+     "src": "label-first-ink",
      "name": "A new look",
-     "x": 816,
-     "y": 187,
-     "w": 426,
-     "h": 130,
+     "x": 705.5,
+     "y": 176.5,
+     "w": 613,
+     "h": 199,
      "angle": 0,
      "locked": false
     },
     {
      "kind": "image",
-     "src": "label-puck",
+     "src": "label-puck-ink",
      "name": "Puck Fair",
-     "x": 806.5,
-     "y": 322.5,
-     "w": 387,
-     "h": 149,
+     "x": 660,
+     "y": 305,
+     "w": 466,
+     "h": 160,
      "angle": 0,
      "locked": false
     },
     {
      "kind": "image",
-     "src": "label-road",
+     "src": "label-road-ink",
      "name": "Road suit",
-     "x": 832.5,
-     "y": 426.5,
-     "w": 315,
-     "h": 111,
+     "x": 794.5,
+     "y": 399,
+     "w": 325,
+     "h": 110,
      "angle": 0,
      "locked": false
     },
@@ -1616,7 +2015,7 @@ const collection = {
      "name": "Sun",
      "form": "Circle",
      "x": 449,
-     "y": 879,
+     "y": 901,
      "w": 852,
      "h": 852,
      "angle": 0,
