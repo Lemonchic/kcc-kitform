@@ -160,8 +160,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "b9679bf33386",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-3/KCC-Paper-Crown.mp4",
+   "revision": "13d5ee2add96",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-4/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -172,8 +172,8 @@ const collection = {
    "kind": "film",
    "post": "new-look",
    "cover": "paper-cover",
-   "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look zip",
-   "note": "Follow the bunch into the Kerry hills. King Puck’s crown opens the pass. Look for him again on the back of the Puck Fair suit.",
+   "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look sunrise reflection",
+   "note": "Three riders cross a mirrored lens. A glint on King Puck’s crown becomes the sun over the Kerry hills. Watch the goat on the back of the Puck Fair suit become the club logo.",
    "alt": "Three riders head into the hills below King Puck and the club name. Play Paper Crown.",
    "tags": [
     "facebook"
@@ -816,7 +816,7 @@ const collection = {
    "h": 435,
    "aspect": "1",
    "bg": "#075338",
-   "keywords": "King Puck gold zip pull",
+   "keywords": "King Puck gold sunrise",
    "tags": [
     "cutouts"
    ]
@@ -1084,6 +1084,42 @@ const collection = {
    "keywords": "torn paper art ink MJ Midjourney textured label yellow condensed",
    "tags": [
     "cutouts"
+   ]
+  },
+  {
+   "id": "art-lens",
+   "name": "Through the lens",
+   "group": "art",
+   "src": "media/KCC-Through-the-Lens.png",
+   "preview": "thumb/art-lens.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1920,
+   "film": "paper-crown",
+   "detail": "Film still",
+   "keywords": "reel print reflection mirrored glasses amber helmet cycling bunch Kerry",
+   "alt": "Three riders on a road through green hills are reflected in an amber cycling lens.",
+   "note": "The opening reflection from Paper Crown. The full-height PNG has no lettering.",
+   "tags": [
+    "prints"
+   ]
+  },
+  {
+   "id": "art-dawn",
+   "name": "First light",
+   "group": "art",
+   "src": "media/KCC-First-Light.png",
+   "preview": "thumb/art-dawn.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1920,
+   "film": "paper-crown",
+   "detail": "Film still",
+   "keywords": "reel print Kerry sunrise sun sprint rider bank road pass",
+   "alt": "A green and yellow rider banks into a bend below the rising orange sun.",
+   "note": "The pass at sunrise, just before the headline lands in Paper Crown.",
+   "tags": [
+    "prints"
    ]
   },
   {
