@@ -120,7 +120,7 @@ function recolour(row,l,k,label,none=false){
   }else{
    if(l.slot){
     p.append(btn('Choose photo','upload',()=>{pending=index;pickFile(index)},'dark'));
-    if(l.outline)p.append(mk('div','muted','This photo has a custom cut edge. Choose a new photo to switch to a clean paper frame.'));
+    if(l.traceable)p.append(cutTools(index));
     const controls=mk('div','row');
     if(!l.outline)controls.append(dropdown(l,'fit','Photo size',['Fill','Fit'],true));
     controls.append(btn('Board art','art',()=>choose(index),'mutebtn'));
@@ -168,18 +168,35 @@ function recolour(row,l,k,label,none=false){
  }
  by('simple').onclick=()=>showMode(true);
  by('layersMode').onclick=()=>showMode(false);
+ function removeCut(l){
+  if(l.replacement)Object.assign(l,l.replacement);
+  delete l.replacement;delete l.outline;l.edge=true
+ }
+ function cutTools(i){
+  const l=doc.layers[i],tools=mk('div','row');
+  tools.append(btn(l.outline?'Trace again':'Trace edge','edit',()=>{
+   index=i;
+   cutGroup(doc,i,art,layer=>{checkpoint();doc.layers[i]=layer;selectLayer(i)})
+  },'mutebtn'));
+  if(l.outline)tools.append(btn('Use frame',null,()=>{
+   checkpoint();removeCut(l);selectLayer(i)
+  },'mutebtn'));
+  return tools
+ }
  function quickFields(){
   details.replaceChildren();
   const slots=doc.layers.filter(l=>l.slot&&!l.locked);
   for(const [j,l] of slots.entries()){
    const i=doc.layers.indexOf(l),r=mk('div','row');
    const label='Choose photo'+(slots.length>1?' '+(j+1):'');
-   r.append(btn(label,'upload',()=>{index=i;pickFile(i)},'dark'),
-    btn(l.outline?'Cut edge':'Crop',null,()=>{index=i;showMode(false)},'mutebtn'));
-   details.append(r)
+   r.append(btn(label,'upload',()=>{index=i;pickFile(i)},'dark'));
+   if(!l.outline)r.append(btn('Crop',null,()=>{index=i;showMode(false)},'mutebtn'));
+   details.append(r);
+   if(l.traceable)details.append(cutTools(i))
   }
   if(slots.length)details.append(mk('p','muted','Photos stay on this device. Check the edges before saving.'));
-  if(slots.some(l=>l.outline))details.append(mk('p','muted framehint','The cut edge follows this group only. A new picture gets a torn paper frame.'));
+  if(slots.some(l=>l.traceable))details.append(mk('p','muted framehint',
+   slots.some(l=>l.outline)?'The cut follows this photo only. Trace a fresh edge after a swap.':'Trace along the helmets to show the ridge behind the group.'));
   const text=doc.layers.filter(l=>l.kind==='text'&&!l.locked);
   const seen={};
   for(const l of text){
@@ -229,13 +246,8 @@ function recolour(row,l,k,label,none=false){
    if(prev){
     checkpoint();Object.assign(prev,{src,name:a.name});
     if(prev.slot){
+     if(prev.outline)removeCut(prev);
      prev.fx=.5;prev.fy=.5;prev.zoom=1;
-     if(prev.outline){
-      // A bespoke silhouette belongs to one photo only.
-      delete prev.outline;prev.edge=true;
-      const frame=prev.replacement;
-      if(frame)Object.assign(prev,frame)
-     }
      // A portrait should not lose most of its height inside a wide slot.
      if(Math.max(ratio*prev.h/prev.w,prev.w/(ratio*prev.h))>1.46)prev.fit='Fit';
     }
@@ -248,6 +260,7 @@ function recolour(row,l,k,label,none=false){
   }catch{say('Could not open this artwork. Try another image.')}finally{busy=false;buttons()}
  }
  function insertFile(file,replace=-1){
+  if(by('trace').open)return;
   if(!file||!/^image\/(png|jpeg|webp|gif)$/.test(file.type))return say('Choose a PNG, JPEG, GIF or WebP.');
   if(picker.open){replace=pending;picker.close()}
   else if(replace<0&&selected()?.slot&&!selected().locked)replace=index

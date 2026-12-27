@@ -57,7 +57,7 @@
  <div class="head"><h2>Using the board</h2><button class="icon" data-close aria-label="Close"><i data-icon="x"></i></button></div>
  <p>Click a print to see it full size. Click a reel to play with sound. Use the arrow keys to browse.</p>
  <p>Drag a card by its handle to move it. Hold Space and drag to pan. Use the zoom controls or pinch with a trackpad. Double-click empty space to reset the zoom.</p>
- <p>To make a ride report, open a template and choose Edit template. In Quick edit, pick your photos and change the date and headlines. Use Layers to move or crop a photo.</p>
+ <p>To make a ride report, open a template and choose Edit template. In Quick edit, pick your photos and change the date and headlines. Use Layers to move or crop a photo. In A grand day out, trace the upper edge of the group to reveal the ridge behind the riders.</p>
  <p>Click Create for a new layout, or open a template to change the words, swap the art and download a PNG.</p>
  <p>Paste, drop or add your own images. Your changes and images stay on this device. Download anything you want to keep before clearing browser data.</p>
  <a href="credits.html">Routes, safety notes &amp; credits ↗</a>
@@ -80,8 +80,22 @@
   <div class="tools"><button id="type"><i data-icon="type"></i>Text</button><button id="photo"><i data-icon="art"></i>Image</button><button id="rect"><i data-icon="block"></i>Shape</button></div>
  <div class="scroll" id="settings"><div id="properties"></div><h3>Layers</h3><div id="layers"></div><h3>Paper</h3><div id="papercolor"></div></div></aside></div>
 </dialog>
+<dialog id="trace" aria-labelledby="traceTitle">
+ <div class="head"><h2 id="traceTitle">Cut around the group</h2><button class="icon" data-close title="Cancel" aria-label="Cancel tracing"><i data-icon="x"></i></button></div>
+ <p>Tap points or drag along the tops of the helmets and shoulders. The part below the line stays in the print.</p>
+ <div class="tracing">
+  <div id="tracePhoto"><canvas id="sourceShot" aria-label="Trace the upper edge of the group"></canvas></div>
+  <div id="traceProof"><canvas id="cutPreview" aria-label="Poster preview with new edge"></canvas></div>
+ </div>
+ <div class="traceTools">
+  <button id="traceUndo" aria-label="Undo last stroke" title="Undo last stroke"><i data-icon="undo"></i>Undo</button>
+  <button id="traceReset">Reset</button>
+  <span class="spacer"></span><small role="status" id="traceHint"></small>
+  <button class="accent" id="useTrace">Use cut edge</button>
+ </div>
+</dialog>
 <dialog class="small" id="choose"><div class="head"><h2>Choose artwork</h2><button class="icon" data-close aria-label="Close"><i data-icon="x"></i></button></div><button class="dark" id="fromfile">From device</button><div id="picks"></div></dialog>
 <dialog class="small" id="confirm"><div class="head"><h2 id="confirmTitle">Remove local copy?</h2></div><p id="confirmText"></p><form method="dialog"><button value="cancel">Cancel</button><button id="approve" class="dark" value="yes">Remove</button></form></dialog>
 <output id="message" aria-live="polite"></output>
-<script src="collection.js"></script><script src="board.js"></script><script src="templates.js"></script><script src="print.js"></script><script src="editor.js"></script>
+<script src="collection.js"></script><script src="board.js"></script><script src="templates.js"></script><script src="print.js"></script><script src="trace.js"></script><script src="editor.js"></script>
 </body></html>

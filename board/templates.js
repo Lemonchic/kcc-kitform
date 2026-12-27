@@ -119,6 +119,7 @@ const layouts=(()=>{
   ])
  };
 
+ feature.bunch.layers.find(l=>l.slot).traceable=true;
  const book={
   ...layoutsReports,
   ...feature,

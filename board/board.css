@@ -236,3 +236,32 @@ button.chip.clear{background:linear-gradient(45deg,white 45%,#da4023 46% 52%,whi
 @media (max-width:670px){#mode:not([hidden]){padding:5px 9px}#mode button{min-height:27px;padding:4px}}
 
 .cutouts .card[data-id=weekly] .tile img{width:93%;height:93%}
+
+/* The group photograph and its paper proof share a non-destructive edge. */
+#trace{width:min(1360px,96vw);height:min(970px,96dvh)}
+#trace .head{padding:10px 18px 3px}
+#trace p{font-size:14px;line-height:1.35;color:var(--dim);margin:0;padding:0 20px 14px}
+.tracing{flex:1;min-height:0;display:grid;grid-template-columns:2fr 1fr;gap:14px;align-items:stretch;padding:18px;background:#dfe3d5}
+.tracing>div{display:grid;place-items:center;min-height:0;min-width:0;overflow:hidden}
+.tracing canvas{display:block;box-shadow:0 2px 6px #001b1c21;max-width:100%;max-height:100%}
+#sourceShot{cursor:crosshair;touch-action:none}
+.traceTools{display:flex;align-items:center;gap:8px;padding:12px 18px}
+.traceTools small{color:var(--dim);padding-right:10px}
+.traceTools button:not(.accent){border:1px solid var(--line)}
+#details .framehint{margin-top:7px}
+@media (max-width:735px) and (orientation:portrait){
+ #trace{width:100vw;height:100dvh;border-radius:0;max-height:none;max-width:none}
+ #trace .head{padding:6px 12px 2px}
+ #trace .head h2{font-size:19px}
+ #trace p{padding:0 12px 10px;font-size:13px}
+ .tracing{grid-template-columns:1fr;grid-template-rows:minmax(0,1.18fr) minmax(0,1fr);padding:7px;gap:8px}
+ .traceTools{padding:8px 11px max(10px,env(safe-area-inset-bottom));gap:5px;flex-wrap:wrap}
+ .traceTools small{order:-1;min-width:100%;font-size:12px}
+ .traceTools button{font-size:14px;padding:8px 10px}
+}
+@media(max-height:500px){
+ #trace .head{padding:2px 12px}
+ #trace .head h2{font-size:16px}
+ #trace p{font-size:12px;padding:0 12px 6px}
+ .tracing,.traceTools{padding:5px 8px}
+}
