@@ -3,7 +3,7 @@ const studio=(()=>{
  const editor=by('editor'), paper=by('canvas'), bench=paper.parentElement, title=by('title');
  const picker=by('choose'), newBox=by('new'), scroll=by('settings'), details=by('details');
  let quick=false;
- const inks=['#121610','#082e21','#00623f','#39a33a','#ffda12','#ff781b','#f6eed5','#ffffff'];
+ const inks=['#121610','#082e21','#075338','#39a33a','#ffda12','#ff781b','#f6eed5','#ffffff'];
  const fonts=['Bold','Serif','Italic','Mono','Regular'];
  const sin=Math.sin,cos=Math.cos,rad=Math.PI/180;
  const sizes=[['Portrait',1080,1350],['Square',1080,1080],['Story',1080,1920],['Landscape',1920,1080]];
@@ -190,13 +190,13 @@ function recolour(row,l,k,label,none=false){
    const i=doc.layers.indexOf(l),r=mk('div','row');
    const label='Choose photo'+(slots.length>1?' '+(j+1):'');
    r.append(btn(label,'upload',()=>{index=i;pickFile(i)},'dark'));
-   if(!l.outline)r.append(btn('Crop',null,()=>{index=i;showMode(false)},'mutebtn'));
+   if(!l.outline)r.append(btn('Position',null,()=>{index=i;showMode(false)},'mutebtn'));
    details.append(r);
    if(l.traceable)details.append(cutTools(i))
   }
-  if(slots.length)details.append(mk('p','muted','Photos stay on this device. Check the edges before saving.'));
+  if(slots.length)details.append(mk('p','muted','Photos stay on this device. New photos fit in full. Move the paper and type in Layers.'));
   if(slots.some(l=>l.traceable))details.append(mk('p','muted framehint',
-   slots.some(l=>l.outline)?'The cut follows this photo only. Trace a fresh edge after a swap.':'Trace along the helmets to show the ridge behind the group.'));
+   slots.some(l=>l.outline)?'The cut follows this photo only. Trace a fresh edge after a swap.':'Choose a new photo to restore the full frame.'));
   const text=doc.layers.filter(l=>l.kind==='text'&&!l.locked);
   const seen={};
   for(const l of text){
@@ -217,7 +217,7 @@ function recolour(row,l,k,label,none=false){
  async function bitmap(id){
   if(art.has(id))return art.get(id);
   const file=files[id];
-  const src=file?URL.createObjectURL(file):find(id)?.src;
+  const src=file?URL.createObjectURL(file):sourceFor(id)?.src;
   if(!src)throw Error('Missing artwork');
   try{const im=await loadImage(src);art.set(id,im);return im}finally{if(file)URL.revokeObjectURL(src)}
  }
@@ -227,8 +227,8 @@ function recolour(row,l,k,label,none=false){
  function choose(replace=-1){
   if(busy)return;
   pending=replace;const choices=by('picks');choices.replaceChildren();
-  const order=['photos','cutouts','labels','press','art','identity','prints','facebook','maps','posters','templates','reports'];
-  const candidates=[...state.local,...order.flatMap(g=>collection.items.filter(a=>a.group===g))];
+  const order=['photos','cutouts','labels','press','art','identity','launch','kit','prints','facebook','maps','posters','templates','reports'];
+  const candidates=[...state.local,...order.flatMap(g=>collection.items.filter(a=>a.group===g&&a.kind!=='film'))];
   for(const a of candidates){
    const b=btn('',null,()=>{picker.close();insert(a,pending)},'artpick');
    const im=mk('img');im.loading='lazy';im.src=imageURL(a);im.alt=a.name;
@@ -249,7 +249,8 @@ function recolour(row,l,k,label,none=false){
      if(prev.outline)removeCut(prev);
      prev.fx=.5;prev.fy=.5;prev.zoom=1;
      // A portrait should not lose most of its height inside a wide slot.
-     if(Math.max(ratio*prev.h/prev.w,prev.w/(ratio*prev.h))>1.46)prev.fit='Fit';
+     if(a.local)fitMemberPhoto(prev);
+     else if(Math.max(ratio*prev.h/prev.w,prev.w/(ratio*prev.h))>1.46)prev.fit='Fit';
     }
     if(!prev.crop)prev.h=prev.w/ratio;
     selectLayer(replace)
@@ -274,6 +275,26 @@ function point(e){
   const a=-l.angle*rad,x=p.x-l.x,y=p.y-l.y;
   return {x:x*cos(a)-y*sin(a),y:x*sin(a)+y*cos(a)}
  }
+ // Skip clear paper around cuttings. Sample an alpha mask once per image.
+ const masks=new WeakMap();
+ function touchesInk(l,x,y){
+  if(l.kind==='shape'&&l.form==='Circle')return (x/l.w)**2+(y/l.h)**2<=.25;
+  if(l.kind!=='image'||l.crop||files[l.src])return true;
+  const im=art.get(l.src);
+  if(!im)return false;
+  let data=masks.get(im);
+  const n=192;
+  if(!data){
+   const buffer=document.createElement('canvas');
+   buffer.width=buffer.height=n;
+   const ctx=buffer.getContext('2d');
+   ctx.drawImage(im,0,0,n,n);
+   data=ctx.getImageData(0,0,n,n).data;
+   masks.set(im,data)
+  }
+  const i=clamp(Math.floor(n*(x/l.w+.5)),0,n-1),j=clamp(Math.floor(n*(y/l.h+.5)),0,n-1);
+  return data[4*(j*n+i)+3]>=32
+ }
  function hit(p){
   const k=unit()*(matchMedia('(pointer:coarse)').matches?15:9);
   let l=selected();
@@ -285,7 +306,7 @@ function point(e){
   for(let i=doc.layers.length-1;i>=0;i--){
    l=doc.layers[i];if(l.locked)continue;
    const {x,y}=relative(p,l);
-   if(Math.abs(x)<=l.w/2&&Math.abs(y)<=l.h/2)return [i,'move']
+   if(Math.abs(x)<=l.w/2&&Math.abs(y)<=l.h/2&&touchesInk(l,x,y))return [i,'move']
   }
   return [-1,'']
  }
@@ -348,7 +369,7 @@ function point(e){
    const ratio=Math.min(1,4096/Math.max(w,h));
    w=Math.max(1,Math.round(w*ratio));h=Math.max(1,Math.round(h*ratio));
    if(asset.local)files[id]=asset.blob;
-   doc={name,w,h,bg:['cutouts','labels','press'].includes(asset.group)||asset.local?'':inks[6],layers:[{kind:'image',src:id,name,x:w/2,y:h/2,w,h,angle:0}]}
+   doc={name,w,h,bg:['cutouts','labels','press','kit'].includes(asset.group)||asset.local?'':inks[6],layers:[{kind:'image',src:id,name,x:w/2,y:h/2,w,h,angle:0}]}
   }
   mode(doc.report);details.scrollTop=0;
   delete doc.files;pristine=JSON.stringify(doc);
@@ -425,9 +446,10 @@ function point(e){
  });
  by('create').onclick=()=>{
   const list=by('starters');list.replaceChildren();
-  for(const [id,d] of Object.entries(layouts)){
-   const a=find(id),lead=find(d.layers[0].src),b=btn('',null,()=>open({id}),'starter');
-   const img=mk('img');img.src=imageURL(a||lead);img.alt='';b.append(img,mk('span','',d.name));list.append(b)
+  for(const a of collection.items){
+   const d=layouts[a.id];if(!d)continue;
+   const b=btn('',null,()=>open(a),'starter');
+   const img=mk('img');img.src=imageURL(a);img.alt='';b.append(img,mk('span','',d.name));list.append(b)
   }
   newBox.showModal()
  };

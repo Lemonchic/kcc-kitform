@@ -16,7 +16,7 @@ h1,h2,h3,p{margin:0}
 .bar,.subbar,.head,.tools,#assetActions,.toolbox{display:flex;align-items:center;gap:10px}
 .bar{background:var(--ink);color:var(--white);flex:none;height:70px;padding:0 clamp(20px,3.8vw,72px);z-index:5}
 .brand{font-size:23px;font-weight:740;text-decoration:none;letter-spacing:-.065em;display:flex;align-items:center;gap:12px}
-.kit{display:inline-block;width:29px;height:20px;transform:skewX(-19deg);margin:0 3px;background:linear-gradient(to right,var(--gold) 0 24%,transparent 24% 38%,var(--white) 38% 62%,transparent 62% 76%,var(--gold) 76%)}
+.bar .kit{display:inline-block;width:29px;height:20px;transform:skewX(-19deg);margin:0 3px;background:linear-gradient(to right,var(--gold) 0 24%,transparent 24% 38%,var(--white) 38% 62%,transparent 62% 76%,var(--gold) 76%)}
 .slash{background:#ffffff44;transform:skewX(-18deg);height:22px;width:1px;margin:0 9px}
 h1{font-size:19px;letter-spacing:-.04em}
 .clubname{color:#dfe9df;margin-right:14px;font-size:14px;font-weight:600;letter-spacing:-.027em}
@@ -67,7 +67,12 @@ kbd{font:13px Arial;color:var(--dim);padding:2px 6px;border:1px solid var(--line
 .tile:hover .play{background:var(--gold)}
 .play svg{width:20px;height:20px}
 .stamp{position:absolute;bottom:17px;right:15px;padding:4px 7px;font-size:12px;letter-spacing:0;border-radius:4px;font-weight:650;line-height:1.1;background:#0a1a14c9;color:white}
-.identity .wall{grid-template-columns:2.48fr 2.48fr 1fr}
+.identity .wall{grid-template-columns:7fr 4.437fr 3fr}
+.card[data-id^="kit-"] .tile img{object-fit:contain}
+#captionText{white-space:pre-line;font-size:17px;line-height:1.48;user-select:text}
+#copyCaption{align-self:flex-start}
+.pop{max-height:calc(100dvh - 130px);overflow-y:auto}
+#assetActions p:not(:empty){min-width:min(100%,180px)}
 .rides .tile img{object-position:center 35%}
 .moving *,.hand *{cursor:grab!important}
 .moving *{cursor:grabbing!important}
@@ -110,16 +115,16 @@ dialog .head small{font-size:13px;color:var(--dim);display:block;margin-top:4px}
 @media(max-width:930px){.clubname{display:none}.subbar{gap:4px}.bar,.subbar{padding:0 20px}.wall{gap:18px 13px}.tagline small{font-size:11px}.tagline{gap:3px}.group{margin-bottom:32px}.find span,.find kbd{display:none}}
 @media(max-width:700px){
  #editor .head .spacer{display:none}
- .bar{height:58px;gap:7px;padding:0 15px}.brand{font-size:18px;gap:6px}.kit{width:20px;height:15px}.slash{margin:0 3px;height:17px}
+ .bar{height:58px;gap:7px;padding:0 15px}.brand{font-size:18px;gap:6px}.bar .kit{width:20px;height:15px}.slash{margin:0 3px;height:17px}
  h1{font-size:16px}.bar .outline{border:none}.bar button{font-size:13px;padding:8px;gap:3px}#upload span{display:none}
  .subbar{height:47px;padding:0 9px 0 16px;gap:1px}nav{gap:18px}nav button{font-size:13px}.find,.subbar .icon{min-width:32px;padding:6px}
  .group h2{margin-bottom:12px;font-size:23px}
- .wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}.identity .wall{grid-template-columns:2.48fr 1fr}.identity .wall .card:first-child:not(:only-child){grid-column:1/-1}.group{margin-bottom:29px}
+ .wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}.identity .wall{grid-template-columns:1.479fr 1fr}.identity .wall .card:first-child:not(:only-child){grid-column:1/-1}.group{margin-bottom:29px}
  .rides .wall,.prints .wall{grid-template-columns:repeat(3,minmax(0,1fr))}
  .card .tile{border-radius:3px}.tagline{font-size:12px;margin-top:5px}.tagline small{display:none}
  .quick{display:none}.play{width:31px;height:31px;left:8px;bottom:8px}.play svg{width:15px;height:15px}.stamp{font-size:10px;right:6px;bottom:10px;padding:3px 4px}
  .head button{font-size:13px;gap:4px;padding:7px}.head .icon,.head button{min-width:30px}
- .stage button{padding:4px;min-height:30px;min-width:30px;top:calc(50% - 15px)}#prev{left:6px}#next{right:6px}
+ #view .head .icon,#view .head #share{padding:6px;min-width:30px;min-height:34px}
  #view .head{padding:14px;gap:5px}#view .head h2{font-size:18px}#view .head small{font-size:12px}
  #assetActions{padding:11px 12px 14px;gap:5px}#assetActions p{flex:1 0 100%;font-size:13px;margin:0 0 7px;max-width:none}
  #assetActions button,#assetActions a{padding:7px 10px;font-size:13px}.small{padding:17px 18px;font-size:14px}

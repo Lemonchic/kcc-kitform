@@ -6,7 +6,8 @@ const layouts=(()=>{
  function photo(src,x,y,w,h,angle=0,locked=false,crop=false){
    return {kind:'image',src,name:find(src).name,x:x+w/2,y:y+h/2,w,h,angle,locked,crop}
  }
- const stamp=(x,y,w,angle=-4)=>photo('cut-nameplate',x,y,w,w*1044/1736,angle);
+ const mark=find('cut-logo')||find('cut-nameplate');
+ const stamp=(x,y,w,angle=-4)=>photo(mark.id,x,y,w,w*mark.h/mark.w,angle+(mark.id==='cut-logo'?4:0));
  function type(text,x,y,w,h,angle=0,bg=black,color=oat,font='Bold',style='Cut paper'){
    return {kind:'text',text,x:x+w/2,y:y+h/2,w,h,angle,bg,color,font,style,align:'Center'}
  }
@@ -119,10 +120,27 @@ const layouts=(()=>{
   ])
  };
 
- feature.bunch.layers.find(l=>l.slot).traceable=true;
+ // The illustration can bleed behind the headline. A member's photograph
+ // gets its own clear rectangular space between the printed elements.
+ const spaces={
+  coffee:[[14,420,1052,576]],
+  report:[[14,231,1052,714]],
+  pass:[[0,614,1080,551]],
+  bunch:[[14,552,1052,530]],
+  journal:[[47,244,986,452],[44,935,465,356],[543,935,492,358]],
+  postcard:[[33,288,1014,632]],
+  weekly:[[0,270,1080,810]]
+ };
+ for(const [id,d] of Object.entries({...layoutsReports,...feature})){
+  d.layers.filter(l=>l.slot).forEach((l,i)=>{
+   const [x,y,w,h]=spaces[id][i];
+   l.window={x:x+w/2,y:y+h/2,w,h};
+  })
+ }
  const book={
   ...layoutsReports,
   ...feature,
+  ...collection.plates,
   event:portrait('Event poster',[
    photo('art-cruise',0,-44,1080,1434,0,true),
    stamp(55,60,315,-5.2),
@@ -140,7 +158,7 @@ const layouts=(()=>{
    stamp(61,56,310),
    type('Club news',716,77,298,78,3,gold,ink,'Italic'),
    type('Novice group',54,280,957,215,-4.5,oat,black,'Serif'),
-   type('Lighter route available',176,484,790,103,-2.5,gold,black,'Bold'),
+   type('Lighter route available',176,484,790,103,-2.5,gold,black,'Italic'),
    type('Sunday Ride',550,993,459,107,-4,black,oat),
    type('8.30am',631,1101,342,112,-2.2,oat,ink),
    type('Killorglin Library Square',93,1203,878,94,-2.6,fern,oat)
@@ -168,3 +186,14 @@ const layouts=(()=>{
  };
  return book
 })();
+
+// Switch once to a complete, undistorted photo. Later swaps keep any
+// framing the owner has moved in Layers. Saved projects keep their edits.
+function fitMemberPhoto(layer){
+ if(layer.window)Object.assign(layer,layer.window,{angle:0});
+ delete layer.window;
+ delete layer.outline;
+ delete layer.replacement;
+ delete layer.traceable;
+ Object.assign(layer,{fit:'Fit',edge:false,fx:.5,fy:.5,zoom:1});
+}

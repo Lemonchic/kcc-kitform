@@ -135,7 +135,13 @@ const drawPrint=(()=>{
   if(l.crop){
    if(l.fit==='Fit'){
     const scale=Math.min(w/iw,h/ih),tw=scale*iw,th=scale*ih;
-    c.fillStyle=stock;c.fillRect(0,0,w,h);c.drawImage(im,(w-tw)/2,(h-th)/2,tw,th)
+    const x=(w-tw)/2,y=(h-th)/2;
+    c.fillStyle=stock;
+    if(l.slot&&!l.edge){
+     const pad=l.border||0;
+     if(pad)c.fillRect(x-pad,y-pad,tw+2*pad,th+2*pad)
+    }else c.fillRect(0,0,w,h);
+    c.drawImage(im,x,y,tw,th)
    }else{
     const sc=Math.max(w/iw,h/ih)*Math.max(1,l.zoom||1),sw=w/sc,sh=h/sc;
     c.drawImage(im,(iw-sw)*(l.fx??.5),(ih-sh)*(l.fy??.5),sw,sh,0,0,w,h)

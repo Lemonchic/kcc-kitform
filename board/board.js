@@ -64,6 +64,7 @@ function localItem(record){
 function localId(){return 'my-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8)}
 function all(){return [...state.local,...collection.items]}
 const find=id=>all().find(a=>a.id===id);
+const sourceFor=id=>find(id)||collection.pieces?.find(a=>a.id===id);
 function imageURL(a){return a.preview||a.src}
 async function remember(record){
  let stored=true;
@@ -237,6 +238,14 @@ function linkFor(a){return location.href.split('#')[0]+'#'+encodeURIComponent(a.
 function routeTo(a){
  setHash(a&&!a.local?a.id:state.filter)
 }
+// On a narrow preview, keep navigation clear of the picture and player.
+const narrow=matchMedia('(max-width:700px)');
+function placeArrows(){
+ const nodes=[by('prev'),by('next')];
+ if(narrow.matches)by('share').before(...nodes);
+ else by('media').after(...nodes)
+}
+narrow.addEventListener('change',placeArrows);placeArrows();
 function show(a,play=false){
  if(!a)return;
  state.focus=a;
@@ -253,6 +262,17 @@ function show(a,play=false){
  }else img.alt=a.alt||a.name;
  media.replaceChildren(img);media.style.background=a.bg||'';
  const actions=by('assetActions');actions.replaceChildren(mk('p','',a.note||''));
+ if(a.cover)actions.append(btn('Cover','art',()=>show(find(a.cover))));
+ if(a.post)actions.append(btn('Facebook post',null,()=>show(find(a.post))));
+ if(a.caption)actions.append(btn('Caption','type',()=>{
+  by('captionText').textContent=a.caption;
+  by('caption').showModal()
+ }));
+ for(const [label,url] of a.extras||[]){
+  const link=btn(label,'download',null,'btn',url);
+  if(url.startsWith('media/'))link.download=url.split('/').pop();
+  actions.append(link)
+ }
  if(a.map)actions.append(btn('Route','map',()=>show(find(a.map))));
  if(a.film)actions.append(btn('Reel','play',()=>show(find(a.film),true)));
  if(a.gpx){const b=btn('GPX',null,null,'btn',a.gpx);b.download=a.gpx.split('/').pop();actions.append(b)}
@@ -275,12 +295,21 @@ function step(n){
  const deck=state.items.includes(state.focus)?state.items:all();
  const a=deck[(deck.indexOf(state.focus)+n+deck.length)%deck.length];show(a,false)
 }
+by('copyCaption').onclick=async()=>{
+ const caption=by('captionText');
+ try{await navigator.clipboard.writeText(caption.textContent);say('Caption copied.')}
+ catch{
+  const range=document.createRange(),selection=window.getSelection();
+  range.selectNodeContents(caption);selection.removeAllRanges();selection.addRange(range);
+  say('Select Copy to keep the caption.')
+ }
+};
 by('prev').onclick=()=>step(-1);by('next').onclick=()=>step(1);
 by('share').onclick=async()=>{try{await navigator.clipboard.writeText(linkFor(state.focus));say('Link copied.')}catch{window.prompt('Copy this link',linkFor(state.focus))}};
 view.addEventListener('close',()=>{if(view.open)return;by('media').replaceChildren();state.focus=null;routeTo(null)});
 document.addEventListener('keydown',e=>{
  if(e.target.matches('input,textarea,select')){if(e.key==='Escape'&&e.target.id==='query')select(state.filter);return}
- if(view.open&&!by('confirm').open){
+ if(view.open&&!by('confirm').open&&!by('caption').open){
   if(e.target.tagName!=='VIDEO'&&['ArrowLeft','ArrowRight'].includes(e.key))step(e.key==='ArrowRight'?1:-1);
   return
  }

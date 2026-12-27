@@ -5,6 +5,10 @@ const collection = {
    "All assets"
   ],
   [
+   "launch",
+   "Paper Crown"
+  ],
+  [
    "rides",
    "Rides"
   ],
@@ -36,6 +40,11 @@ const collection = {
    "cols": 3
   },
   {
+   "id": "launch",
+   "name": "Paper Crown",
+   "cols": 4
+  },
+  {
    "id": "rides",
    "name": "Sunday rides",
    "cols": 3
@@ -61,9 +70,14 @@ const collection = {
    "cols": 3
   },
   {
+   "id": "kit",
+   "name": "Puck Fair road suit",
+   "cols": 4
+  },
+  {
    "id": "cutouts",
    "name": "Cuttings",
-   "cols": 6
+   "cols": 4
   },
   {
    "id": "labels",
@@ -83,7 +97,7 @@ const collection = {
   {
    "id": "posters",
    "name": "Reel covers",
-   "cols": 3
+   "cols": 4
   },
   {
    "id": "maps",
@@ -111,6 +125,34 @@ const collection = {
    ]
   },
   {
+   "id": "missing-o",
+   "name": "The missing O",
+   "group": "identity",
+   "src": "media/KCC-The-Missing-O-Green.png",
+   "preview": "thumb/missing-o.webp",
+   "format": "PNG",
+   "w": 1760,
+   "h": 1190,
+   "layered": true,
+   "detail": "Club logo",
+   "alt": "King Puck takes the place of the O in Killorglin above a torn strip reading cycling club.",
+   "keywords": "KCC mark club logo King Puck yellow green identity crest",
+   "note": "King Puck takes the O in Killorglin. The SVG contains five movable print layers.",
+   "extras": [
+    [
+     "Transparent PNG",
+     "media/KCC-The-Missing-O.png"
+    ],
+    [
+     "Layered SVG",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-1/KCC-The-Missing-O-Layers.svg"
+    ]
+   ],
+   "tags": [
+    "facebook"
+   ]
+  },
+  {
    "id": "king",
    "name": "King Puck",
    "group": "identity",
@@ -121,6 +163,93 @@ const collection = {
    "h": 1080,
    "detail": "Profile picture",
    "alt": "The crowned King Puck on a yellow disc.",
+   "tags": [
+    "facebook"
+   ]
+  },
+  {
+   "id": "paper-crown",
+   "name": "Paper Crown",
+   "group": "launch",
+   "src": "media/crown.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-1/KCC-Paper-Crown.mp4",
+   "preview": "thumb/paper-crown.webp",
+   "w": 1080,
+   "h": 1920,
+   "aspect": "4/5",
+   "detail": "Club reveal",
+   "format": "MP4",
+   "length": "0:24",
+   "kind": "film",
+   "post": "new-look",
+   "cover": "paper-cover",
+   "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look zip",
+   "note": "King Puck unzips the Kerry hills to reveal our new road suit.",
+   "alt": "A gold paper crown on a zip between two hills. Play the Puck Fair reveal.",
+   "tags": [
+    "facebook"
+   ]
+  },
+  {
+   "id": "new-look",
+   "name": "A new look",
+   "group": "launch",
+   "src": "media/KCC-01-A-New-Look.png",
+   "preview": "thumb/new-look.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "Post 1/3",
+   "layered": true,
+   "alt": "King Puck fills the back of the green, black and yellow Puck Fair road suit beside our new club logo.",
+   "keywords": "Facebook carousel new club identity kit King Puck The missing O jersey",
+   "film": "paper-crown",
+   "note": "King Puck fills the back of the green, black and yellow Puck Fair road suit beside our new club logo.",
+   "caption": "Who took the O out of Killorglin? 👑\n\nMeet King Puck, our new club mascot. He’s claimed the O in our name and the best seat in the bunch, right on the back of our new Puck Fair road suit.\n\nHave a look at the yellow sleeves. He’s keeping an eye on us there, too.",
+   "extras": [
+    [
+     "Post ZIP",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-1/KCC-Carousel.zip"
+    ]
+   ],
+   "tags": [
+    "facebook"
+   ]
+  },
+  {
+   "id": "meet-puck",
+   "name": "Meet King Puck",
+   "group": "launch",
+   "src": "media/KCC-02-Meet-King-Puck.png",
+   "preview": "thumb/meet-puck.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "Post 2/3",
+   "layered": true,
+   "alt": "Our crowned goat mascot in a yellow sun with green paper rays.",
+   "keywords": "Facebook carousel new club identity kit King Puck The missing O jersey",
+   "film": "paper-crown",
+   "note": "Our crowned goat mascot in a yellow sun with green paper rays.",
+   "tags": [
+    "facebook"
+   ]
+  },
+  {
+   "id": "road-suit",
+   "name": "Puck Fair",
+   "group": "launch",
+   "src": "media/KCC-03-Puck-Fair.png",
+   "preview": "thumb/road-suit.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "Post 3/3",
+   "layered": true,
+   "alt": "The club road suit from the front and back. The crowned goat on the back also appears in the pattern on the yellow sleeves.",
+   "keywords": "Facebook carousel new club identity kit King Puck The missing O jersey",
+   "film": "paper-crown",
+   "note": "The club road suit from the front and back. The crowned goat on the back also appears in the pattern on the yellow sleeves.",
    "tags": [
     "facebook"
    ]
@@ -291,6 +420,24 @@ const collection = {
    ]
   },
   {
+   "id": "coffee",
+   "name": "Coffee stop",
+   "group": "reports",
+   "src": "media/KCC-Report-Coffee-stop.png",
+   "preview": "thumb/coffee.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "template": true,
+   "detail": "1 photo",
+   "keywords": "ride report template Sunday spin after collage photos Ring of Kerry",
+   "note": "Choose a café or roadside picture. The paper and coaster frame the full photograph. Your photos stay on this device.",
+   "tags": [
+    "facebook",
+    "templates"
+   ]
+  },
+  {
    "id": "report",
    "name": "Sunday spin",
    "group": "reports",
@@ -302,25 +449,25 @@ const collection = {
    "template": true,
    "detail": "1 photo",
    "keywords": "ride report template Sunday spin after collage photos Ring of Kerry",
-   "note": "Quick version. Pick one group photo and change the date, headline and caption. Your photos stay on this device.",
+   "note": "Choose one group photo and change the date, headline and caption. Your photos stay on this device.",
    "tags": [
     "facebook",
     "templates"
    ]
   },
   {
-   "id": "bunch",
-   "name": "A grand day out",
+   "id": "pass",
+   "name": "Road to the Ring",
    "group": "reports",
-   "src": "media/KCC-Report-A-grand-day-out.png",
-   "preview": "thumb/bunch.webp",
+   "src": "media/KCC-Report-Road-to-the-Ring.png",
+   "preview": "thumb/pass.webp",
    "format": "PNG",
    "w": 1080,
    "h": 1350,
    "template": true,
    "detail": "1 photo",
    "keywords": "ride report template Sunday spin after collage photos Ring of Kerry",
-   "note": "Set a group picture between the setting sun and the green paper strip. Your photos stay on this device.",
+   "note": "Choose a wide shot of the ride for the space below the ridge. Your photos stay on this device.",
    "tags": [
     "facebook",
     "templates"
@@ -345,42 +492,6 @@ const collection = {
    ]
   },
   {
-   "id": "pass",
-   "name": "Road to the Ring",
-   "group": "reports",
-   "src": "media/KCC-Report-Road-to-the-Ring.png",
-   "preview": "thumb/pass.webp",
-   "format": "PNG",
-   "w": 1080,
-   "h": 1350,
-   "template": true,
-   "detail": "1 photo",
-   "keywords": "ride report template Sunday spin after collage photos Ring of Kerry",
-   "note": "Choose a portrait road photo with the riders in the lower two thirds. Your photos stay on this device.",
-   "tags": [
-    "facebook",
-    "templates"
-   ]
-  },
-  {
-   "id": "coffee",
-   "name": "Coffee stop",
-   "group": "reports",
-   "src": "media/KCC-Report-Coffee-stop.png",
-   "preview": "thumb/coffee.webp",
-   "format": "PNG",
-   "w": 1080,
-   "h": 1350,
-   "template": true,
-   "detail": "1 photo",
-   "keywords": "ride report template Sunday spin after collage photos Ring of Kerry",
-   "note": "Choose a candid photo with a little room above the riders. Your photos stay on this device.",
-   "tags": [
-    "facebook",
-    "templates"
-   ]
-  },
-  {
    "id": "postcard",
    "name": "Sunday postcard",
    "group": "reports",
@@ -393,6 +504,24 @@ const collection = {
    "detail": "1 photo",
    "keywords": "ride report template Sunday spin after collage photos Ring of Kerry",
    "note": "Choose a landscape photo. Change the date inside the postmark. Your photos stay on this device.",
+   "tags": [
+    "facebook",
+    "templates"
+   ]
+  },
+  {
+   "id": "bunch",
+   "name": "A grand day out",
+   "group": "reports",
+   "src": "media/KCC-Report-A-grand-day-out.png",
+   "preview": "thumb/bunch.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "template": true,
+   "detail": "1 photo",
+   "keywords": "ride report template Sunday spin after collage photos Ring of Kerry",
+   "note": "Place a group picture between the setting sun and green paper. Your photos stay on this device.",
    "tags": [
     "facebook",
     "templates"
@@ -492,6 +621,110 @@ const collection = {
    "tags": []
   },
   {
+   "id": "kit-front",
+   "name": "Front",
+   "group": "kit",
+   "src": "media/KCC-Puck-Fair-Front.webp",
+   "preview": "thumb/kit-front.webp",
+   "format": "WEBP",
+   "w": 938,
+   "h": 1620,
+   "aspect": "4/5",
+   "bg": "#efeada",
+   "keywords": "suit club kit road Puck Fair sleeve eye King Puck chequer",
+   "film": "paper-crown",
+   "detail": "Puck Fair",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "kit-back",
+   "name": "Back",
+   "group": "kit",
+   "src": "media/KCC-Puck-Fair-Back.webp",
+   "preview": "thumb/kit-back.webp",
+   "format": "WEBP",
+   "w": 938,
+   "h": 1620,
+   "aspect": "4/5",
+   "bg": "#efeada",
+   "keywords": "suit club kit road Puck Fair sleeve eye King Puck chequer",
+   "film": "paper-crown",
+   "detail": "Puck Fair",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "kit-eye",
+   "name": "Sleeve detail",
+   "group": "kit",
+   "src": "media/KCC-Puck-Fair-Eye.webp",
+   "preview": "thumb/kit-eye.webp",
+   "format": "WEBP",
+   "w": 1620,
+   "h": 1620,
+   "aspect": "4/5",
+   "bg": "#efeada",
+   "keywords": "suit club kit road Puck Fair sleeve eye King Puck chequer",
+   "film": "paper-crown",
+   "detail": "Puck Fair",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "kit-king",
+   "name": "Back detail",
+   "group": "kit",
+   "src": "media/KCC-Puck-Fair-Crown.webp",
+   "preview": "thumb/kit-king.webp",
+   "format": "WEBP",
+   "w": 1620,
+   "h": 1620,
+   "aspect": "4/5",
+   "bg": "#efeada",
+   "keywords": "suit club kit road Puck Fair sleeve eye King Puck chequer",
+   "film": "paper-crown",
+   "detail": "Puck Fair",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "cut-logo",
+   "name": "Club logo",
+   "group": "cutouts",
+   "src": "media/KCC-The-Missing-O.png",
+   "preview": "thumb/cut-logo.webp",
+   "format": "PNG",
+   "w": 2000,
+   "h": 1230,
+   "aspect": "1",
+   "bg": "#075338",
+   "keywords": "The missing O club identity logo transparent King Puck",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "cut-crown",
+   "name": "Paper crown",
+   "group": "cutouts",
+   "src": "media/KCC-Paper-Crown.png",
+   "preview": "thumb/cut-crown.webp",
+   "format": "PNG",
+   "w": 567,
+   "h": 435,
+   "aspect": "1",
+   "bg": "#075338",
+   "keywords": "King Puck gold zip pull",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
    "id": "cut-lead",
    "name": "Lead rider",
    "group": "cutouts",
@@ -557,7 +790,7 @@ const collection = {
   },
   {
    "id": "cut-nameplate",
-   "name": "Club masthead",
+   "name": "Original masthead",
    "group": "cutouts",
    "src": "media/KCC-nameplate.png",
    "preview": "thumb/cut-nameplate.webp",
@@ -950,6 +1183,21 @@ const collection = {
    ]
   },
   {
+   "id": "paper-cover",
+   "name": "Paper Crown · Cover",
+   "group": "posters",
+   "src": "media/KCC-Paper-Crown-Cover.png",
+   "preview": "thumb/paper-cover.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1920,
+   "film": "paper-crown",
+   "keywords": "Puck Fair new club identity logo mascot jersey",
+   "tags": [
+    "launch"
+   ]
+  },
+  {
    "id": "tide-poster",
    "name": "High Tide · Meeting",
    "group": "posters",
@@ -1048,34 +1296,470 @@ const collection = {
    "kind": "image",
    "src": "art-crossing",
    "name": "Crossing the bridge",
-   "x": 1680.0,
-   "y": 720.0,
-   "w": 3360.0,
-   "h": 1440.0,
+   "x": 1680,
+   "y": 720,
+   "w": 3360,
+   "h": 1440,
    "angle": 0,
    "locked": true
   },
   {
    "kind": "image",
-   "src": "cut-nameplate",
-   "name": "Club masthead",
-   "x": 2300.0,
-   "y": 476.058,
-   "w": 856.0,
-   "h": 514.783,
-   "angle": -5.7,
+   "src": "cut-logo",
+   "name": "The missing O",
+   "x": 2238,
+   "y": 430,
+   "w": 980,
+   "h": 602.7,
+   "angle": 0.6,
    "locked": false
   },
   {
    "kind": "image",
    "src": "ribbon-kerry",
    "name": "Co. Kerry, Ireland",
-   "x": 2468.0,
-   "y": 763.611,
-   "w": 584.0,
-   "h": 140.556,
-   "angle": -3.9,
+   "x": 2301,
+   "y": 797,
+   "w": 612,
+   "h": 147.295,
+   "angle": -3.7,
    "locked": false
   }
- ]
+ ],
+ "pieces": [
+  {
+   "id": "print-green",
+   "name": "Club green",
+   "src": "parts/print-green.webp",
+   "w": 1760,
+   "h": 1190
+  },
+  {
+   "id": "letter-0",
+   "name": "Sun",
+   "src": "parts/letter-0.webp",
+   "w": 531,
+   "h": 531
+  },
+  {
+   "id": "letter-1",
+   "name": "Kill",
+   "src": "parts/letter-1.webp",
+   "w": 656,
+   "h": 568
+  },
+  {
+   "id": "letter-2",
+   "name": "rglin",
+   "src": "parts/letter-2.webp",
+   "w": 861,
+   "h": 630
+  },
+  {
+   "id": "letter-3",
+   "name": "King Puck",
+   "src": "parts/letter-3.webp",
+   "w": 632,
+   "h": 619
+  },
+  {
+   "id": "letter-4",
+   "name": "Cycling club",
+   "src": "parts/letter-4.webp",
+   "w": 1518,
+   "h": 596
+  },
+  {
+   "id": "cut-flag",
+   "name": "Chequered paper",
+   "src": "parts/cut-flag.webp",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "id": "label-first",
+   "name": "A new look",
+   "src": "parts/label-first.webp",
+   "w": 426,
+   "h": 130
+  },
+  {
+   "id": "label-puck",
+   "name": "Puck Fair",
+   "src": "parts/label-puck.webp",
+   "w": 387,
+   "h": 149
+  },
+  {
+   "id": "label-road",
+   "name": "Road suit",
+   "src": "parts/label-road.webp",
+   "w": 315,
+   "h": 111
+  },
+  {
+   "id": "suit-print",
+   "name": "Puck Fair · back",
+   "src": "parts/suit-print.webp",
+   "w": 1080,
+   "h": 2220
+  },
+  {
+   "id": "cut-rays",
+   "name": "Printed rays",
+   "src": "parts/cut-rays.webp",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "id": "king-crown",
+   "name": "King Puck",
+   "src": "parts/king-crown.webp",
+   "w": 785,
+   "h": 779
+  },
+  {
+   "id": "label-meet",
+   "name": "Meet",
+   "src": "parts/label-meet.webp",
+   "w": 324,
+   "h": 156
+  },
+  {
+   "id": "label-king",
+   "name": "King Puck",
+   "src": "parts/label-king.webp",
+   "w": 861,
+   "h": 338
+  },
+  {
+   "id": "label-mascot",
+   "name": "Our new club mascot",
+   "src": "parts/label-mascot.webp",
+   "w": 604,
+   "h": 128
+  },
+  {
+   "id": "cut-sun",
+   "name": "Sun and chequers",
+   "src": "parts/cut-sun.webp",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "id": "open-print",
+   "name": "Puck Fair · front",
+   "src": "parts/open-print.webp",
+   "w": 449,
+   "h": 912
+  },
+  {
+   "id": "rear-print",
+   "name": "Puck Fair · rear",
+   "src": "parts/rear-print.webp",
+   "w": 471,
+   "h": 912
+  },
+  {
+   "id": "label-fair",
+   "name": "Puck Fair",
+   "src": "parts/label-fair.webp",
+   "w": 642,
+   "h": 223
+  },
+  {
+   "id": "label-product",
+   "name": "Our new road suit",
+   "src": "parts/label-product.webp",
+   "w": 553,
+   "h": 114
+  }
+ ],
+ "plates": {
+  "missing-o": {
+   "name": "The missing O",
+   "w": 1760,
+   "h": 1190,
+   "bg": "#075338",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "print-green",
+     "name": "Club green",
+     "x": 880,
+     "y": 595,
+     "w": 1760,
+     "h": 1190,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "letter-0",
+     "name": "Sun",
+     "x": 808.3438049761246,
+     "y": 452.2304599145514,
+     "w": 392.6614727318422,
+     "h": 392.6614727318422,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "letter-1",
+     "name": "Kill",
+     "x": 405.1872329731088,
+     "y": 463.2684091480271,
+     "w": 485.3078662980648,
+     "h": 420.5277707966826,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "letter-2",
+     "name": "rglin",
+     "x": 1278.6328223171652,
+     "y": 458.5637094747424,
+     "w": 637.667755717517,
+     "h": 466.8509675797939,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "letter-3",
+     "name": "King Puck",
+     "x": 773.4204574013571,
+     "y": 383.4694646896205,
+     "w": 467.57476752953005,
+     "h": 457.8034682080925,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "letter-4",
+     "name": "Cycling club",
+     "x": 920.1708972103544,
+     "y": 814.6732847449108,
+     "w": 1124.423221915054,
+     "h": 441.5179693390299,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "new-look": {
+   "name": "A new look",
+   "w": 1080,
+   "h": 1350,
+   "bg": "#075338",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "cut-flag",
+     "name": "Chequered paper",
+     "x": 540,
+     "y": 675,
+     "w": 1080,
+     "h": 1350,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "cut-logo",
+     "name": "The missing O",
+     "x": 311,
+     "y": 261,
+     "w": 498,
+     "h": 306.27,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "label-first",
+     "name": "A new look",
+     "x": 816,
+     "y": 187,
+     "w": 426,
+     "h": 130,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "label-puck",
+     "name": "Puck Fair",
+     "x": 806.5,
+     "y": 322.5,
+     "w": 387,
+     "h": 149,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "label-road",
+     "name": "Road suit",
+     "x": 832.5,
+     "y": 426.5,
+     "w": 315,
+     "h": 111,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "shape",
+     "name": "Sun",
+     "form": "Circle",
+     "x": 449,
+     "y": 879,
+     "w": 852,
+     "h": 852,
+     "angle": 0,
+     "color": "#ffd813"
+    },
+    {
+     "kind": "image",
+     "src": "suit-print",
+     "name": "Puck Fair · back",
+     "x": 540,
+     "y": 1110,
+     "w": 1080,
+     "h": 2220,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "meet-puck": {
+   "name": "Meet King Puck",
+   "w": 1080,
+   "h": 1350,
+   "bg": "#ffd813",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "cut-rays",
+     "name": "Printed rays",
+     "x": 540,
+     "y": 675,
+     "w": 1080,
+     "h": 1350,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "king-crown",
+     "name": "King Puck",
+     "x": 536.5,
+     "y": 520.5,
+     "w": 785,
+     "h": 779,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "label-meet",
+     "name": "Meet",
+     "x": 290,
+     "y": 888,
+     "w": 324,
+     "h": 156,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "label-king",
+     "name": "King Puck",
+     "x": 533.5,
+     "y": 1038,
+     "w": 861,
+     "h": 338,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "label-mascot",
+     "name": "Our new club mascot",
+     "x": 622,
+     "y": 1216,
+     "w": 604,
+     "h": 128,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "road-suit": {
+   "name": "The Puck Fair suit",
+   "w": 1080,
+   "h": 1350,
+   "bg": "#F5EED7",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "cut-sun",
+     "name": "Sun and chequers",
+     "x": 540,
+     "y": 675,
+     "w": 1080,
+     "h": 1350,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "open-print",
+     "name": "Puck Fair · front",
+     "x": 277.5,
+     "y": 775,
+     "w": 449,
+     "h": 912,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "rear-print",
+     "name": "Puck Fair · rear",
+     "x": 798.5,
+     "y": 770,
+     "w": 471,
+     "h": 912,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "label-fair",
+     "name": "Puck Fair",
+     "x": 397,
+     "y": 138.5,
+     "w": 642,
+     "h": 223,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "label-product",
+     "name": "Our new road suit",
+     "x": 665.5,
+     "y": 238,
+     "w": 553,
+     "h": 114,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  }
+ }
 };
