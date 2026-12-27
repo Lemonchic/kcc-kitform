@@ -52,11 +52,16 @@ header .brand{border:0;padding:5px 0;background:none;color:#092e25}
 #prints button{flex:1;justify-content:flex-start;padding:6px;gap:8px;font-size:12px}
 #prints i{width:37px;height:34px;background-size:cover;background-position:center 35%;border-radius:4px}
 #prints button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.clubnav{display:flex;align-items:center;gap:21px}
+.clubnav a{display:inline-flex;align-items:center;gap:7px;min-height:35px;padding:8px 13px;border-radius:8px;background:#ffdf32;color:#092e25;text-decoration:none;font-size:14px;font-weight:700;letter-spacing:-.02em}
+.clubnav a:hover,.clubnav a:focus-visible{background:#ffea71}
+.clubnav svg{width:14px;height:14px}
+@media(max-width:580px){.clubnav>span{display:none}.clubnav a{font-size:13px}}
 </style></head>
 <body class="club">
 <div id="chooser">
  <div class="lobby">
-  <div class="mast"><div class="brand"><span class="glyph" aria-hidden="true"><i></i><i></i><i></i></span>Kitform</div>Killorglin Cycling Club</div>
+  <div class="mast"><div class="brand"><span class="glyph" aria-hidden="true"><i></i><i></i><i></i></span>Kitform</div><div class="clubnav"><span>Killorglin Cycling Club</span><a href="board/">Club board <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8h12M8 2l6 6-6 6"/></svg></a></div></div>
   <div class="pickTitle"><h1>Choose your kit</h1></div>
   <div class="models">
    <button data-kit="kcc"><img src="kcc.webp?v=91848732" alt=""><span class="modelLabel">Club colours<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></button>

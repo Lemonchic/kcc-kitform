@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#092e25">
+<title>Club board · Killorglin Cycling Club</title>
+<meta name="description" content="The Killorglin Cycling Club print collection, Sunday ride films, routes and editable club notices.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<header class="bar">
+ <a href="../" class="brand" aria-label="Back to Kitform" title="Back to Kitform"><i class="kit" aria-hidden="true"></i>Kitform</a>
+ <div class="slash"></div><h1>Club board</h1>
+ <div class="spacer"></div>
+ <div class="clubname">Killorglin Cycling Club</div>
+ <button id="upload" class="outline" aria-label="Add local artwork" title="Add artwork from this device"><i data-icon="upload"></i><span>Add image</span></button>
+ <button class="accent" id="create"><i data-icon="plus"></i>Create</button>
+ <input id="files" type="file" accept="image/png,image/webp,image/jpeg,image/gif" multiple hidden>
+</header>
+<div class="subbar">
+ <nav id="categories" aria-label="Collections"></nav>
+ <div class="spacer"></div>
+ <button class="find" aria-label="Search assets" title="Search assets (/)" id="find"><i data-icon="search"></i><span>Search</span><kbd>/</kbd></button>
+ <button class="icon" id="options" title="Board options" aria-label="Board options" aria-expanded="false"><i data-icon="more"></i></button>
+ <div class="pop" id="pop" hidden>
+  <button id="restore"><i data-icon="reset"></i>Reset positions</button>
+  <button id="help"><i data-icon="help"></i>How to use the board</button>
+  <a href="credits.html"><i data-icon="map"></i>Routes &amp; credits</a>
+  <a href="https://github.com/Lemonchic/kcc-kitform/releases/download/race-edition-1/KCC-Sunday-Rides.zip"><i data-icon="download"></i>Sunday rides ZIP</a>
+  <a href="https://github.com/Lemonchic/kcc-kitform/releases/download/race-edition-1/KCC-Facebook.zip"><i data-icon="download"></i>Facebook artwork ZIP</a>
+ </div>
+</div>
+<div id="searchbar" hidden><label><i data-icon="search"></i><input id="query" type="search" placeholder="Find a reel, post or cutting…" aria-label="Search all assets"></label><button id="findclose">Done</button></div>
+<main id="viewport" tabindex="0" aria-label="Club board">
+ <div id="bounds"><div id="paper"></div></div>
+ <div id="empty" hidden><h2>No matches</h2><button class="dark" id="clear">Show everything</button></div>
+ <noscript>Enable JavaScript to see the club board. <a href="credits.html">Open the route files</a></noscript>
+</main>
+<div class="toolbox" aria-label="Canvas tools">
+ <button class="icon" id="pointer" title="Select and move (V)" aria-label="Select and move" aria-pressed="true"><i data-icon="pointer"></i></button>
+ <button class="icon" id="pan" title="Pan (H)" aria-label="Pan" aria-pressed="false"><i data-icon="hand"></i></button>
+ <b></b>
+ <button class="icon" id="less" aria-label="Zoom out" title="Zoom out"><i data-icon="minus"></i></button>
+ <button id="zoom" title="Reset zoom">100%</button>
+ <button class="icon" id="more" aria-label="Zoom in" title="Zoom in"><i data-icon="plus"></i></button>
+ <b></b>
+ <button class="icon" id="fit" title="Fit board (F)" aria-label="Fit board"><i data-icon="fit"></i></button>
+</div>
+<dialog id="view" aria-labelledby="assetName">
+ <div class="head"><div><h2 id="assetName"></h2><small id="assetInfo"></small></div><div class="spacer"></div><button id="share" aria-label="Copy link" title="Copy link"><i data-icon="link"></i></button><button class="icon" data-close title="Close" aria-label="Close preview"><i data-icon="x"></i></button></div>
+ <div class="stage"><div id="media"></div><button id="prev" class="icon" aria-label="Previous asset"><i data-icon="left"></i></button><button id="next" class="icon" aria-label="Next asset"><i data-icon="right"></i></button></div>
+ <div id="assetActions"></div>
+</dialog>
+<dialog id="info" class="small">
+ <div class="head"><h2>Using the board</h2><button class="icon" data-close aria-label="Close"><i data-icon="x"></i></button></div>
+ <p>Click a print to see it full size. Click a reel to play with sound. Use the arrow keys to browse.</p>
+ <p>Drag a card by its handle to move it. Hold Space and drag to pan. Use the zoom controls or pinch with a trackpad. Double-click empty space to reset the zoom.</p>
+ <p>To make a ride report, open a template and choose Edit template. In Quick edit, pick your photos and change the date and headlines. Use Layers to move or crop a photo.</p>
+ <p>Click Create for a new layout, or open a template to change the words, swap the art and download a PNG.</p>
+ <p>Paste, drop or add your own images. Your changes and images stay on this device. Download anything you want to keep before clearing browser data.</p>
+ <a href="credits.html">Routes, safety notes &amp; credits ↗</a>
+</dialog>
+<dialog id="new" class="small">
+ <div class="head"><h2>Create a design</h2><button class="icon" data-close aria-label="Close"><i data-icon="x"></i></button></div>
+ <div id="starters"></div>
+ <h3>Blank canvas</h3><div id="sizes"></div>
+</dialog>
+<dialog id="editor" aria-label="Layout editor">
+ <div class="head"><button id="back" class="icon" title="Back to board" aria-label="Back to board"><i data-icon="left"></i></button>
+ <input id="title" aria-label="Design name" maxlength="70" value="Club design">
+ <div class="spacer"></div><button id="undo" class="icon" title="Undo" aria-label="Undo"><i data-icon="undo"></i></button><button id="redo" class="icon" title="Redo" aria-label="Redo"><i data-icon="redo"></i></button>
+ <button id="save" class="outline" title="Save on this device">Save<span>copy</span></button>
+ <button class="accent" id="export"><i data-icon="download"></i>PNG</button></div>
+ <div class="bench"><div class="drawing"><canvas id="canvas" tabindex="0" aria-label="Editable design canvas"></canvas><div id="size"></div></div>
+ <aside>
+  <div id="mode" hidden><button id="simple">Quick edit</button><button id="layersMode">Layers</button></div>
+  <div id="details" class="scroll" hidden></div>
+  <div class="tools"><button id="type"><i data-icon="type"></i>Text</button><button id="photo"><i data-icon="art"></i>Image</button><button id="rect"><i data-icon="block"></i>Shape</button></div>
+ <div class="scroll" id="settings"><div id="properties"></div><h3>Layers</h3><div id="layers"></div><h3>Paper</h3><div id="papercolor"></div></div></aside></div>
+</dialog>
+<dialog class="small" id="choose"><div class="head"><h2>Choose artwork</h2><button class="icon" data-close aria-label="Close"><i data-icon="x"></i></button></div><button class="dark" id="fromfile">From device</button><div id="picks"></div></dialog>
+<dialog class="small" id="confirm"><div class="head"><h2 id="confirmTitle">Remove local copy?</h2></div><p id="confirmText"></p><form method="dialog"><button value="cancel">Cancel</button><button id="approve" class="dark" value="yes">Remove</button></form></dialog>
+<output id="message" aria-live="polite"></output>
+<script src="collection.js"></script><script src="board.js"></script><script src="templates.js"></script><script src="print.js"></script><script src="editor.js"></script>
+</body></html>
