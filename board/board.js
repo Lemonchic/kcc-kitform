@@ -255,7 +255,8 @@ function show(a,play=false){
  by('assetName').textContent=a.name;
  by('assetInfo').textContent=[a.detail,a.w+' × '+a.h,video?a.length:a.format,a.local?'On this device':''].filter(Boolean).join('  ·  ');
  by('share').hidden=!!a.local||!!collection.offline;
- const img=mk(video?'video':'img');img.src=a.src;
+ const img=mk(video?'video':'img');
+ img.src=video&&a.revision?a.src+'?v='+encodeURIComponent(a.revision):a.src;
  img.onerror=()=>say('This file did not load. Check the connection and try again.');
  if(video){
   img.playsInline=true;img.controls=true;img.preload='metadata';img.poster=(a.cover&&find(a.cover)?.preview)||a.preview;

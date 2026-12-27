@@ -86,7 +86,7 @@ const collection = {
   {
    "id": "cutouts",
    "name": "Cuttings",
-   "cols": 4
+   "cols": 3
   },
   {
    "id": "labels",
@@ -160,7 +160,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-Paper-Crown.mp4",
+   "revision": "b9679bf33386",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-3/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -172,7 +173,7 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look zip",
-   "note": "Follow the bunch through the Kerry hills. King Puck’s crown unzips the pass and the new road suit comes into view.",
+   "note": "Follow the bunch into the Kerry hills. King Puck’s crown opens the pass. Look for him again on the back of the Puck Fair suit.",
    "alt": "Three riders head into the hills below King Puck and the club name. Play Paper Crown.",
    "tags": [
     "facebook"
@@ -896,6 +897,26 @@ const collection = {
    "aspect": "1",
    "bg": "#f6efd9",
    "keywords": "sticker sprite logo cutting",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "cut-flyer",
+   "name": "The Sprint",
+   "group": "cutouts",
+   "src": "media/KCC-The-Sprint.png",
+   "preview": "thumb/cut-flyer.webp",
+   "format": "PNG",
+   "w": 864,
+   "h": 1147,
+   "film": "paper-crown",
+   "aspect": "1",
+   "bg": "#f6efd9",
+   "keywords": "yellow green jersey cyclist modern racing bicycle sprite sticker Sunday",
+   "detail": "Transparent rider",
+   "alt": "A single rider in a green jersey, yellow sleeves and a white helmet banks through a bend.",
+   "note": "The rider from Paper Crown. Place this transparent cutting over a road or add it to a design in Layers.",
    "tags": [
     "cutouts"
    ]
