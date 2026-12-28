@@ -169,8 +169,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "a6cb500b41e4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-10/KCC-Paper-Crown.mp4",
+   "revision": "55cebd225284",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-11/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -182,7 +182,7 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "A pencil crown turns to gold between the horns. Watch the checks at the waist lift to show both sides of the Puck Fair suit. King Puck jumps off the back and lands on the club name. Music by the club studio, On the Rivet.",
+   "note": "A pencil crown turns to gold between the horns. Follow the check band around the Puck Fair suit. As the front turns away, King Puck comes into view on the back and jumps onto the club name. Music by the club studio, On the Rivet.",
    "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
@@ -1638,16 +1638,16 @@ const collection = {
    "id": "art-dark-hills",
    "name": "The last three · Dusk",
    "group": "art",
-   "src": "media/KCC-Three-at-Dusk.png",
+   "src": "media/KCC-Three-at-Dusk.jpg",
    "preview": "thumb/art-dark-hills.webp",
-   "format": "PNG",
-   "w": 756,
-   "h": 1344,
+   "format": "JPG",
+   "w": 1512,
+   "h": 2688,
    "film": "paper-crown",
    "detail": "Scene artwork",
    "alt": "Three cyclists in the valley below a bottle-green sky.",
    "keywords": "mountain landscape hills cycling rider Kerry sun valley backdrop sky closing comments green",
-   "note": "Three cyclists in the valley below a bottle-green sky. The closing page from Paper Crown without lettering.",
+   "note": "The bottle-green sky behind the closing question in Paper Crown. Pair it with The last three for the original hillside and riders.",
    "tags": [
     "prints"
    ]
@@ -1683,7 +1683,7 @@ const collection = {
    "detail": "Scene artwork",
    "alt": "Three cyclists ride downhill through green and gold hills below a broad green sky.",
    "keywords": "Puck Fair landscape valley mountains grass poster green and yellow hills illustration cycling road checkers ride",
-   "note": "Three cyclists ride downhill through green and gold hills below a broad green sky. Download the full artwork without lettering.",
+   "note": "The original valley print. Its fine grass, tarmac and three cyclists fill the lower half of the closing page in Paper Crown.",
    "tags": [
     "prints"
    ]
