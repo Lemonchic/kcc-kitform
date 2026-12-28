@@ -160,21 +160,21 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "13d5ee2add96",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-4/KCC-Paper-Crown.mp4",
+   "revision": "cae2d21ce7d2",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-5/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
    "detail": "Club reveal",
    "format": "MP4",
-   "length": "0:24",
+   "length": "0:20",
    "kind": "film",
    "post": "new-look",
    "cover": "paper-cover",
-   "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look sunrise reflection",
-   "note": "Three riders cross a mirrored lens. A glint on King Puck’s crown becomes the sun over the Kerry hills. Watch the goat on the back of the Puck Fair suit become the club logo.",
-   "alt": "Three riders head into the hills below King Puck and the club name. Play Paper Crown.",
+   "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
+   "note": "Three riders cross a mirrored lens. Look for King Puck’s eye in the yellow sleeve of the Puck Fair suit. The goat on the back lifts away to take his place above the club name.",
+   "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
    ]
@@ -910,13 +910,12 @@ const collection = {
    "format": "PNG",
    "w": 864,
    "h": 1147,
-   "film": "paper-crown",
    "aspect": "1",
    "bg": "#f6efd9",
    "keywords": "yellow green jersey cyclist modern racing bicycle sprite sticker Sunday",
    "detail": "Transparent rider",
    "alt": "A single rider in a green jersey, yellow sleeves and a white helmet banks through a bend.",
-   "note": "The rider from Paper Crown. Place this transparent cutting over a road or add it to a design in Layers.",
+   "note": "A rider study for Paper Crown. Place this transparent cutting over a road.",
    "tags": [
     "cutouts"
    ]
@@ -1087,6 +1086,26 @@ const collection = {
    ]
   },
   {
+   "id": "press-county",
+   "name": "Co. Kerry, Ireland · Press",
+   "group": "press",
+   "src": "media/KCC-County-Press.png",
+   "preview": "thumb/press-county.webp",
+   "format": "PNG",
+   "w": 1493,
+   "h": 640,
+   "film": "paper-crown",
+   "aspect": "2.08",
+   "bg": "#eae7dc",
+   "detail": "Letterpress",
+   "alt": "Co. Kerry, Ireland in black ink on torn yellow paper.",
+   "keywords": "torn paper county title Ireland ink MJ Midjourney textured print Kerry",
+   "note": "The county strip from the closing shot of Paper Crown. Drag it into a design or download the transparent PNG.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
    "id": "art-lens",
    "name": "Through the lens",
    "group": "art",
@@ -1105,6 +1124,24 @@ const collection = {
    ]
   },
   {
+   "id": "art-home-road",
+   "name": "The home road",
+   "group": "art",
+   "src": "media/KCC-Home-Road.png",
+   "preview": "thumb/art-home-road.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1920,
+   "film": "paper-crown",
+   "detail": "Film still",
+   "keywords": "road Kerry lake hills green mountains closing",
+   "alt": "An ivory road winds through green Kerry hills below a flash of orange water.",
+   "note": "The closing landscape of Paper Crown without the club mark or lettering.",
+   "tags": [
+    "prints"
+   ]
+  },
+  {
    "id": "art-dawn",
    "name": "First light",
    "group": "art",
@@ -1113,11 +1150,10 @@ const collection = {
    "format": "PNG",
    "w": 1080,
    "h": 1920,
-   "film": "paper-crown",
-   "detail": "Film still",
+   "detail": "Study",
    "keywords": "reel print Kerry sunrise sun sprint rider bank road pass",
    "alt": "A green and yellow rider banks into a bend below the rising orange sun.",
-   "note": "The pass at sunrise, just before the headline lands in Paper Crown.",
+   "note": "A rider study for Paper Crown, set on the pass at sunrise.",
    "tags": [
     "prints"
    ]
