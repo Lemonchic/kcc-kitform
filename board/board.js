@@ -292,7 +292,12 @@ function show(a,play=false){
  if(rides.length>1){
   for(const ride of rides)actions.append(btn(ride.name,'play',()=>show(ride,true)));
  }else if(a.film)actions.append(btn('Reel','play',()=>show(find(a.film),true)));
- if(a.gpx){const b=btn('GPX',null,null,'btn',a.gpx);b.download=a.gpx.split('/').pop();actions.append(b)}
+ if(a.gpx){
+   const url=assetURL({revision:a.gpxRevision},a.gpx)
+   const b=btn('GPX',null,null,'btn',url)
+   b.download=a.gpx.split('/').pop()
+   actions.append(b)
+ }
  if(!video)actions.append(btn(a.template?'Edit template':a.project?'Edit design':a.layered?'Edit layers':'Edit a copy','edit',()=>{view.close();studio.open(a)}));
  if(a.local){
   const trash=ico('Remove from this device','trash',async()=>{

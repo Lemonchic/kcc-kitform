@@ -382,12 +382,12 @@ const collection = {
    "tags": [
     "motion"
    ],
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Half-Eight.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Half-Eight.mp4",
    "revision": "0ec5e0394b03",
    "study": {
     "src": "media/half.mp4",
     "revision": "c1fdcacbc181",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Half-Eight-3D.mp4"
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Half-Eight-3D.mp4"
    },
    "scene": {
     "note": "The sun becomes a clock. Follow the road past the lakes, then the main group route to Molls Gap via Ladies View.",
@@ -396,14 +396,15 @@ const collection = {
     "duration": 34
    },
    "map": "glass-route",
-   "gpx": "media/KCC-Molls-Gap.gpx"
+   "gpx": "media/KCC-Molls-Gap.gpx",
+   "gpxRevision": "e205bac6bf36"
   },
   {
    "id": "tide",
    "name": "High Tide",
    "group": "rides",
    "src": "media/paper-tide.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-High-Tide.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-High-Tide.mp4",
    "preview": "thumb/paper-tide.webp",
    "w": 1080,
    "h": 1920,
@@ -412,7 +413,7 @@ const collection = {
    "format": "MP4",
    "length": "0:26",
    "kind": "film",
-   "keywords": "Out & back Inch Beach video main group Seabird paper cut 3D study",
+   "keywords": "Out & back Inch Beach video main group Seabird paper cut 3D study compass",
    "gpx": "media/KCC-Inch-Beach-Out-and-Back.gpx",
    "map": "tide-route",
    "note": "Out & back · Main group · 66 km, about 260 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
@@ -420,27 +421,28 @@ const collection = {
     "motion"
    ],
    "post": "tide-post",
-   "object": "tide",
-   "revision": "42510d7fd11a",
+   "object": "compass",
+   "revision": "c3f89655b2f7",
    "study": {
     "src": "media/tide.mp4",
     "revision": "56610c89a14b",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-High-Tide-3D.mp4"
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-High-Tide-3D.mp4"
    },
-   "alt": "Three riders follow the line of the waves towards Inch Beach.",
+   "alt": "A compass lifts off the lead rider’s wheel and finds north over the road to Inch Beach.",
    "scene": {
-    "note": "A line of riders follows the tide. A wave opens the 66 km route to Inch Beach and back, then the group stops for coffee.",
-    "cut": 18.3,
-    "routeAt": 3.85,
+    "note": "The lead rider’s wheel becomes a compass. It finds north as the 66 km route to Inch Beach opens beneath it.",
+    "cut": 3.1,
+    "routeAt": 4.92,
     "duration": 26.5
-   }
+   },
+   "gpxRevision": "411317287b23"
   },
   {
    "id": "wind",
    "name": "Trade Winds",
    "group": "rides",
    "src": "media/paper-wind.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Trade-Winds.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Trade-Winds.mp4",
    "preview": "thumb/paper-wind.webp",
    "w": 1080,
    "h": 1920,
@@ -449,7 +451,7 @@ const collection = {
    "format": "MP4",
    "length": "0:27",
    "kind": "film",
-   "keywords": "Loop via Camp Inch Beach video main group Tralee paper cut 3D study",
+   "keywords": "Loop via Camp Inch Beach video main group Tralee paper cut 3D study bell",
    "gpx": "media/KCC-Inch-Beach-Loop.gpx",
    "map": "wind-route",
    "note": "Loop via Camp · Main group · 97 km, about 710 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
@@ -458,70 +460,72 @@ const collection = {
    ],
    "post": "wind-post",
    "object": "mill",
-   "revision": "53b8ba2a0989",
+   "revision": "d75fdbd1e1b0",
    "study": {
     "src": "media/wind.mp4",
     "revision": "97c342fd977b",
     "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Trade-Winds-3D.mp4"
    },
-   "alt": "A windmill over the village with yellow and ivory sails and green checks.",
+   "alt": "The sails of a windmill turn into the Inch loop. The last lap bell leads the riders into the final climb.",
    "scene": {
-    "note": "The sails catch the wind and open the 97 km loop to Inch Beach, over Camp and home through Tralee.",
-    "cut": 3,
-    "routeAt": 4.35,
+    "note": "The windmill opens the 97 km loop via Camp and Tralee. A lap bell swings across the last climb into Killorglin.",
+    "cut": 20.73,
+    "routeAt": 5.37,
     "duration": 27
-   }
+   },
+   "gpxRevision": "209d1b0d6d5d"
   },
   {
    "id": "line",
-   "name": "Tight Lines",
+   "name": "The Back Pages",
    "group": "rides",
    "src": "media/paper-line.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Tight-Lines.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-The-Back-Pages.mp4",
    "preview": "thumb/paper-line.webp",
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
-   "detail": "Caragh Lake · 42 km",
+   "detail": "Caragh Lake · 67 km",
    "format": "MP4",
    "length": "0:32",
    "kind": "film",
-   "keywords": "Tight Lines Caragh Lake Via Glencar Sunday Ride 3D main group novice reel music",
+   "keywords": "The Back Pages Caragh Lake Via Glencar Sunday Ride 3D main group novice book music race scrapbook 1955 Rás history",
    "gpx": "media/KCC-Caragh-Lake.gpx",
    "map": "motion-relief-line",
-   "note": "Caragh Lake via Glencar. Main group, about 42 km with 360 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "note": "Caragh Lake via Glencar. Main group, about 67 km with 500 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
    "tags": [
     "motion"
    ],
    "post": "motion-cover-line",
-   "object": "reel",
-   "alt": "The line slips from a brass fly reel and lands on the start of the ride at Killorglin.",
+   "object": "book",
+   "alt": "A club scrapbook turns from the 1955 Rás to the main group route around Caragh Lake.",
    "scene": {
-    "note": "The line slips from a brass fly reel and lands on the start of the ride at Killorglin.",
-    "cut": 5.88,
+    "note": "A club scrapbook turns from the 1955 Rás to the main group route around Caragh Lake.",
+    "cut": 5.93,
     "routeAt": 9.1,
     "duration": 32
    },
-   "revision": "dff7bd93613a"
+   "revision": "0cba205bc1a8",
+   "gpxRevision": "1b4b28aa488f"
   },
   {
    "id": "wing",
    "name": "Wingbeat",
    "group": "rides",
    "src": "media/paper-wing.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Wingbeat.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Wingbeat.mp4",
    "preview": "thumb/paper-wing.webp",
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
-   "detail": "Rossbeigh · 36 km",
+   "detail": "Rossbeigh · 60 km",
    "format": "MP4",
    "length": "0:30",
    "kind": "film",
    "keywords": "Wingbeat Rossbeigh Via Glenbeigh Sunday Ride 3D main group novice gull music",
    "gpx": "media/KCC-Rossbeigh.gpx",
    "map": "motion-relief-wing",
-   "note": "Rossbeigh via Glenbeigh. Main group, about 36 km with 170 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "note": "Rossbeigh via Glenbeigh. Main group, about 60 km with 460 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
    "tags": [
     "motion"
    ],
@@ -534,14 +538,15 @@ const collection = {
     "routeAt": 8.44,
     "duration": 30
    },
-   "revision": "7bed41c9f821"
+   "revision": "39f93ee9010b",
+   "gpxRevision": "fad6bff8ff1f"
   },
   {
    "id": "glass",
    "name": "Looking Glass",
    "group": "motion",
    "src": "media/paper-glass.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Looking-Glass.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Looking-Glass.mp4",
    "preview": "thumb/paper-glass.webp",
    "w": 1080,
    "h": 1920,
@@ -571,7 +576,8 @@ const collection = {
     "cut": 3.85,
     "routeAt": 4.12,
     "duration": 28
-   }
+   },
+   "gpxRevision": "e205bac6bf36"
   },
   {
    "id": "motion-cover-half",
@@ -600,17 +606,18 @@ const collection = {
    "src": "media/KCC-In-Motion-cover-tide.png",
    "preview": "thumb/motion-cover-tide.webp",
    "format": "PNG",
-   "w": 1080,
-   "h": 1350,
-   "detail": "3D print",
+   "w": 2160,
+   "h": 2700,
+   "detail": "Sunday Ride",
    "note": "Inch Beach, out and back. The front wheel meets the line of the coast.",
-   "alt": "Inch Beach, out and back. The front wheel meets the line of the coast.",
-   "object": "wheel",
+   "alt": "A brass compass above three riders on the road to Inch Beach. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "object": "compass",
    "film": "tide",
    "tags": [
     "facebook"
    ],
-   "keywords": "3D motion print wheel Inch Beach, out and back. The front wheel meets the line of the coast."
+   "keywords": "Inch Beach compass coast 3D Sunday ride out and back",
+   "revision": "55cc808d60cd"
   },
   {
    "id": "motion-cover-wind",
@@ -633,7 +640,7 @@ const collection = {
   },
   {
    "id": "motion-cover-line",
-   "name": "Tight Lines",
+   "name": "The Back Pages",
    "group": "motion",
    "src": "media/KCC-In-Motion-cover-line.png",
    "preview": "thumb/motion-cover-line.webp",
@@ -641,15 +648,16 @@ const collection = {
    "w": 2160,
    "h": 2700,
    "detail": "Sunday Ride",
-   "note": "Caragh Lake via Glencar. Main group, about 42 km with 360 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
-   "alt": "The line slips from a brass fly reel and lands on the start of the ride at Killorglin. Sunday at 8.30am at Killorglin Library Square. All welcome.",
-   "object": "reel",
+   "note": "Caragh Lake via Glencar. Main group, about 67 km with 500 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "alt": "A green scrapbook with a pinned KCC race number against Caragh Lake. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "object": "book",
    "film": "line",
    "tags": [
     "facebook"
    ],
-   "keywords": "3D poster reel Caragh Lake Via Glencar Sunday Ride print",
-   "caption": "Sunday Ride  /  Caragh Lake via Glencar\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 42 km with 360 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!"
+   "keywords": "3D poster book Caragh Lake Via Glencar Sunday Ride print",
+   "caption": "Sunday Ride  /  Caragh Lake via Glencar\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 67 km with 500 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!",
+   "revision": "8ba6f049e93c"
   },
   {
    "id": "motion-cover-wing",
@@ -661,15 +669,16 @@ const collection = {
    "w": 2160,
    "h": 2700,
    "detail": "Sunday Ride",
-   "note": "Rossbeigh via Glenbeigh. Main group, about 36 km with 170 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
-   "alt": "A gull races a rider’s shadow along the coast, then banks over Rossbeigh Strand. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "note": "Rossbeigh via Glenbeigh. Main group, about 60 km with 460 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "alt": "A gull banks over a breaking wave at Rossbeigh. Sunday at 8.30am at Killorglin Library Square. All welcome.",
    "object": "gull",
    "film": "wing",
    "tags": [
     "facebook"
    ],
    "keywords": "3D poster gull Rossbeigh Via Glenbeigh Sunday Ride print",
-   "caption": "Sunday Ride  /  Rossbeigh via Glenbeigh\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 36 km with 170 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!"
+   "caption": "Sunday Ride  /  Rossbeigh via Glenbeigh\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 60 km with 460 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!",
+   "revision": "30e8a61df6ac"
   },
   {
    "id": "motion-cover-glass",
@@ -752,16 +761,16 @@ const collection = {
   },
   {
    "id": "motion-relief-line",
-   "name": "Caragh Lake · 42 km",
+   "name": "Caragh Lake · 67 km",
    "group": "motion",
    "src": "media/KCC-In-Motion-relief-line.png",
    "preview": "thumb/motion-relief-line.webp",
    "format": "PNG",
    "w": 2160,
    "h": 2700,
-   "detail": "42 km · 360 m",
-   "note": "Caragh Lake via Glencar. Main group, about 42 km with 360 m of climbing. A lighter route is available for the novice group. Proposed course. Check conditions with the club before riding.",
-   "alt": "North-up map and elevation profile of the 42 km main group route to Caragh Lake.",
+   "detail": "67 km · 500 m",
+   "note": "Caragh Lake via Glencar. Main group, about 67 km with 500 m of climbing. A lighter route is available for the novice group. Proposed course. Check conditions with the club before riding.",
+   "alt": "North-up map and elevation profile of the 67 km main group route to Caragh Lake.",
    "object": "line",
    "film": "line",
    "gpx": "media/KCC-Caragh-Lake.gpx",
@@ -769,20 +778,22 @@ const collection = {
     "facebook",
     "maps"
    ],
-   "keywords": "North-up route GPX elevation Caragh Lake Via Glencar"
+   "keywords": "North-up route GPX elevation Caragh Lake Via Glencar",
+   "revision": "ec7e246727cf",
+   "gpxRevision": "1b4b28aa488f"
   },
   {
    "id": "motion-relief-wing",
-   "name": "Rossbeigh · 36 km",
+   "name": "Rossbeigh · 60 km",
    "group": "motion",
    "src": "media/KCC-In-Motion-relief-wing.png",
    "preview": "thumb/motion-relief-wing.webp",
    "format": "PNG",
    "w": 2160,
    "h": 2700,
-   "detail": "36 km · 170 m",
-   "note": "Rossbeigh via Glenbeigh. Main group, about 36 km with 170 m of climbing. A lighter route is available for the novice group. Proposed course. Check conditions with the club before riding.",
-   "alt": "North-up map and elevation profile of the 36 km main group route to Rossbeigh.",
+   "detail": "60 km · 460 m",
+   "note": "Rossbeigh via Glenbeigh. Main group, about 60 km with 460 m of climbing. A lighter route is available for the novice group. Proposed course. Check conditions with the club before riding.",
+   "alt": "North-up map and elevation profile of the 60 km main group route to Rossbeigh.",
    "object": "wing",
    "film": "wing",
    "gpx": "media/KCC-Rossbeigh.gpx",
@@ -790,7 +801,9 @@ const collection = {
     "facebook",
     "maps"
    ],
-   "keywords": "North-up route GPX elevation Rossbeigh Via Glenbeigh"
+   "keywords": "North-up route GPX elevation Rossbeigh Via Glenbeigh",
+   "revision": "0f76d7643196",
+   "gpxRevision": "fad6bff8ff1f"
   },
   {
    "id": "motion-clock",
@@ -1028,7 +1041,8 @@ const collection = {
    "note": "Inch Beach · Out & back. Proposed course. Check conditions with the club before riding.",
    "tags": [
     "facebook"
-   ]
+   ],
+   "gpxRevision": "411317287b23"
   },
   {
    "id": "wind-route",
@@ -1046,7 +1060,8 @@ const collection = {
    "note": "Inch Beach · Loop via Camp. Proposed course. Check conditions with the club before riding.",
    "tags": [
     "facebook"
-   ]
+   ],
+   "gpxRevision": "209d1b0d6d5d"
   },
   {
    "id": "glass-route",
@@ -1064,7 +1079,8 @@ const collection = {
    "note": "Molls Gap · Via Ladies View. Proposed course. Check conditions with the club before riding.",
    "tags": [
     "facebook"
-   ]
+   ],
+   "gpxRevision": "e205bac6bf36"
   },
   {
    "id": "coffee",
@@ -2268,7 +2284,8 @@ const collection = {
    "keywords": "Inch Beach Out & back elevation north up",
    "tags": [
     "rides"
-   ]
+   ],
+   "gpxRevision": "411317287b23"
   },
   {
    "id": "wind-topo",
@@ -2284,7 +2301,8 @@ const collection = {
    "keywords": "Inch Beach Loop via Camp elevation north up",
    "tags": [
     "rides"
-   ]
+   ],
+   "gpxRevision": "209d1b0d6d5d"
   },
   {
    "id": "glass-topo",
@@ -2300,7 +2318,8 @@ const collection = {
    "keywords": "Molls Gap Via Ladies View elevation north up",
    "tags": [
     "rides"
-   ]
+   ],
+   "gpxRevision": "e205bac6bf36"
   }
  ],
  "cover": [
