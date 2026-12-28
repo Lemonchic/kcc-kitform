@@ -160,8 +160,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "bbc8210986ad",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-6/KCC-Paper-Crown.mp4",
+   "revision": "44cb8e29be33",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-7/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -173,7 +173,7 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "Three riders cross a mirrored lens. Follow King Puck’s eye onto the yellow sleeve and the green and white checks around the suit. The goat on the back lifts away to take his place above the club name.",
+   "note": "Three riders cross a mirrored lens. Follow King Puck’s eye onto the yellow sleeve and the green and white checks around the suit. King Puck lifts off the back to join the club name. What do you think? Let us know in the comments below.",
    "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
@@ -1100,7 +1100,67 @@ const collection = {
    "detail": "Letterpress",
    "alt": "Co. Kerry, Ireland in black ink on torn yellow paper.",
    "keywords": "torn paper county title Ireland ink MJ Midjourney textured print Kerry",
-   "note": "The county strip from the closing shot of Paper Crown. Drag it into a design or download the transparent PNG.",
+   "note": "A county strip for the club’s evergreen artwork. Drag it into a design or download the transparent PNG.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "press-hello",
+   "name": "We’ve got something new.",
+   "group": "press",
+   "src": "media/KCC-Something-New-Press.png",
+   "preview": "thumb/press-hello.webp",
+   "format": "PNG",
+   "w": 1493,
+   "h": 640,
+   "film": "paper-crown",
+   "aspect": "2.08",
+   "bg": "#eae7dc",
+   "detail": "Letterpress",
+   "alt": "We’ve got something new. Black ink on torn ivory paper.",
+   "keywords": "torn paper launch lettering cutout announcement introduction end card comments press film ink ivory",
+   "note": "A transparent paper cutting from Paper Crown. Add it to the board or download the PNG.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "press-ask",
+   "name": "What do you think?",
+   "group": "press",
+   "src": "media/KCC-What-Do-You-Think-Press.png",
+   "preview": "thumb/press-ask.webp",
+   "format": "PNG",
+   "w": 1493,
+   "h": 640,
+   "film": "paper-crown",
+   "aspect": "2.08",
+   "bg": "#eae7dc",
+   "detail": "Letterpress",
+   "alt": "What do you think? Black ink on torn yellow paper.",
+   "keywords": "torn paper launch lettering cutout announcement introduction end card comments press film ink yellow",
+   "note": "A transparent paper cutting from Paper Crown. Add it to the board or download the PNG.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "press-tell",
+   "name": "Let us know in the comments below.",
+   "group": "press",
+   "src": "media/KCC-Comments-Press.png",
+   "preview": "thumb/press-tell.webp",
+   "format": "PNG",
+   "w": 1493,
+   "h": 640,
+   "film": "paper-crown",
+   "aspect": "2.08",
+   "bg": "#eae7dc",
+   "detail": "Letterpress",
+   "alt": "Let us know in the comments below. Black ink on torn ivory paper.",
+   "keywords": "torn paper launch lettering cutout announcement introduction end card comments press film ink ivory",
+   "note": "A transparent paper cutting from Paper Crown. Add it to the board or download the PNG.",
    "tags": [
     "cutouts"
    ]
