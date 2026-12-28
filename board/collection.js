@@ -160,8 +160,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "609f239266db",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-8/KCC-Paper-Crown.mp4",
+   "revision": "43b09b9fc74c",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-9/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -173,7 +173,7 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "Spot the little crown above the riders. Follow King Puck’s eye onto the sleeve and see the checks turn into a winding road. He leaps off the suit to take his place above the club name. The instrumental is On the Rivet.",
+   "note": "Spot the little crown above the riders. Watch the poster open onto the yellow sleeve and see the checks turn into a winding road. He leaps off the suit to take his place above the club name. The instrumental is On the Rivet.",
    "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
@@ -1263,6 +1263,64 @@ const collection = {
    "note": "A transparent cutting from Paper Crown. A three-point crown drawn in yellow wax pencil.",
    "tags": [
     "cutouts"
+   ]
+  },
+  {
+   "id": "press-glow",
+   "name": "What do you think? · Lemon",
+   "group": "press",
+   "src": "media/KCC-Your-Thoughts-Lemon.png",
+   "preview": "thumb/press-glow.webp",
+   "format": "PNG",
+   "w": 1248,
+   "h": 831,
+   "film": "paper-crown",
+   "aspect": "1.72",
+   "bg": "#043323",
+   "detail": "Paper Crown",
+   "alt": "A bright lemon question for the darker sky. What do you think? · Lemon",
+   "keywords": "hand drawn red pencil ink lettering film comments question answer Paper Crown",
+   "note": "A transparent cutting from Paper Crown. A bright lemon question for the darker sky.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "press-red",
+   "name": "Down here · Red",
+   "group": "press",
+   "src": "media/KCC-Red-Arrows.png",
+   "preview": "thumb/press-red.webp",
+   "format": "PNG",
+   "w": 1248,
+   "h": 831,
+   "film": "paper-crown",
+   "aspect": "1.72",
+   "bg": "#f1e7c7",
+   "detail": "Paper Crown",
+   "alt": "Two strokes of red pencil point down the page. Down here · Red",
+   "keywords": "hand drawn red pencil ink lettering film comments question answer Paper Crown",
+   "note": "A transparent cutting from Paper Crown. Two strokes of red pencil point down the page.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "art-dark-hills",
+   "name": "The last three · Dusk",
+   "group": "art",
+   "src": "media/KCC-Three-at-Dusk.png",
+   "preview": "thumb/art-dark-hills.webp",
+   "format": "PNG",
+   "w": 756,
+   "h": 1344,
+   "film": "paper-crown",
+   "detail": "Scene artwork",
+   "alt": "Three cyclists in the valley below a bottle-green sky.",
+   "keywords": "mountain landscape hills cycling rider Kerry sun valley backdrop sky closing comments green",
+   "note": "Three cyclists in the valley below a bottle-green sky. The closing page from Paper Crown without lettering.",
+   "tags": [
+    "prints"
    ]
   },
   {

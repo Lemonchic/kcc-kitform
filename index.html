@@ -1,80 +1,356 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Choose your kit · Killorglin Cycling Club</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Puck Fair · Killorglin Cycling Club</title>
+<meta name="description" content="Meet King Puck, follow the print onto the new Killorglin Cycling Club road suit and turn the kit in 3D.">
+<meta name="theme-color" content="#f0ead4">
+<meta property="og:title" content="Puck Fair · Killorglin Cycling Club">
+<meta property="og:description" content="See the new club design, from the Kerry hills to the back of our jersey.">
+<meta property="og:image" content="https://lemonchic.github.io/kcc-kitform/board/media/KCC-01-A-New-Look.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="board/mark.svg"><link rel="preload" href="story/dm-sans.woff2?v=b5f52e5eba" as="font" type="font/woff2" crossorigin>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#191a21;background:#fff;font:14px Arial,Helvetica,sans-serif;--line:#e6e6ea;--accent:#6745db;--paper:#f4f4f6;overflow:hidden}button,select,input{font:inherit;color:inherit}button,select,.file{cursor:pointer;background:white;border:1px solid var(--line);border-radius:9px;font-weight:600;padding:10px 13px;font-size:13px;transition:background .15s}button:hover,.file:hover{background:#eeeef3}button:disabled{opacity:.34;cursor:default}button.active{background:#22232b;color:white}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #8063ed;outline-offset:2px}svg{display:block;width:18px;height:18px;flex-shrink:0}button,.row,.file,header,nav,.tools,.seg,.brand{display:flex;align-items:center;gap:9px}.spread{justify-content:space-between}.ghost{border:none;background:none;padding:9px}.primary{background:#1b1b22;color:white;border:0;padding:12px 19px}.primary:hover{background:#383945}.sep{width:1px;height:22px;background:var(--line);margin:0 10px}.brand{font-size:23px;font-weight:800;letter-spacing:-1.35px}.glyph{display:inline-flex;transform:skew(-22deg);gap:3px;margin:0 5px}.glyph i{width:7px;height:21px;background:#1f1f26}.glyph i:last-child{background:#8059ed}header{height:70px;padding:0 26px;border-bottom:1px solid var(--line)}.crumb{color:#797980;font-weight:500;font-size:13px}.space{flex:1}.project{font-weight:600;font-size:13px}.app{height:calc(100dvh - 70px);display:grid;grid-template-columns:1fr 360px}main{position:relative;min-width:0;isolation:isolate;overflow:hidden;background:#ededee}#stage{position:absolute;inset:0;touch-action:none;width:100%;height:100%;cursor:grab}#stage:active{cursor:grabbing}.meta{position:absolute;left:30px;top:28px;pointer-events:none;color:var(--ui,#22232b);max-width:29%}.kicker{display:flex;align-items:center;gap:8px;font-size:10px;font-weight:bold;letter-spacing:1.75px}.kicker:before{content:'';background:#9461db;border-radius:99px;width:8px;height:8px}h1{font-size:clamp(23px,2.1vw,36px);letter-spacing:-1.3px;margin:10px 0 6px}.meta small{font-size:13px;opacity:.65}.tools,.seg{padding:5px;border:1px solid #0001;box-shadow:0 4px 16px #22223109;background:#fffffff5;border-radius:13px;gap:2px}.tools button,.seg button{border:0;background:transparent;padding:10px 12px}.seg button.active,.tools button.active{background:#22232b;color:white}.tools button:hover:not(.active),.seg button:hover:not(.active){background:#eeeef1}.tools{position:absolute;right:22px;top:22px;flex-direction:column}.tools button{padding:10px}.tools span{font-size:10px;padding:3px 0;color:#62646d}.seg{position:absolute;bottom:24px;left:50%;transform:translateX(-50%)}.seg .sep{margin:0 5px}.seg button{font-size:12px;white-space:nowrap}.hint{position:absolute;bottom:30px;left:24px;color:var(--ui,#22232b);opacity:.6;font-size:11px;line-height:1.6;pointer-events:none}aside{background:white;border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0}nav{height:63px;flex:none;border-bottom:1px solid var(--line);padding:0 18px;justify-content:space-between}nav button{height:100%;border:0;border-bottom:2px solid transparent;border-radius:0;font-size:13px;color:#777982;gap:6px;padding:0 6px}nav button.chosen{color:#1a1922;border-color:#191920}nav svg{width:16px}#panel{overflow-y:auto;flex:1;scrollbar-width:thin;padding:0 22px 26px}section{border-bottom:1px solid var(--line);padding:21px 0}section:last-child{border-bottom:0}h2{font-size:16px;letter-spacing:-.4px;margin:0}h3{font-size:13px;margin:0}p,.muted{color:#767780;line-height:1.5;font-size:12px}p{margin:8px 0 12px}.link{color:var(--accent);border:0;background:transparent;padding:6px 3px;font-size:12px}.layer{display:flex;align-items:center;height:54px;gap:11px;border-bottom:1px solid #f1f1f3}.layer:last-child{border:0}.layer>button:first-child{padding:0;border:0;flex:1;min-width:0;gap:12px;font-weight:600;text-align:left}.layer>button:first-child:hover{background:none;color:var(--accent)}.off{opacity:.43}.badge{background:#f4f4f7;border-radius:7px;width:64px;height:35px;display:grid;place-items:center;overflow:hidden}.badge canvas{width:52px;height:26px}.mini{font-size:11px;color:#92939b;font-weight:400}.eye{padding:8px;color:#636570}.eye svg{width:17px}.plus{flex:1;justify-content:center}.push{margin-top:14px}.wide{width:100%;justify-content:center}.control{display:flex;align-items:center;justify-content:space-between;font-size:13px;gap:12px;min-height:43px}select,input[type=text]{min-width:0;width:100%;padding:10px;border:1px solid #dfe0e5;border-radius:8px;background:#fff}input[type=range]{accent-color:#24242b;width:53%;height:4px;cursor:pointer}output{min-width:40px;text-align:right;font-size:12px;color:#70727b;font-variant-numeric:tabular-nums}input[type=checkbox]{appearance:none;cursor:pointer;margin:0;background:#d9dae0;width:36px;height:21px;border-radius:15px;padding:3px}input[type=checkbox]:checked{background:var(--accent)}input[type=checkbox]:before{display:block;content:'';width:15px;height:15px;border-radius:10px;background:white;box-shadow:0 1px 2px #0001}input:checked:before{transform:translateX(15px)}.color{display:flex;align-items:center;border:1px solid var(--line);border-radius:7px;gap:8px;padding:5px 7px;font:12px monospace}.hex{width:7.5ch;font:inherit;color:inherit;border:0;padding:0;background:transparent;text-transform:uppercase}.hex[aria-invalid=true]{color:#ac2020;text-decoration:underline wavy}input[type=color]{border:0;padding:0;background:none;width:22px;height:22px;cursor:pointer}input[type=color]::-webkit-color-swatch-wrapper{padding:0}input[type=color]::-webkit-color-swatch{border:1px solid #0002;border-radius:5px}.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.choice{height:49px;display:flex;justify-content:center}.choice.on{outline:2px solid #7854e4;outline-offset:2px}.danger{color:#a53838}dialog{border:none;padding:25px;border-radius:19px;width:380px;color:inherit;box-shadow:0 12px 60px #0002}dialog::backdrop{background:#16152155;backdrop-filter:blur(3px)}#notice{position:fixed;bottom:95px;left:40%;transform:translateX(-50%);padding:12px 18px;background:#21212a;color:white;border-radius:10px;display:none}footer{padding:13px 22px;border-top:1px solid var(--line);font-size:11px;color:#777982}footer a{color:inherit}body.focus aside,body.focus .meta,body.focus .hint{display:none}body.focus .app{grid-template-columns:1fr;grid-template-rows:1fr}
 @media(max-width:1130px){.hint{display:none}.app{grid-template-columns:1fr 330px}.meta{left:18px;top:22px}.meta small{display:none}.tools{right:13px}.kicker{font-size:9px}.seg button{padding:10px}}@media(max-width:820px){header{height:55px;padding:0 12px;gap:4px}header .crumb,header .sep,.resetLabel,.meta small{display:none}.brand{font-size:19px}.app{height:calc(100dvh - 55px);grid-template-columns:1fr;grid-template-rows:54% 46%}aside{border:0;border-top:1px solid var(--line)}nav{height:45px;padding:0 23px}.tools{top:9px;right:8px}.tools button{padding:6px}.meta{left:12px;top:15px}h1{font-size:16px;letter-spacing:-.5px}.kicker{font-size:8px;letter-spacing:.7px}.seg{bottom:8px;max-width:calc(100% - 12px)}.seg button{padding:7px 8px;gap:5px}.seg svg{width:15px;height:15px}footer{display:none}.primary{padding:10px 12px}section{padding:13px 0}#notice{left:50%;width:max-content;max-width:95%}}
 body.club{--accent:#11604e}body.club .glyph i:first-child,body.club .glyph i:last-child,body.club .kicker:before{background:#166b59}body.club .glyph i:nth-child(2){background:#ffdf00}
 body.club .choice.on{outline-color:var(--accent)}
-#chooser{position:fixed;inset:0;z-index:10;background:#092e25;color:#faf8ed;overflow:auto;--gold:#ffdf32}
-#chooser[hidden]{display:none}
-.lobby{max-width:1070px;margin:auto;padding:0 40px 32px;min-height:100%;display:flex;flex-direction:column;justify-content:center}
-.mast{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ffffff38;font-size:14px;font-weight:600;letter-spacing:-.3px}
-#chooser .glyph i{background:var(--gold)}#chooser .glyph i:nth-child(2){background:#faf8ed}
-#chooser h1{font-size:clamp(46px,7.2vh,82px);letter-spacing:-.064em;line-height:1;margin:0}
-.pickTitle{display:flex;justify-content:space-between;align-items:center;margin:clamp(22px,4vh,44px) 0}
-.pickTitle:after{content:'';width:98px;height:28px;background:conic-gradient(var(--gold) 25%,transparent 0 50%,var(--gold) 0 75%,transparent 0) 0 0/28px 28px;transform:skewX(-15deg);margin-right:5px}
-.models{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.models button{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:0;overflow:hidden;border:0;border-radius:16px;padding:0;color:#092e25;background:radial-gradient(ellipse at 50% 35%,#f8faf5,#d3dfd9)}
-.models button:last-child{background:radial-gradient(ellipse at 50% 35%,#fffcf5,#e5ddd1)}
-.models button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
-.models img{height:clamp(220px,calc(85svh - 260px),560px);width:100%;object-fit:contain;display:block;margin:20px 0 26px;filter:drop-shadow(0 11px 8px #17382c22);transition:transform .28s}
-.models button:hover img{transform:translateY(-3px) scale(1.025)}
-.modelLabel{display:flex;align-items:center;justify-content:space-between;background:#faf9f2;padding:18px 22px 18px 26px;gap:15px;text-align:left;font-size:clamp(23px,2.1vw,30px);letter-spacing:-1.25px;font-weight:700}
-.modelLabel svg{border-radius:100%;background:#092e25;color:white;width:44px;height:44px;padding:10px;transition:background .2s}
-.models button:is(:hover,:focus-visible) .modelLabel svg{background:var(--gold);color:#092e25}
-.pickStatus{min-height:22px;margin-top:12px;color:#faf8ed;text-align:center;font-size:14px}
 #team{display:flex;gap:4px;padding:4px;background:#e8eeeb;border-radius:12px}
 #team button{background:transparent;color:#345a50;border:none;padding:11px 20px;font-size:14px;min-height:39px}
 #team button:hover{background:#f8faf9}
-#team button[aria-pressed=true]{background:#0b4d3e;color:white;box-shadow:0 1px 5px #002a2022}
-#team button[aria-pressed=true]:before{content:'';width:8px;height:8px;border-radius:50%;background:#ffdf32}
+#team[hidden]{display:none}
 header .brand{border:0;padding:5px 0;background:none;color:#092e25}
 @media(max-width:820px){
  #team button{font-size:13px;padding:8px 13px;min-height:34px}
- .lobby{padding:0 20px 16px}
- .mast{padding:20px 0}.models{gap:13px}.modelLabel{padding:14px}
 }
 @media(max-width:680px){
  header{height:102px;flex-wrap:wrap;gap:0 4px;padding:0 12px 6px}
  .app{height:calc(100dvh - 102px)}
+ header:has(#team[hidden]){height:56px;padding-bottom:0}
+ header:has(#team[hidden])+.app{height:calc(100dvh - 56px)}
  #team{order:1;width:100%}#team button{flex:1;justify-content:center}
- .mast{font-size:12px}.mast .brand{font-size:20px}
- .pickTitle:after{width:50px;height:20px;background-size:20px 20px}
- #chooser h1{font-size:clamp(33px,9vw,54px)}
- .pickTitle{margin:24px 0}.models{grid-template-columns:1fr}
- .models button{flex-direction:row;align-items:center;padding:0 18px 0 0}
- .models img{width:48%;height:clamp(160px,calc(50svh - 142px),295px);margin:14px 0}
- .modelLabel{padding:0 0 0 12px;flex-direction:column;align-items:start;background:none;font-size:clamp(21px,5.8vw,27px);letter-spacing:-1px;gap:16px}
- .modelLabel svg{width:37px;height:37px;padding:8px}
 }
-@media(max-width:380px){header .brand{font-size:0;gap:0}.mast{font-size:11px}}
-@media(prefers-reduced-motion:reduce){.models button img{transition:none;transform:none}}
+@media(max-width:380px){header .brand{font-size:0;gap:0}}
 #prints button{flex:1;justify-content:flex-start;padding:6px;gap:8px;font-size:12px}
 #prints i{width:37px;height:34px;background-size:cover;background-position:center 35%;border-radius:4px}
 #prints button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
-.clubnav{display:flex;align-items:center;gap:21px}
-.clubnav a{display:inline-flex;align-items:center;gap:7px;min-height:35px;padding:8px 13px;border-radius:8px;background:#ffdf32;color:#092e25;text-decoration:none;font-size:14px;font-weight:700;letter-spacing:-.02em}
-.clubnav a:hover,.clubnav a:focus-visible{background:#ffea71}
-.clubnav svg{width:14px;height:14px}
-@media(max-width:580px){.clubnav>span{display:none}.clubnav a{font-size:13px}}
-</style></head>
+#studio[hidden]{display:none}
+body:not(.editing){background:#f1ecd9;overflow:visible}
+</style>
+<style>@font-face{font-family:DM;src:url(story/dm-sans.woff2?v=b5f52e5eba) format("woff2");font-weight:100 1000;font-display:swap}@font-face{font-family:News;src:url(story/anton.woff2?v=041a9403c5) format("woff2");font-weight:400;font-display:swap}#journey,.story-modal{--ink:#131911;--ivory:#f6f1de;--gold:#ffda00;--green:#004b33;font:500 16px/1.36 DM,Arial,sans-serif;color:var(--ink);letter-spacing:-.025em}#journey{position:relative;width:100%;height:584vh;height:584svh;display:block;overflow:visible;isolation:isolate;background:#f3edd6}#showcase{--pad:clamp(21px,3.8vw,82px);--edge:clamp(18px,3.35vh,52px);position:sticky;top:0;width:100%;height:100vh;height:100dvh;overflow:hidden;isolation:isolate;user-select:none;container-type:size}#showcase img{display:block;-webkit-user-drag:none;pointer-events:none}#showcase h1,#showcase h2{margin:0;outline:none}#showcase .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}#showcase button,.story-modal button,#showcase a{padding:0;text-decoration:none;letter-spacing:inherit;background:none;border:0;border-radius:0;font:inherit;color:inherit;line-height:1;cursor:pointer;transition:opacity .2s,background-color .2s,color .2s,transform .28s;white-space:nowrap}#showcase svg,.story-modal svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}#showcase button:focus-visible,#showcase a:focus-visible,.story-modal button:focus-visible,#garment:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 7px var(--green)}#showcase button:disabled{opacity:.34;cursor:default}#showcase [hidden],#journey[hidden]{display:none!important}#showcase .scene,.paper-sheet{position:absolute;inset:0;pointer-events:none}#showcase .scene:not(#hero):not(#land){opacity:0}#showcase [inert],#showcase [inert] *{pointer-events:none!important}#showcase a,#showcase button{pointer-events:auto}.paper-sheet{background:radial-gradient(ellipse at 42% 42%,#faf6e9,#efe8d4)}.paper-sheet:after{content:"";position:absolute;inset:0;background:url(story/range.webp?v=4478fa1206) 36% 5%/auto 270% no-repeat;opacity:.72}#land{z-index:1;overflow:hidden;background:#ece4ce}#land img,#road-paper img,#arrival img{position:absolute;bottom:0;left:0;display:block;width:100%;height:100%;object-fit:cover}#land #panorama{transform:scale(1.054);transform-origin:50% 64%;object-position:49% 62%}#land #hills{transform-origin:50% 100%;transform:translateY(1.58%) scale(1.14);object-position:49% 100%}#puck-paper{z-index:2;background:#00422a;overflow:hidden}#puck-paper img{position:absolute;left:71%;top:50%;width:max(111vw,136vh);height:auto;transform-origin:50% 50%}#puck-paper:after{content:"";position:absolute;inset:0;background:#00422a;clip-path:polygon(0 0,48% 0,47% 20%,46.7% 21%,46.8% 23%,46% 41%,45.4% 44%,45.6% 45%,44% 69%,44.24% 70%,42% 100%,0 100%)}#road-paper,#arrival{z-index:2;background:#2d5933;overflow:hidden}#road-paper img{object-position:center bottom;transform-origin:65% 100%}#arrival{background:#e8dfc7}#arrival img{transform-origin:50% 100%;object-position:50% 7%}#hero{z-index:3}.press-name{position:absolute;left:50%;top:37%;transform:translate(-50%,-50%);width:min(92vw,177vh);height:min(22vw,44vh);display:flex;align-items:center;justify-content:space-between}.press-name span{display:block;overflow:hidden;position:relative;width:min(34.2vw,62vh);aspect-ratio:1.27}.press-name img{position:absolute;left:0;top:0;width:179%;height:100%}.press-name .cut-fair{width:min(28vw,51vh);aspect-ratio:1.04}.press-name .cut-fair img{left:auto;right:0;width:217%}.press-name .cut-puck{transform:rotate(-2.2deg)}.press-name .cut-fair{transform:rotate(1.7deg)}#shadow{position:absolute;z-index:3;background:radial-gradient(closest-side,#0c1608ac,transparent);transform:translate(-50%,-50%);pointer-events:none}#fallback{position:absolute;z-index:4;left:50%;top:45.8%;height:min(72vh,137vw);transform:translate(-50%,-50%);pointer-events:none}#garment{position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none;touch-action:pan-y pinch-zoom}#garment:focus-visible{outline-offset:-6px}#showcase[data-page="4"] #garment{pointer-events:auto;cursor:grab}#showcase #garment.holding{cursor:grabbing}#showcase #sheets{z-index:4}#poster-mark{position:absolute}#poster-mark img{position:absolute;filter:drop-shadow(1px 3px 1px #171a0b38)}#goat{left:.22%;top:.14%;width:99.56%}#town{left:.22%;top:58.1%;width:99.6%}#club{left:8.57%;top:80.43%;width:86.67%}#showcase .club-head{z-index:12;position:absolute;display:flex;justify-content:space-between;align-items:center;top:var(--edge);left:var(--pad);right:var(--pad);pointer-events:none}#showcase .wordmark{display:block;width:clamp(116px,min(13.2vw,20.5vh),230px);transform:rotate(-2deg)}.wordmark img{width:100%;height:auto}#showcase .quick,#showcase .quick>*{display:flex;align-items:center}#showcase .quick{gap:24px;padding:2px 20px;border-radius:60px;transition:background-color .22s;pointer-events:auto;color:#121811;font-size:clamp(14px,1.08vw,19px);font-weight:740;letter-spacing:-.036em}#showcase .watch,#showcase .board-link{gap:9px;min-height:44px}#showcase .play-icon{display:grid;place-items:center;width:29px;height:29px;background:var(--ink);color:var(--ivory);border-radius:50%;transition:transform .28s}#showcase .play-icon svg{width:16px;height:16px}#showcase .board-link svg{width:17px;height:17px;stroke-width:2.2}#showcase:is([data-page="1"],[data-page="2"],[data-page="3"]) .quick{background:#faf5e0f7;padding:2px 20px;gap:24px;border-radius:60px}#entry,#wayfinding,#showcase .turntable{position:absolute;left:50%;bottom:max(5.3vh,env(safe-area-inset-bottom));transform:translate(-50%);z-index:10}#showcase .switch,#wayfinding,#angles,.model-ops,.points{display:flex;align-items:center;justify-content:center;gap:3px;background:#111713;border-radius:50px;padding:6px;box-shadow:0 8px 22px #091c112c,0 1px 1px #fff4 inset}#showcase .switch{background:#0e1511ed;color:var(--ivory);border:1px solid #ffffee54;gap:0;box-shadow:0 12px 24px #08130db3;letter-spacing:-.035em;font-weight:720;font-size:clamp(16px,1.28vw,21px)}#showcase .switch a,#showcase #wayfinding a{display:flex;align-items:center;justify-content:center;gap:11px;border-radius:50px;min-height:clamp(52px,6.6vh,74px);padding:0 27px}#showcase .switch .design-cta{padding:0 30px;background:var(--gold);color:#101509}#showcase .switch svg{width:1.17em;height:1.17em;transition:transform .25s}#showcase .switch .design-cta svg{stroke-width:2.4}#showcase :is(#mascot,#details,#sunday){z-index:6}#showcase .words{position:absolute;top:48.2%;left:9vw;width:min(35%,55vh);transform:translateY(-50%)}#showcase .words h2{font-weight:400;color:#111712}#showcase .words p{color:inherit;font-size:clamp(18px,min(1.8vw,2.93vh),36px);letter-spacing:-.038em;line-height:1.31;margin:1.28em .1em 0;max-width:23em;text-wrap:pretty;font-weight:550}#showcase #mascot .words{color:var(--ivory)}#mascot .words h2 img:nth-child(1){width:33%;transform:rotate(-7deg);position:relative;z-index:1}#mascot .words h2 img:nth-child(2){width:100%;transform:rotate(-3deg);margin-top:-3%}#showcase #details .words{left:58%;width:min(34%,54vh)}#showcase #details h2{font-family:News,Impact,sans-serif;font-size:clamp(56px,min(7.7vw,12vh),168px);text-transform:uppercase;letter-spacing:-.026em;line-height:1.02;max-width:5.2em}#details h2 span{color:#087441}#showcase #detail-text p{min-height:5.24em;margin-top:1.04em}#showcase .points{background:#1718110e;box-shadow:none;padding:4px;width:max-content;margin-top:1.5em}#showcase .points button,#showcase #angles button{min-height:44px;padding:0 20px;font-size:15px;letter-spacing:-.032em;border-radius:40px;font-weight:700}#showcase .points [aria-pressed=true]{color:var(--ivory);background:var(--green)}#showcase #sunday .words{left:7%;width:33%;color:var(--ivory);top:45%}#sunday .words h2 img{width:100%;transform:rotate(-3.3deg)}#prints-fan{position:absolute;top:49%;left:71%;height:min(49vh,37vw);aspect-ratio:4/5;transform:translate(-50%,-50%);pointer-events:none}#showcase #prints-fan button{position:absolute;inset:0;display:block;transform-origin:50% 85%;background:#fbf4df;box-shadow:0 13px 22px #0f190c55,0 1px 6px #0001;transition:box-shadow .3s}#prints-fan button img{width:100%;height:100%;object-fit:cover}#prints-fan button span{position:absolute;bottom:6%;left:50%;transform:translate(-50%,8px);padding:.8em 1.1em;background:var(--ink);color:var(--ivory);border-radius:60px;opacity:0;font-size:clamp(13px,1.15vw,18px);font-weight:700;transition:opacity .25s,transform .25s}#prints-fan button:focus-visible,#prints-fan button:hover{z-index:2}#prints-fan button:is(:hover,:focus-visible) span{opacity:1;transform:translate(-50%)}#showcase #wayfinding{z-index:11;color:var(--ivory);padding:5px;font-weight:700;gap:0;opacity:0;bottom:max(4vh,env(safe-area-inset-bottom));background:#0e1612f5;border:1px solid #ffffff50}#showcase #wayfinding>button,#showcase .model-ops button,#showcase #angles #auto{display:grid;place-items:center;min-height:44px;min-width:44px;border-radius:50%;padding:0}#wayfinding .meter{display:flex;align-items:center;gap:0}#showcase .meter button{height:44px;width:29px;display:grid;place-items:center}#showcase .meter button:after{content:"";width:20px;height:4px;background:#f7f3e347;border-radius:1em}#showcase .meter button[aria-current]:after{background:var(--gold)}#showcase #wayfinding .viewer-cta{color:var(--gold);padding:0 17px 0 12px;font-size:15px;min-height:44px;gap:7px}#wayfinding .viewer-cta svg{width:16px}#showcase #inspect{z-index:7;color:var(--ink)}#showcase .kit-title{position:absolute;left:var(--pad);top:45%;width:min(23vw,37vh);transform:translateY(-50%)}#showcase .kit-title img{width:100%;transform:rotate(-4deg)}#showcase .story-back{font-weight:700;letter-spacing:-.034em;min-height:44px;border-radius:100px;padding:0 16px;background:var(--ivory);margin:12px 0 0 5px}#showcase .turntable{bottom:max(4vh,env(safe-area-inset-bottom))}#showcase .model-ops{position:absolute;top:48%;right:var(--pad);transform:translateY(-50%);flex-direction:column;background:#fff9eede;color:var(--ink);border:1px solid #44432b30;box-shadow:0 3px 14px #4c331512}#showcase .view-label{text-align:center;font-size:14px;font-weight:650;letter-spacing:-.024em;color:#fff;text-shadow:0 1px 5px #121412c9,0 1px 20px #121412bf;line-height:1.6;margin:0 auto 10px}#showcase #angles{background:#121611f5;color:var(--ivory);border:1px solid #fff4}#showcase #angles button[aria-pressed=true]{background:var(--gold);color:var(--ink)}#showcase #view-credits,#showcase #enter-editor{position:absolute;bottom:max(4vh,env(safe-area-inset-bottom));right:var(--pad);min-height:44px;padding:0 17px;border-radius:30px;font-weight:700;background:var(--ivory);color:var(--ink);font-size:15px;letter-spacing:-.022em}#showcase #view-credits{left:var(--pad);right:auto;padding:0 12px;font-size:13px;font-weight:550;background:#0d161382;color:#fff}#enter-editor svg{width:16px}#kit-status:not(:empty){position:absolute;right:var(--pad);bottom:calc(5vh + 50px);font-size:15px;max-width:38ch;text-align:center;padding:9px 16px;border-radius:9px;color:#fff;background:var(--ink)}#showcase[data-mode=poster] .model-ops,#showcase[data-mode=poster] #auto,#showcase[data-mode=poster] #enter-editor{display:none}.no-script{position:absolute;z-index:11;background:#fffdee;color:#222;width:100%;left:0;bottom:0;padding:16px;text-align:center}body:has(.story-modal[open]){overflow:hidden}.story-modal{background:#131710;border:0;border-radius:12px;padding:0;max-width:min(100vw,62vh);max-height:100dvh;color:#fff;box-shadow:0 12px 62px #0006;inset:0;overflow:visible;margin:auto}.story-modal::backdrop{background:#0b100de8;backdrop-filter:blur(8px)}.story-modal .leave{position:absolute;top:0;left:calc(100% + 15px);z-index:1;display:grid;place-items:center;border-radius:50%;background:#fbf5e1;color:#111712;width:46px;height:46px}#film-room video{display:block;width:min(100vw,50.625vh);width:min(100vw,50.625dvh);aspect-ratio:9/16;border-radius:10px;background:#000;object-fit:contain}#art-credit{padding:36px 35px;background:#f6f1de;color:var(--ink);width:min(88vw,470px);max-width:90vw;max-height:93dvh;overflow-y:auto}#art-credit h2{font:400 44px/1.1 News,sans-serif}#art-credit p{line-height:1.48}#art-credit .leave{right:12px;left:auto;top:12px;color:#182113;background:#e4deca}#art-credit a{color:var(--green);font-weight:700}@media(hover:hover){#showcase .wordmark:hover{transform:rotate(0) scale(1.035)}#showcase .watch:hover .play-icon{transform:scale(1.12)}#showcase .board-link:hover{color:#087441}#showcase .switch .design-cta:hover{background:#ffea57}#showcase .design-cta:hover svg{transform:translateY(3px)}#showcase .viewer-cta:hover,#showcase #wayfinding>button:hover,#showcase #angles button:not([aria-pressed=true]):hover{background:#ffffff20}#showcase .model-ops button:enabled:hover,#showcase .points button:not([aria-pressed=true]):hover{background:#15180c15}#showcase #prints-fan button:hover{box-shadow:0 12px 42px #12191096}#showcase .story-back:hover{transform:translate(-4px)}#showcase #enter-editor:hover,.story-modal button:hover{background:var(--gold)}}@media(max-aspect-ratio:1/1){#showcase{--pad:clamp(16px,5.1vw,41px);--edge:max(2.6dvh,env(safe-area-inset-top))}#showcase .wordmark{width:clamp(98px,27vw,163px)}#showcase .quick,#showcase:is([data-page="1"],[data-page="2"],[data-page="3"]) .quick{gap:clamp(11px,3.8vw,23px);font-size:clamp(13px,3.2vw,16px);padding:0 12px}#showcase:is([data-page="1"],[data-page="2"],[data-page="3"]) .quick{padding:0 12px}#showcase .quick>*{gap:6px}#showcase .play-icon{width:24px;height:24px}#showcase .quick svg{width:15px;height:15px}#land #panorama{object-position:center bottom}#puck-paper:after{clip-path:polygon(0 55%,9% 55.65%,13% 55.4%,14% 55.6%,38% 55%,41% 55.18%,65% 54.5%,72% 54.9%,82% 54.4%,83% 54.52%,100% 54%,100% 100%,0 100%)}#road-paper img{object-position:44% 0;bottom:-17%;height:118%}#showcase #sunday .words{top:66.5%}#showcase #sunday .words p{color:#fffde9;text-shadow:0 1px 5px #003120}#showcase .kit-title .story-back{padding:0 13px}.press-name{top:22.3%;width:min(91vw,77vh);height:auto;transform:translate(-50%,-50%) rotate(-2.2deg)}.press-name .cut-puck{width:54%;transform:none}.press-name .cut-fair{width:45%;transform:none}#showcase #fallback{top:54.4%;height:62vh}#entry{bottom:max(5.4dvh,env(safe-area-inset-bottom))}#showcase .switch{font-size:clamp(15px,4.2vw,19px);padding:5px}#showcase .switch a,#showcase .switch .design-cta{padding:0 clamp(16px,5.4vw,27px);gap:8px;min-height:clamp(46px,6.6dvh,61px)}#showcase .words,#showcase #details .words,#showcase #sunday .words{left:50%;top:70.5%;width:min(84%,56vh);transform:translate(-50%,-50%);text-align:center}#showcase .words p,#showcase #detail-text p{font-size:clamp(16px,min(4.5vw,2.4dvh),23px);line-height:1.27;margin:.9em auto 0;letter-spacing:-.027em}#showcase #detail-text p{min-height:3.85em}#showcase #mascot .words h2{width:min(55vw,28dvh);margin:auto;text-align:left}#mascot .words h2 img:nth-child(1){width:34%}#mascot .words h2 img:nth-child(2){margin-top:-4%}#showcase #details h2{font-size:min(12vw,6.6dvh);max-width:none;line-height:1.06}#showcase .points{margin:.8em auto 0}#showcase .points button{padding:0 5vw}#showcase #sunday .words{top:67%}#sunday .words h2 img{margin:auto;width:min(60vw,31dvh)}#prints-fan{top:33%;left:50%;height:min(33dvh,53vw)}#showcase .kit-title{display:flex;align-items:center;justify-content:space-between;top:15.5%;left:var(--pad);right:var(--pad);width:auto}#showcase .kit-title img{width:min(32vw,20dvh)}#showcase .story-back{font-size:14px;margin:0}#showcase .story-back svg{width:16px}#showcase .model-ops{top:45%;right:12px;padding:3px}#showcase .model-ops button{min-width:40px}#showcase .turntable{bottom:max(9.8dvh,calc(56px + env(safe-area-inset-bottom)))}#showcase .view-label{font-size:13px;line-height:1.3}#showcase #enter-editor,#showcase #view-credits{bottom:max(1.3dvh,env(safe-area-inset-bottom));font-size:13px}#showcase #angles button{min-width:0;font-size:14px;padding:0 clamp(12px,4vw,20px)}#kit-status:not(:empty){bottom:30%;left:var(--pad)}#showcase #wayfinding{bottom:max(3.9dvh,env(safe-area-inset-bottom))}#film-room .leave{left:auto;top:12px;right:12px;opacity:.92}}@media(max-width:374px)and (max-aspect-ratio:1/1){#showcase{--pad:13px}#showcase .wordmark{width:24vw}#showcase .quick>*{gap:4px}#showcase .quick,#showcase:is([data-page="1"],[data-page="2"],[data-page="3"]) .quick{font-size:12px;gap:10px;padding:0 6px}#showcase .switch a,#showcase .switch .design-cta{padding:0 15px;gap:5px}#showcase #angles button{padding:0 12px}#showcase .meter button{width:24px}#showcase .words p,#showcase #detail-text p{font-size:15px}}@media(max-height:600px)and (min-aspect-ratio:1/1){#showcase{--edge:10px;--pad:24px}#showcase .wordmark{width:min(26vh,115px)}#showcase .switch{font-size:14px;padding:4px}#entry,#showcase #wayfinding,#showcase .turntable{bottom:3.6vh}#showcase .switch a,#showcase .switch .design-cta{min-height:43px;padding:0 19px}#showcase .quick,#showcase:is([data-page="1"],[data-page="2"],[data-page="3"]) .quick{font-size:14px;gap:18px}#showcase :is(#mascot,#details,#sunday) .words{width:39%;left:6%;top:47%}#showcase #details .words{left:55%;top:47%}#showcase .words p,#showcase #detail-text p{font-size:clamp(13px,3.64vh,18px);margin-top:12px;min-height:0}#showcase #details h2{font-size:min(7vw,10vh);max-width:none}#showcase .points{margin-top:10px;padding:2px}#showcase #mascot .words h2{width:58%}#showcase #sunday .words h2{width:57%}#showcase .points button,#showcase #angles button{font-size:13px;min-height:35px;padding:0 15px}#showcase #angles #auto{min-width:35px;min-height:35px}#showcase .turntable .view-label{font-size:12px;margin-bottom:3px}#showcase .model-ops{top:45%;padding:2px}#showcase .model-ops button{min-height:36px;min-width:36px}#showcase #view-credits,#showcase #enter-editor{font-size:12px;padding:0 12px}#showcase .kit-title{width:22vw}#showcase .story-back{font-size:14px}}@media(max-aspect-ratio:1/1)and (max-height:690px){#showcase #wayfinding{bottom:max(2.1dvh,env(safe-area-inset-bottom))}#showcase .words p,#showcase #detail-text p{line-height:1.21;margin-top:.58em;min-height:0}#showcase #details .words{top:68.9%;width:92%}#showcase #details h2{font-size:clamp(28px,5.75vh,39px)}#showcase #mascot .words h2{width:24dvh}#showcase .points{margin-top:.55em;padding:3px}#showcase .points button{min-height:40px;padding:0 4vw}#showcase #angles{padding:4px}#showcase .view-label{margin-bottom:5px}#showcase .kit-title{top:16.5%}}@media(min-aspect-ratio:1/1)and (max-aspect-ratio:4/3){.press-name span{width:30vw}.press-name .cut-fair{width:25vw}#prints-fan{height:min(45vh,31vw)}}@media(prefers-reduced-motion:reduce){#showcase *,#showcase *:after,.story-modal *{transition:none!important}}
+</style>
+<script type="text/plain" id="font-licenses">Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script></head>
 <body class="club">
-<div id="chooser">
- <div class="lobby">
-  <div class="mast"><div class="brand"><span class="glyph" aria-hidden="true"><i></i><i></i><i></i></span>Kitform</div><div class="clubnav"><span>Killorglin Cycling Club</span><a href="board/">Club board <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8h12M8 2l6 6-6 6"/></svg></a></div></div>
-  <div class="pickTitle"><h1>Choose your kit</h1></div>
-  <div class="models">
-   <button data-kit="kcc"><img src="kcc.webp?v=91848732" alt=""><span class="modelLabel">Club colours<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></button>
-   <button data-kit="puck"><img src="puck.webp?v=b02afabd" alt=""><span class="modelLabel">Puck Fair<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></button>
+<main id="journey" aria-label="Killorglin Cycling Club design">
+ <div id="showcase" data-page="0" data-mode="poster">
+  <div class="paper-sheet" aria-hidden="true"></div>
+  <div class="scene" id="land" aria-hidden="true">
+   <img id="panorama" src="story/range.webp?v=4478fa1206" alt="" fetchpriority="high">
+   <img id="hills" src="story/verge.webp?v=b7a61a505d" alt="">
   </div>
-  <div class="pickStatus" role="status"></div>
-  <noscript>Enable JavaScript to use the 3D kit editor.</noscript>
+  <div class="scene" id="puck-paper" aria-hidden="true"><img src="story/sunburst.webp?v=a803bac1a0" alt="" decoding="async" fetchpriority="low"></div>
+  <div class="scene" id="road-paper" aria-hidden="true"><img src="story/bunch.webp?v=0f8c441029" alt="" decoding="async" fetchpriority="low"></div>
+  <div class="scene" id="arrival" aria-hidden="true"><img src="story/valley.webp?v=66208d00a4" alt="" decoding="async" fetchpriority="low"></div>
+
+  <div class="club-head">
+   <a class="wordmark" href="#start" data-stop="0" aria-label="Killorglin Cycling Club, back to the start"><img src="story/stamp.webp?v=5803228bde" alt="Killorglin Cycling Club" fetchpriority="high"></a>
+   <div class="quick">
+    <button class="watch" type="button" data-film="crown" aria-haspopup="dialog"><span class="play-icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3.9 16.4 10 6 16.1Z"/></svg></span>Watch film</button>
+    <a class="board-link" href="board/"><span>Club board</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18.5 5.5M6 5.5h12.5V18"/></svg></a>
+   </div>
+  </div>
+
+  <div class="scene" id="hero" data-panel="0">
+   <h1 class="sr-only" tabindex="-1">Puck Fair. The new Killorglin Cycling Club road suit.</h1>
+   <div class="press-name" aria-hidden="true">
+    <span class="cut-puck"><img src="story/display.webp?v=c1c6befaca" alt="" fetchpriority="high"></span>
+    <span class="cut-fair"><img src="story/display.webp?v=c1c6befaca" alt="" fetchpriority="high"></span>
+   </div>
+  </div>
+  <div id="shadow" aria-hidden="true"></div>
+  <img id="fallback" src="story/view-true-back.webp?v=392118fbc9" alt="" fetchpriority="high">
+  <div class="scene" id="sheets" aria-hidden="true">
+   <div id="poster-mark">
+    <img id="goat" src="story/puck.webp?v=86e5c6a07a" alt="">
+    <img id="town" src="story/town.webp?v=2f8a6a2589" alt="">
+    <img id="club" src="story/club.webp?v=5ffa28bc92" alt="">
+   </div>
+  </div>
+  <canvas id="garment" tabindex="-1" aria-hidden="true"></canvas>
+  <div id="entry" data-panel="0">
+   <div class="switch" aria-label="Explore Puck Fair" role="group">
+    <a href="#design" data-stop="1" class="design-cta">Club design <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+    <a href="#viewer" data-stop="4" class="viewer-cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>3D viewer</a>
+   </div>
+  </div>
+  <div class="scene" id="mascot" data-panel="1" inert>
+   <div class="words">
+    <h2 tabindex="-1"><img src="story/meet.webp?v=c81975e94e" alt="Meet"><img src="story/king.webp?v=8d49681706" alt="King Puck"></h2>
+    <p>Our nod to Killorglin’s Puck Fair. The crowned goat rides on the back of every jersey, in full view of the rider on your wheel.</p>
+   </div>
+  </div>
+  <div class="scene" id="details" data-panel="2" inert>
+   <div class="words">
+    <h2 tabindex="-1">A closer look<span>.</span></h2>
+    <div id="detail-text" aria-live="polite">
+     <p>From the roadside, a flash of yellow. Up close, the dots of a newspaper print come together to form King Puck’s eye.</p>
+    </div>
+    <div class="points" role="group" aria-label="Explore the print">
+     <button data-detail="0" aria-pressed="true">Sleeve</button>
+     <button data-detail="1" aria-pressed="false">Chest</button>
+     <button data-detail="2" aria-pressed="false">Checks</button>
+    </div>
+   </div>
+  </div>
+  <div class="scene" id="sunday" data-panel="3" inert>
+   <div class="words">
+    <h2 tabindex="-1"><img src="story/ride.webp?v=03454ca103" alt="Sunday Ride"></h2>
+    <p>From Molls Gap to Inch Beach, the lettering on the kit travels with us. Pick a poster to watch the ride.</p>
+   </div>
+   <div id="prints-fan">
+    <button data-film="wind" aria-haspopup="dialog" aria-label="Play Trade Winds, Inch Beach via Camp"><img src="story/wind.webp?v=52af05c4a0" alt="Inch Beach via Camp" fetchpriority="low"><span>Trade Winds</span></button>
+    <button data-film="tide" aria-haspopup="dialog" aria-label="Play High Tide, Inch Beach out and back"><img src="story/tide.webp?v=714d19ace5" alt="Inch Beach, out and back" fetchpriority="low"><span>High Tide</span></button>
+    <button data-film="glass" aria-haspopup="dialog" aria-label="Play Looking Glass, Molls Gap via Ladies View"><img src="story/glass.webp?v=5805c7e7b8" alt="Molls Gap via Ladies View" fetchpriority="low"><span>Looking Glass</span></button>
+   </div>
+  </div>
+  <div class="scene" id="inspect" data-panel="4" inert>
+   <div class="kit-title">
+    <h2 tabindex="-1"><img src="story/fair.webp?v=5a938f21d8" alt="Puck Fair"><span class="sr-only"> 3D viewer</span></h2>
+    <button class="story-back" data-stop="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Club design</button>
+   </div>
+   <div class="model-ops" role="group" aria-label="Kit camera">
+    <button id="closer" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></button>
+    <button id="farther" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/></svg></button>
+    <button id="reset-view" aria-label="Reset camera" title="Reset camera"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   </div>
+   <div class="turntable">
+    <div class="view-label" id="interaction-hint">Drag to rotate</div>
+    <div id="angles" role="group" aria-label="See the suit from different sides">
+     <button data-yaw="0">Front</button>
+     <button data-yaw="90">Right</button>
+     <button data-yaw="180">Back</button>
+     <button data-yaw="270">Left</button>
+     <button id="auto" aria-label="Auto rotate" title="Auto rotate" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 20.5 20 16l-4.5-4.5M20 16C14 17.5 2 17 2 12c0-6 20-6 20 0"/></svg></button>
+    </div>
+   </div>
+   <button id="enter-editor">Kit editor <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l5.3-1.3L20 8l-4-4L4.3 15.7zm11-15 4 4"/></svg></button>
+   <button id="view-credits" aria-haspopup="dialog">Credits</button>
+   <div id="kit-status" role="status"></div>
+  </div>
+  <div id="wayfinding" aria-label="Club design chapters" role="navigation" inert>
+   <button id="up" aria-label="Previous chapter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+   <div class="meter">
+    <button data-stop="1" aria-label="King Puck"></button>
+    <button data-stop="2" aria-label="Kit details"></button>
+    <button data-stop="3" aria-label="Sunday rides"></button>
+   </div>
+   <button id="down" aria-label="Next chapter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></button>
+   <a class="viewer-cta" href="#viewer" data-stop="4">3D viewer <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </div>
+  <noscript><div class="no-script">Enable JavaScript for the interactive kit or <a href="board/">visit the club board</a>.</div></noscript>
  </div>
-</div>
-<div id="studio" inert>
-<header><button class="brand" id="home" aria-label="Choose your kit"><span class="glyph" aria-hidden="true"><i></i><i></i><i></i></span>Kitform</button><div class="sep"></div>
-<div id="team" role="group" aria-label="Switch kit"><button data-kit="kcc">Club colours</button><button data-kit="puck">Puck Fair</button></div><div class="space"></div><button title="Undo (Ctrl Z)" id="undo" class="ghost" data-icon="undo"></button><button title="Redo (Ctrl Y)" id="redo" class="ghost" data-icon="redo"></button><div class="sep"></div><button id="reset" class="ghost" data-icon="reset" title="Reset design"><span class="resetLabel">Reset</span></button><button id="export" class="primary" data-icon="export">Export</button></header>
-<div class="app"><main id="viewer"><canvas id="stage" tabindex="0" aria-label="Interactive cycling suit. Drag to rotate, scroll to zoom, shift-drag to pan. Arrow keys rotate."></canvas><div class="meta"><div class="kicker">KILLORGLIN CC</div><h1>Club colours</h1><small>Road skinsuit</small></div>
+</main>
+<dialog id="film-room" class="story-modal" aria-label="Club film">
+ <button class="leave" aria-label="Close film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m-14 0L19 5"/></svg></button>
+ <video id="film" playsinline controls preload="none"></video>
+</dialog>
+<dialog id="art-credit" class="story-modal" aria-labelledby="credits-heading">
+ <button class="leave" aria-label="Close credits"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m-14 0L19 5"/></svg></button>
+ <h2 id="credits-heading">Puck Fair</h2>
+ <p>Killorglin Cycling Club · Co. Kerry, Ireland</p>
+ <p>Kitform adapts <a href="https://sketchfab.com/3d-models/team-ceramicspeed-speedsuit-08215-25dd1324add449bab9863bfbf15b6244" target="_blank" rel="noopener">Team Ceramicspeed – Speedsuit 08215</a> by Konggaard [TW], licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. The club version has shorter sleeves, three rear pockets, new UVs and original club artwork.</p>
+ <p>DM Sans and Anton are licensed under the SIL Open Font License.</p>
+ <a href="board/credits.html">Artwork and film credits ↗</a>
+</dialog>
+
+<div id="studio" hidden inert>
+<header><button class="brand" id="home" aria-label="Back to 3D viewer" title="Back to 3D viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Kitform</button><div class="sep"></div>
+<div id="team" role="group" aria-label="Road suit" hidden><button data-kit="puck">Back to Puck Fair</button></div><div class="space"></div><button title="Undo (Ctrl Z)" id="undo" class="ghost" data-icon="undo"></button><button title="Redo (Ctrl Y)" id="redo" class="ghost" data-icon="redo"></button><div class="sep"></div><button id="reset" class="ghost" data-icon="reset" title="Reset design"><span class="resetLabel">Reset</span></button><button id="export" class="primary" data-icon="export">Export</button></header>
+<div class="app"><main id="workbench"><canvas id="stage" tabindex="0" aria-label="Interactive cycling suit. Drag to rotate, scroll to zoom, shift-drag to pan. Arrow keys rotate."></canvas><div class="meta"><div class="kicker">KILLORGLIN CC</div><h1>Puck Fair</h1><small>Road skinsuit</small></div>
 <div class="tools"><button data-icon="expand" id="focus" title="Toggle studio view"></button><button data-icon="plus" title="Zoom in" id="zin"></button><span id="percent">100%</span><button data-icon="minus" id="zout" title="Zoom out"></button><button data-icon="fit" id="fit" title="Fit model"></button></div>
 <div class="seg" id="views"><button data-view="0" class="active">Front</button><button data-view="90">Right</button><button data-view="180">Back</button><button data-view="-90">Left</button><div class="sep"></div><button data-icon="spin" id="spin" title="Auto rotate"></button><div class="sep"></div><button data-icon="bib" id="numbers" title="Toggle race numbers" aria-pressed="false">Race #</button></div>
 <div class="hint">Drag to rotate<br>Shift + drag to pan</div></main>
@@ -84,27 +360,107 @@ header .brand{border:0;padding:5px 0;background:none;color:#092e25}
 <section><select id="format" aria-label="Format"><option value="png">PNG · Current view</option><option value="glb">GLB · Textured 3D model</option><option value="flats">ZIP · Print flats &amp; spec sheet</option><option value="project">Kitform · Editable project</option></select>
 <div id="pngOpts"><label class="control push">Image width<select id="resolution" style="width:55%"><option>2048</option><option>4096</option><option>1024</option></select></label><label class="control">Transparent background<input type="checkbox" id="alpha"></label></div><p id="desc">The image uses the current camera and studio lighting.</p></section><button class="primary wide push" id="download" data-icon="export">Download</button><button class="link wide push" id="load">Open saved project</button><p id="err" role="alert"></p></dialog>
 <input type="file" id="upload" hidden><div id="notice" role="status"></div></div>
-<script>
-const chooser=document.querySelector('#chooser'),statusLine=chooser.querySelector('.pickStatus')
-function kitError(){
- window.requestedKit=null
- statusLine.textContent='The 3D viewer could not load. Check your connection and WebGL support, then reload.'
-}
-window.addEventListener('error',()=>{if(!window.openKit)kitError()},{once:true})
-for(const button of chooser.querySelectorAll('button')){
- button.onclick=()=>{
-  if(window.openKit)window.openKit(button.dataset.kit)
-  else if(!statusLine.textContent||window.requestedKit){
-   window.requestedKit=button.dataset.kit
-   statusLine.textContent='Loading '+button.textContent+'…'
+
+<script>window.kccAssets={"films":{"crown":{"title":"Paper Crown","url":"board/media/crown.mp4?v=43b09b9fc74c","poster":"board/thumb/paper-crown.webp"},"wind":{"title":"Trade Winds","url":"board/media/wind.mp4","poster":"board/thumb/wind.webp"},"tide":{"title":"High Tide","url":"board/media/tide.mp4","poster":"board/thumb/tide.webp"},"glass":{"title":"Looking Glass","url":"board/media/glass.mp4","poster":"board/thumb/glass.webp"}},"art":{"cloth-0":"story/cloth-0.webp?v=42f14b79c4","cloth-1":"story/cloth-1.webp?v=9c803d2343","cloth-2":"story/cloth-2.webp?v=fbbcae8410","cloth-3":"story/cloth-3.webp?v=8d9926ab7b","cloth-4":"story/cloth-4.webp?v=be77947f9f","cloth-5":"story/cloth-5.webp?v=1401b96f18","cloth-6":"story/cloth-6.webp?v=c4fda3fb8c","cloth-7":"story/cloth-7.webp?v=b95d83982f","puck":"story/puck.webp?v=86e5c6a07a","suit":"story/suit.bin?v=3cee87ca08","view-checked":"story/view-checked.webp?v=39cfaba305","view-chest":"story/view-chest.webp?v=427fa9572e","view-left":"story/view-left.webp?v=69e2bc06c4","view-open":"story/view-open.webp?v=430490511c","view-right":"story/view-right.webp?v=88de3783af","view-sleeve-r":"story/view-sleeve-r.webp?v=b886b7cb4a","view-true-back":"story/view-true-back.webp?v=392118fbc9"},"editor":"editor.js?v=de2c411792"};</script>
+<script>(()=>{var q={credit:"Team Ceramicspeed - Speedsuit 08215 by Konggaard [TW], https://sketchfab.com/3d-models/team-ceramicspeed-speedsuit-08215-25dd1324add449bab9863bfbf15b6244 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Shortened sleeves, three rear pockets and new UVs and graphics.",bytes:896706,draws:[{at:0,count:25482,rgb:"ffffff",name:"Body",texture:"cloth-0",ds:!0},{at:25482,count:10218,rgb:"ffffff",name:"Waist",texture:"cloth-1",ds:!0},{at:35700,count:5145,rgb:"ffffff",name:"Right arm",texture:"cloth-2",ds:!0},{at:40845,count:10770,rgb:"ffffff",name:"Right leg",texture:"cloth-3",ds:!0},{at:51615,count:5211,rgb:"ffffff",name:"Left arm",texture:"cloth-4",ds:!0},{at:56826,count:10749,rgb:"ffffff",name:"Left leg",texture:"cloth-5",ds:!0},{at:67575,count:5898,rgb:"ffffff",name:"Collar",texture:"cloth-6",ds:!0},{at:73473,count:4428,rgb:"ffffff",name:"Zip",texture:"cloth-0",ds:!0},{at:77901,count:8178,rgb:"c9c9cc",name:"Slider",texture:null,ds:!0},{at:86079,count:67647,rgb:"282433",name:"Lining",texture:null,ds:!1},{at:153726,count:50202,rgb:"000a08",name:"Binding",texture:null,ds:!0},{at:203928,count:22302,rgb:"39413f",name:"Shirt binding",texture:null,ds:!0},{at:226230,count:10368,rgb:"ffffff",name:"Rear pocket 1",texture:"cloth-7",ds:!0},{at:236598,count:10368,rgb:"ffffff",name:"Rear pocket 2",texture:"cloth-7",ds:!0},{at:246966,count:10368,rgb:"ffffff",name:"Rear pocket 3",texture:"cloth-7",ds:!0}],transfer:{at:257334,count:4359}};var ee=`#version 300 es
+precision highp float;
+layout(location=0) in vec3 position;
+layout(location=1) in vec3 normal;
+layout(location=2) in vec2 uv;
+layout(location=3) in float inside;
+uniform vec2 res, center;
+uniform mat3 R;
+uniform float zoom, dist;
+`,Re=ee+`
+out vec3 n,v,world;
+out vec2 tex;
+out float ambient;
+void main(){
+  world=position/64.;
+  vec3 loc=R*world;
+  n=R*(normal/32767.);
+  tex=uv/30000.;
+  ambient=inside/32767.;
+  v=vec3(0.,0.,dist)-loc;
+  float w=1.-loc.z/dist;
+  vec2 plane=vec2(1.,-1.)*loc.xy*zoom+center*w;
+  gl_Position=vec4((2.*plane/res-vec2(w))*vec2(1.,-1.), -loc.z/780.,w);
+}`,Le=`#version 300 es
+precision highp float;
+uniform float fold;
+uniform vec2 physical;
+  in vec3 n,v,world;
+  in vec2 tex;
+  in float ambient;
+  uniform sampler2D ink;
+  uniform int coated,cloth,zip,interior;
+  uniform vec3 rgb;
+  uniform float angle;
+  out vec4 col;
+  float wrapped(vec3 n,vec3 l){return clamp((dot(n,l)+.12)/1.12,0.,1.);}
+  float spec(vec3 N,vec3 L,vec3 V,float sp){return pow(max(0.,dot(N,normalize(V+L))),sp);}
+  void main(){
+    if(fold>0.){
+      vec2 paper=gl_FragCoord.xy/physical;
+      float edge=paper.y+.138*paper.x+.0028*sin(paper.x*157.)+.0018*sin(paper.x*543.);
+      if(edge<fold*1.155)discard;
+    }
+    vec3 N=normalize(n),V=normalize(v);
+    if(!gl_FrontFacing)N=-N;
+    vec3 D=normalize(vec3(-.64+.24*sin(angle),.78,.92));
+    vec3 F=normalize(vec3(.82,.10,.55));
+    vec3 B=normalize(vec3(.73,.65,-.65));
+    vec3 R=normalize(vec3(-.8,.26,-.75));
+    float ndv=clamp(dot(N,V),0.,1.);
+    float grazing=pow(max(0.,1.-ndv),3.);
+    vec3 base=rgb;
+    if(coated==1)base=texture(ink,tex).rgb;
+    float ao=clamp(.19+.81*pow(ambient,1.45),.18,1.);
+    vec3 fill=mix(vec3(.24,.215,.23),vec3(.39,.393,.422),N.y*.5+.5);
+    vec3 key=vec3(1.,.992,.966)*wrapped(N,D)*.733;
+    vec3 light=vec3(.855,.965,1.)*wrapped(N,F)*.276+key+fill;
+    vec3 rim=vec3(1.,.989,.866)*wrapped(N,B)*.63+vec3(.86,.95,1.)*wrapped(N,R)*.34;
+    float sheen=(.5+.5*max(0.,N.y))*(.03*spec(N,D,V,13.)+.015*spec(N,F,V,17.));
+    float warp=0.;
+    if(cloth==1){
+      vec2 u=tex*vec2(1230.,636.);
+      float lod=1.-smoothstep(.20,.64,max(fwidth(u.x),fwidth(u.y)));
+      warp=.025*lod*sin(6.28318*u.y)*sin(6.28318*u.x+2.6*cos(6.28318*u.y));
+    }
+    vec3 e=pow(base,vec3(2.2));
+    float rimF=pow(max(0.,1.-ndv),2.);
+    vec3 specular=vec3(.85,.89,1.)*(sheen*(.58+min(1.,1.-e.g)*.42)+grazing*.032);
+    vec3 lightOut=e*(light+rim+warp)+specular+rim*(.17*rimF+.045)*vec3(.91,.97,.99);
+    if(zip==1)lightOut+=.23*spec(N,D,V,32.);
+    if(interior==1||!gl_FrontFacing)lightOut*=.34;
+    vec3 raw=lightOut*ao;
+    raw=mix(raw,vec3(.90)+.1*(1.-exp(-10.*max(vec3(0.),raw-.90))),step(vec3(.90),raw));
+    col=vec4(pow(max(vec3(.00004),raw),vec3(1./2.2)),1.);
   }
- }
-}
-document.querySelector('#home').onclick=()=>{
- document.querySelector('#studio').inert=true
- chooser.hidden=false
- statusLine.textContent=''
- chooser.querySelector('button').focus()
-}
-</script>
-<script defer src="editor.js?v=1efe577c" onerror="kitError()"></script></body></html>
+`,Ae=ee+`
+out vec2 tex;
+uniform vec3 goal;
+uniform float unroll;
+void main(){
+  vec3 loc=R*(position/64.);
+  float w=1.-loc.z/dist;
+  vec2 pixel=center+vec2(1.,-1.)*loc.xy*zoom/w;
+  vec2 r=(uv/30000.*vec2(820.,392.)-vec2(500.5,45.5))/vec2(231.,141.)*vec2(1598.,1560.)+vec2(222.,225.);
+  const float a=-.0471238898;
+  tex=(mat2(cos(a),sin(a),-sin(a),cos(a))*(r-vec2(1041.7091,957.9976))*(2.*1013.1445905*3.18/3185.)+vec2(1662.832,1520.69))/vec2(3205.,3185.);
+  float p=smoothstep(.10,.9,unroll+(tex.y-.5)*.198);
+  vec2 plane=goal.xy+(tex-.5)*vec2(1.,3185./3205.)*goal.z;
+  w=mix(w,1.,p);
+  gl_Position=vec4((2.*mix(pixel,plane,p)/res-1.)*vec2(1.,-1.)*w,0.,w);
+}`,Se=`#version 300 es
+precision highp float;
+in vec2 tex;
+uniform sampler2D ink;
+uniform float opacity;
+out vec4 col;
+void main(){
+  if(any(lessThan(tex,vec2(0.)))||any(greaterThan(tex,vec2(1.)))) discard;
+  vec4 unit=texture(ink,tex);
+  col=vec4(unit.rgb*unit.a,unit.a)*opacity;
+}`,Ct=Math.PI/180;function Pe([t,n,e],o,a,f){let p=t*Math.cos(o)+e*Math.sin(o),E=e*Math.cos(o)-t*Math.sin(o),u=n*Math.cos(a)-E*Math.sin(a),ot=E*Math.cos(a)+n*Math.sin(a);return[p*Math.cos(f)+u*Math.sin(f),u*Math.cos(f)-p*Math.sin(f),ot]}function te(t,n,e){let o=t.createProgram(),a={};for(let[p,E]of[[t.VERTEX_SHADER,n],[t.FRAGMENT_SHADER,e]]){let u=t.createShader(p);if(t.shaderSource(u,E),t.compileShader(u),!t.getShaderParameter(u,t.COMPILE_STATUS))throw Error(t.getShaderInfoLog(u));t.attachShader(o,u),t.deleteShader(u)}if(t.linkProgram(o),!t.getProgramParameter(o,t.LINK_STATUS))throw Error(t.getProgramInfoLog(o));let f=t.getProgramParameter(o,t.ACTIVE_UNIFORMS);for(let p=0;p<f;p++){let E=t.getActiveUniform(o,p).name;a[E]=t.getUniformLocation(o,E)}return{prog:o,uniforms:a}}async function _e(t){let n=new Image;return n.decoding="async",n.src=t,await n.decode(),n}async function ne(t,n){let e=t.getContext("webgl2",{alpha:!0,antialias:!0,depth:!0,stencil:!1,powerPreference:"low-power",premultipliedAlpha:!0,preserveDrawingBuffer:!1});if(!e)return null;let o=n.suit,a=fetch(o).then(m=>{if(!m.ok)throw Error("Kit unavailable");return m.arrayBuffer()}),f=new Set(q.draws.map(m=>m.texture).filter(Boolean));f.add("puck");let p={},E=[...f].map(async m=>{let M=await _e(n[m]),X=e.createTexture();e.bindTexture(e.TEXTURE_2D,X),e.texImage2D(e.TEXTURE_2D,0,e.RGBA,e.RGBA,e.UNSIGNED_BYTE,M),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.LINEAR_MIPMAP_LINEAR),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.LINEAR),m==="puck"&&(e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE)),e.generateMipmap(e.TEXTURE_2D),p[m]=X}),u=te(e,Re,Le),ot=te(e,Ae,Se),[it]=await Promise.all([a,...E]);if(it.byteLength!==q.bytes+2*(q.transfer.at+q.transfer.count))throw Error("Incomplete geometry");let Lt=(m,M)=>{e.bindBuffer(m,e.createBuffer()),e.bufferData(m,M,e.STATIC_DRAW)};Lt(e.ARRAY_BUFFER,new Uint8Array(it,0,q.bytes)),Lt(e.ELEMENT_ARRAY_BUFFER,new Uint8Array(it,q.bytes));for(let[m,M,X]of[[0,3,0],[1,3,6],[2,2,12],[3,1,16]])e.enableVertexAttribArray(m),e.vertexAttribPointer(m,M,e.SHORT,!1,18,X);e.frontFace(e.CCW),e.depthFunc(e.LEQUAL),e.blendFunc(e.ONE,e.ONE_MINUS_SRC_ALPHA);let zt=q.draws.map(m=>({...m,color:m.rgb.match(/../g).map(M=>parseInt(M,16)/255),weave:["Body","Left arm","Right arm","Left leg","Right leg","Waist","Collar"].includes(m.name)}));return function({w:M,h:X,dpr:Bt,yaw:H,pitch:gt=1,angle:G=0,height:At,x:St,y:Ot,pivot:wt=[0,0,0],dist:xt=3350,fold:Pt=0,unroll:I=0,alpha:W=0,goal:st}){if(e.isContextLost())return;let z=Math.round(M*Bt),j=Math.round(X*Bt);(t.width!==z||t.height!==j)&&(t.width=z,t.height=j,e.viewport(0,0,z,j));let K=v=>Pe(v,H*Ct,gt*Ct,G*Ct),Xt=[...K([1,0,0]),...K([0,1,0]),...K([0,0,1])],at=K(wt),bt=At/742,ct=bt/(1-at[2]/xt);function lt({prog:v,uniforms:y}){return e.useProgram(v),e.uniformMatrix3fv(y.R,!1,Xt),e.uniform2f(y.res,M,X),e.uniform2f(y.center,St-at[0]*ct,Ot+at[1]*ct),e.uniform1f(y.zoom,bt),e.uniform1f(y.dist,xt),y}if(e.clear(e.COLOR_BUFFER_BIT|e.DEPTH_BUFFER_BIT),e.enable(e.DEPTH_TEST),e.disable(e.BLEND),Pt<1){let v=lt(u);e.uniform1f(v.angle,H*Ct),e.uniform1f(v.fold,Pt),e.uniform2f(v.physical,z,j);for(let y of zt)y.ds?e.disable(e.CULL_FACE):e.enable(e.CULL_FACE),e.uniform1i(v.coated,y.texture?1:0),e.uniform3fv(v.rgb,y.color),e.uniform1i(v.interior,y.name==="Lining"),e.uniform1i(v.zip,y.name==="Slider"),e.uniform1i(v.cloth,y.weave),y.texture&&e.bindTexture(e.TEXTURE_2D,p[y.texture]),e.drawElements(e.TRIANGLES,y.count,e.UNSIGNED_SHORT,y.at*2)}if(W>0&&st){let v=lt(ot);e.uniform3fv(v.goal,st),e.uniform1f(v.unroll,I),e.uniform1f(v.opacity,W),e.disable(e.CULL_FACE),e.disable(e.DEPTH_TEST),e.enable(e.BLEND),e.bindTexture(e.TEXTURE_2D,p.puck),e.drawElements(e.TRIANGLES,q.transfer.count,e.UNSIGNED_SHORT,q.transfer.at*2)}}}var{art:ie,films:Ce,editor:oe}=window.kccAssets,b=t=>document.querySelector(t),V=t=>[...document.querySelectorAll(t)],yt=b("#journey"),$=b("#showcase"),g=b("#garment"),rt=b("#fallback"),U=matchMedia("(prefers-reduced-motion: reduce)"),se=["start","design","print","rides","viewer"],Ne=["Puck Fair","King Puck","A closer look","Sunday Ride","3D viewer"],O=(t,n=0,e=1)=>Math.min(e,Math.max(n,t)),dt=(t,n,e)=>t+(n-t)*e,ce=(t,n,e)=>O((e-t)/(n-t)),i=(t,n,e)=>{let o=ce(t,n,e);return o*o*(3-2*o)},le=t=>t*t*t*(10+t*(-15+6*t)),jt=t=>((t+180)%360+360)%360-180,r=Object.fromEntries(V("#showcase [id]").map(t=>[t.id,t])),De=V("#prints-fan button"),fe=V("#angles [data-yaw]"),de=b("#closer"),ue=b("#farther"),me=V("[data-panel]"),Fe=V(".meter button"),Qt=V("dialog.story-modal"),pe=b("#wayfinding"),Ue=document.scrollingElement,d={yaw:180,pitch:1,zoom:1,offset:0},h={x:0,y:0,dx:0,dy:0},l=0,s=0,ut=1,c=!1,ft=!1,he=1,P=null,T=-1,L=0,Z=0,qt=0,ae=0,Dt=0,k,et,Tt=!1,F,D=0,A,pt,mt=0,J,ye=()=>Math.max(0,se.indexOf(location.hash.slice(1))),Zt=()=>yt.hidden||document.hidden||Qt.some(t=>t.open);function w(){!qt&&!Zt()&&(qt=requestAnimationFrame(Xe))}function x(t,n){let e=String(Math.round(n*1e3)/1e3);t.style.opacity!==e&&(t.style.opacity=e);let o=n<.001?"hidden":"visible";t.style.visibility!==o&&(t.style.visibility=o)}function N(t,n){t.style.transform=n}function Ie(t){if(t!==T){T=t,$.dataset.page=t;for(let n of me)n.inert=Number(n.dataset.panel)!==t;pe.inert=t===0||t===4;for(let n of Fe)+n.dataset.stop===t?n.setAttribute("aria-current","step"):n.removeAttribute("aria-current");g.tabIndex=t===4?0:-1,g.setAttribute("aria-hidden",String(t!==4)),g.setAttribute("role","img"),g.setAttribute("aria-label","Puck Fair road suit. Drag to turn it or use the arrow keys. Use plus and minus to zoom."),t!==4&&(nt(),D=0,F=null,A=null,g.classList.remove("holding")),t!==2&&(J=null),document.title=Ne[t]+" \xB7 Killorglin Cycling Club"}}function kt(t,n,e){let o={};for(let a of["yaw","pitch","angle","height","x","y","dist"])o[a]=dt(t[a],n[a],e);return o.pivot=t.pivot.map((a,f)=>dt(a,n.pivot[f],e)),o}function Q(t,n,e,o,a,f,p=[0,0,0],E=3350){return{yaw:t,pitch:n,angle:e,height:o,x:a,y:f,pivot:p,dist:E}}function Nt(t,n,e=0,o=0,a=0,f=1){let p=r[t];x(p,n),n>0&&N(p,"translate3d("+e+"px,"+o+"px,0) rotate("+a+"deg) scale("+f+")")}function Kt(t){if(t<=0)return"none";let n=-13+131*t;return"polygon("+n+"% 0,100% 0,100% 100%,"+(n-12)+"% 100%,"+(n-10)+"% 80%,"+(n-10.2)+"% 79%,"+(n-8)+"% 67%,"+(n-6)+"% 48%,"+(n-6.1)+"% 47%,"+(n-4)+"% 33%,"+(n-4.2)+"% 32%,"+(n-2)+"% 18%)"}function Yt(t){let n=118-139*t;return"polygon(0 "+(n+11)+"%,6% "+(n+10.2)+"%,7% "+(n+10.45)+"%,21% "+(n+6.6)+"%,22% "+(n+7)+"%,26% "+(n+5.9)+"%,42% "+(n+3.1)+"%,49% "+(n+1.4)+"%,50% "+(n+1.8)+"%,65% "+(n-2.1)+"%,67% "+(n-1.6)+"%,89% "+(n-7.5)+"%,91% "+(n-7.15)+"%,100% "+(n-9)+"%,100% 100%,0 100%)"}var ze=[-178.9373085,217.4237969,-12.9564468];function Vt(t){let n=l*(c?.46:.262),e=s*(c?.3:.495);switch(t){case 1:return Q(7,1,-5,Math.min(l*(c?2.36:1.55),s*(c?1.64:2.88)),n,e,[0,160,79],2330);case 2:return Q(26,-2,-11,Math.min(l*(c?4.83:2.49),s*(c?2.65:4.7)),n,e,[-29,127,81],2170);default:return Q(84,4,-7,Math.min(l*(c?3.73:2.2),s*(c?1.93:3.47)),n,e,ze,2400)}}function Be(t,n,e=1){rt.dataset.frame!==n&&(rt.src=ie["view-"+n],rt.dataset.frame=n);let a=["sleeve-r","chest","checked"].includes(n)?Math.min(l*(c?1.05:.65),s*(c?.46:1.05)):t.height*2920/2750;rt.style.cssText="left:"+t.x+"px;top:"+t.y+"px;height:"+a+"px;opacity:"+e+";transform:translate(-50%,-50%) rotate("+t.angle+"deg)"}function Oe(t,n){let e=t<.575?0:t<1.53?1:t<2.48?2:t<3.51?3:4;Ie(e);let o=i(.03,.46,t),a=i(.405,.65,t),f=i(.48,.83,t),p=i(.58,.8,t),E=i(.48,.72,t),u=i(1.15,1.616,t),ot=1-i(1.125,1.355,t),it=+(u<1),Lt=i(2.12,2.77,t),zt=i(3.12,3.7,t),m=c?Math.min(s*.558,l*1.39):Math.min(s*(ft?.6:.675),l*.596),M=l/2,X=s*(c?.543:ft?.458:.452),H=1-(U.matches?1:i(0,1040,n-Dt)),gt=c?l*.5:l*.708,G=c?Math.min(s*.249,l*.55):Math.min(s*.445,l*.301),At=G*5141/3219,St=(c?s*.314:s*.474)-At*.5,Ot=[gt,St+G*(1599.5/3219),G*3205/3219],wt=i(.028,.535,t),xt=Q(181.5+h.x*6+H*9,2-h.y*2,.1+h.x*.66,m*(1-.043*H),M,X+s*.055*H),Pt=Q(180,1,0,Math.min(s*(c?2.68:3.2),l*3.4),M,s*.485,[0,218,-76]),I=kt(xt,Pt,le(wt)),W=1,st="true-back";I.fold=a,I.alpha=i(.316,.432,t),I.unroll=f,I.goal=Ot,x(r.land,1-i(.5,.71,t)),t<.71&&(N(r.panorama,"translate3d("+-h.x*.5+"%,0,0) scale("+(1.057+wt*.105+.044*H)+")"),N(r.hills,"translate3d("+-h.x*1.35+"%,"+(1.58+o*32+4*H)+"%,0) scale("+(1.14+.24*wt)+")"));let z=o+.137*H;x(r.hero,1-o),t<.47&&(N(b(".cut-puck"),"translate3d("+-74*z+"%,"+-4*z+"%,0) rotate("+((c?0:-2.2)-z*6)+"deg)"),N(b(".cut-fair"),"translate3d("+88*z+"%,"+-8*z+"%,0) rotate("+((c?0:1.7)+z*7)+"deg)")),x(r.entry,1-i(.005,.237,t)),N(r.entry,"translate3d(-50%,"+(i(.01,.34,t)*76+16*H)+"%,0)");let j=r["puck-paper"];if(x(j,+(t>.394&&t<1.62)*it),t>.394&&t<1.62){j.style.clipPath=a<1?Yt(a):Kt(u),j.style.zIndex=u>0?"6":"2";let R=j.firstElementChild,_=c?Math.max(l*1.183,s*.79):Math.max(l*.784,s*1.18);R.style.width=_+"px";let S=c?.314:.473;R.style.top=s*S+"px",R.style.left=gt+"px",N(R,"translate(-50%,-50%) rotate("+(-12+13*f+6*u)+"deg) scale("+(1+u*.16+.23*(1-f))+")")}let K=r["poster-mark"];x(r.sheets,+(t>.388&&t<1.62)*it);let Xt=!P||t>=.855;if(x(r.goat,Xt?P?1:p:0),t>.388&&t<1.62){r.sheets.style.clipPath=Kt(u),r.sheets.style.zIndex=u>0?"6":"4",K.style.width=G+"px",K.style.height=At+"px",K.style.left=gt-G*.5+"px",K.style.top=St+"px",N(K,"translate3d("+u*l*.062+"px,"+-u*s*.05+"px,0) rotate("+3.8*u+"deg)");let R=1;Nt("town",E*R,-l*.31*(1-E),G*.23*(1-E),-12*(1-E));let _=i(.53,.79,t);Nt("club",_*R,l*.32*(1-_),G*.32*(1-_),10*(1-_))}r.mascot.style.clipPath=Kt(u),Nt("mascot",p*ot,(p-1)*l*.09-ot*u*.075*l,(1-p)*s*.09-ot*u*.08*s);let at=i(1.532,1.802,t)*(1-i(2.11,2.37,t));Nt("details",at,(1-at)*l*(c?0:.1),s*(1-at)*.085);let bt=i(2.21,2.54,t);x(r["road-paper"],+(t>2.21&&t<3.64)),r["road-paper"].style.clipPath=bt<1?Yt(bt):"none",t>2.21&&t<3.85&&N(r["road-paper"].firstElementChild,"scale("+(1+.105*(1-Lt)+.22*zt)+")");let ct=i(c?2.624:2.39,c?2.84:2.72,t)*(1-i(3.1,3.34,t));if(x(r.sunday,+(t>2.22&&t<3.69)),t>2.22&&t<3.69){let R=r.sunday.firstElementChild;x(R,ct),N(R,"translate3d("+((c?-50:0)-(1-ct)*11)+"%,"+(-50+10*(1-ct))+"%,0)"),De.forEach((_,S)=>{let C=[-1,1,0][S],Y=i(2.29+S*.045,2.633+S*.062,t),B=i(3.11+.032*S,3.447+.027*S,t),_t=C*(c?51:41),Ee=C*10.4-1.5,ke=_t*Y+(1-Y)*(c?C*266:110+S*8)+(C||1)*B*192,Te=(c?S===2?-185:40:160)*(1-Y)-B*203+Math.abs(C)*6+(S===2?3:0);x(_,i(0,.35,Y)*(1-i(.64,1,B))),N(_,"translate3d("+ke+"%,"+Te+"%,0) rotate("+(Ee+C*21*(1-Y)+18*B)+"deg) scale("+(1-.22*(1-Y))+")")})}let lt=i(3.52,3.92,t),v=i(3.248,3.61,t);if(x(r.arrival,+(t>3.248)),r.arrival.style.clipPath=v<1?Yt(v):"none",t>3.22&&N(r.arrival.firstElementChild,"scale("+(1.04+.22*(1-lt))+")"),x(r.inspect,lt),N(r.inspect,"translateY("+(1-lt)*5+"%)"),x(pe,i(.54,.74,t)*(1-i(3.11,3.31,t))),t>=.855&&t<1.135&&(W=0),t>=1.135&&t<3.31){let R=i(1.135,1.197,t),_=i(1.213,1.789,t),S=i(2.125,2.605,t),C=Vt(0),Y=Vt(mt);if(J){let _t=U.matches?1:i(J.start,J.start+610,n);Y=kt(J.from,Y,_t),_t===1&&(J=null)}let B=kt(Q(57,6,6,C.height*.72,C.x+l*.05,C.y,[-106,175,27],2320),Y,_);I=kt(B,Q(B.yaw+24,6,-18,B.height*1.22,B.x-l*.84,B.y-s*.52,B.pivot,2380),S),W=R*(1-i(2.31,2.59,t)),st=["sleeve-r","chest","checked"][mt]}let y=0;if(t>=3.31){y=i(3.31,3.925,t);let R=(c?Math.min(s*(s<690?.483:.511),l*1.147):s*(ft?.566:.663))*d.zoom,_=s*(c?s<690?.457:.462:ft?.43:.452);I=kt(Q(92,2,-14,R*1.53,l*1.42,s*.735),Q(d.yaw,d.pitch,0,R,M,_+s*d.offset),y),W=i(3.345,3.56,t);let S=(Math.round(d.yaw/90)%4+4)%4;st=["open","left","true-back","right"][S];for(let C of fe)C.setAttribute("aria-pressed",String(Math.abs(jt(d.yaw-Number(C.dataset.yaw)))<15));de.disabled=d.zoom>2.29,ue.disabled=d.zoom<=.78}let Et=r.shadow;x(Et,1-i(.02,.36,t)+y*.7),Et.style.top=(t<2?X+m*.54:s*(c||ft?.72:.815))+"px",Et.style.left=M+"px",Et.style.width=m*.61+"px",Et.style.height=m*.072+"px";let Ht=t>=1.135&&t<2.61,be=Ht?c?"polygon(0 0,100% 0,100% 49.5%,86% 50.1%,85% 50.5%,57% 51%,17% 51.68%,16% 51%,0 51.8%)":"polygon(0 0,52.4% 0,52.2% 13%,52.3% 13.45%,51% 59%,51.13% 60%,50% 100%,0 100%)":"none";g.style.clipPath=be,rt.style.clipPath=Ht?"inset(0)":"none",P?(rt.hidden=!0,x(g,W),W>.001&&P({w:l,h:s,dpr:he,...I})):(rt.hidden=!1,x(g,0),!Ht&&t<2&&(I=xt),Be(I,st,W*(t<1.135?1-a:1)))}function nt(){Tt=!1,r.auto.setAttribute("aria-pressed","false"),r.auto.title="Auto rotate"}function ve(t,n=!1){let e=new URL(location.href);e.hash=t?se[t]:"",location.href!==e.href&&history[n?"pushState":"replaceState"](null,"",e)}function It(){if(yt.hidden)return;let t=$.getBoundingClientRect(),n=l&&ut>1&&!k&&Math.abs(L-Z)<.01&&Math.abs(L-T)<.02;l=t.width,s=t.height,c=l<=s,ft=!c&&s<=600,he=Math.min(devicePixelRatio||1,2.25,Math.sqrt(295e4/(l*s))),ut=Math.max(1,Ue.scrollHeight-innerHeight),n&&Math.abs(scrollY/ut*4-T)<.81?ht(T):Z=O(scrollY/ut)*4,w()}function ht(t){Z=L=t,scrollTo({top:t*ut/4,behavior:"instant"})}var Gt=t=>t===0?b("#hero h1"):t===4?b("#inspect h2"):me.find(n=>n.dataset.panel==t).querySelector("h2");function Rt(t,n=!1,e=!0){if(t<0||t>4)return;vt(),e&&ve(t,!0);let o=Math.abs(L-t);if(o<.003||U.matches)ht(t),k=null,n&&requestAnimationFrame(()=>Gt(t).focus({preventScroll:!0}));else if(o>1.47){let a=$.animate([{opacity:1},{opacity:0}],{duration:142,fill:"forwards"});et=a,k=null,a.onfinish=()=>{et===a&&(ht(t),a.cancel(),et=null,$.animate([{opacity:0},{opacity:1}],{duration:292,easing:"ease-out"}),n&&requestAnimationFrame(()=>Gt(t).focus({preventScroll:!0})),w())}}else k={from:L,to:t,keyboard:n,start:performance.now(),duration:O(1100*o,420,1180)};w()}function vt(){et&&(et.cancel(),et=null),k=null}function Xe(t){if(qt=0,Zt())return;let n=O(t-ae,.1,65);if(ae=t,Dt||(Dt=t),k){let a=ce(k.start,k.start+k.duration,t);if(ht(dt(k.from,k.to,le(a))),a>=1){if(k.keyboard){let f=k.to;requestAnimationFrame(()=>Gt(f).focus({preventScroll:!0}))}k=null}}else U.matches?L=Z:(L=dt(L,Z,1-Math.exp(-n/65)),Math.abs(L-Z)<75e-5&&(L=Z));(U.matches||L>.71)&&(h.dx=h.dy=0);for(let[a,f]of[["x","dx"],["y","dy"]])h[a]=dt(h[a],h[f],1-Math.exp(-n/145)),Math.abs(h[a]-h[f])<.003&&(h[a]=h[f]);if(Tt&&(d.yaw+=n*.019),A){let a=i(A.start,A.start+A.duration,t);for(let f of Object.keys(A.to))d[f]=dt(A.from[f],A.to[f],a);a>=1&&(A=null)}else!F&&D!==0&&(d.yaw+=D*n,D*=Math.exp(-n/177),Math.abs(D)<.001&&(D=0));let e=U.matches?Math.round(L):L;Oe(e,t);let o=k||Math.abs(L-Z)>5e-4||Tt||D||A||J||h.x!==h.dx||h.y!==h.dy||!U.matches&&t-Dt<1050;!o&&!et&&!pt&&!F&&Math.abs(L-T)<.51&&ve(T),o&&w()}history.scrollRestoration="manual";window.addEventListener("scroll",()=>{yt.hidden||k||et||Qt.some(t=>t.open)||(Z=O(scrollY/ut)*4,w())},{passive:!0});for(let t of["touchstart","wheel","pointerdown"])window.addEventListener(t,vt,{passive:!0});for(let t of V("[data-stop]"))t.addEventListener("click",n=>{n.ctrlKey||n.metaKey||n.shiftKey||n.altKey||(n.preventDefault(),Rt(+t.dataset.stop,n.detail===0))});r.down.onclick=t=>Rt(T+1,t.detail===0);r.up.onclick=t=>Rt(T-1,t.detail===0);window.addEventListener("keydown",t=>{if(Zt()||t.ctrlKey||t.altKey||t.metaKey)return;let n={PageDown:1,PageUp:-1,Home:-T,End:4-T}[t.key];n!==void 0?(t.preventDefault(),Rt(O(T+n,0,4),!0)):["ArrowDown","ArrowUp"," "].includes(t.key)&&vt()});window.addEventListener("resize",It);window.addEventListener("pageshow",It);document.addEventListener("visibilitychange",w);U.addEventListener("change",()=>{nt(),vt(),D=0,w()});$.addEventListener("pointermove",t=>{T!==0||t.pointerType!=="mouse"||U.matches||!P||(h.dx=O(t.clientX/l)*2-1,h.dy=O(t.clientY/s)*2-1,w())});$.addEventListener("pointerleave",()=>{h.dx=h.dy=0,w()});var He=["From the roadside, a flash of yellow. Up close, the dots of a newspaper print come together to form King Puck\u2019s eye.","Two strips of type, straight from the club posters. The name sits high on the chest so you can read it over the bars.","Follow the green and white checks around the waist. They run from the club name on the front to King Puck on the back."];for(let t of V("[data-detail]"))t.onclick=()=>{let n=Number(t.dataset.detail);if(n===mt)return;let e=Vt(mt);mt=n,J=U.matches||!P?null:{from:e,start:performance.now()};for(let o of V("[data-detail]"))o.setAttribute("aria-pressed",String(o===t));r["detail-text"].firstElementChild.textContent=He[mt],w()};function $t(t,n=429){nt(),D=0,U.matches||!P?(Object.assign(d,t),A=null):A={from:{...d},to:t,start:performance.now(),duration:n},w()}var Ft=t=>$t({yaw:d.yaw+jt(t-d.yaw),pitch:1});for(let t of fe)t.onclick=()=>Ft(+t.dataset.yaw);function Ut(t){let n=O((A?.to.zoom||d.zoom)*t,.78,2.3);$t({zoom:n,offset:Math.max(0,n-1)*.142},260)}de.onclick=()=>Ut(1.3);ue.onclick=()=>Ut(1/1.3);r["reset-view"].onclick=()=>$t({yaw:d.yaw+jt(180-d.yaw),pitch:1,zoom:1,offset:0});r.auto.onclick=()=>{if(Tt)return nt();Tt=!0,D=0,A=null,r.auto.setAttribute("aria-pressed","true"),r.auto.title="Stop rotating",w()};g.addEventListener("pointerdown",t=>{T!==4||t.button!==0||!t.isPrimary||(nt(),A=null,D=0,F={id:t.pointerId,x:t.clientX,y:t.clientY,last:t.timeStamp,start:d.yaw},g.setPointerCapture(t.pointerId),g.classList.add("holding"))});g.addEventListener("pointermove",t=>{if(F?.id!==t.pointerId)return;let n=(t.clientX-F.x)*214/Math.max(310,Math.min(l,s));P?(d.yaw+=n,t.pointerType!=="touch"&&(d.pitch=O(d.pitch-(t.clientY-F.y)*.223,-31,30)),D=U.matches?0:O(n/Math.max(8,t.timeStamp-F.last),-.37,.37)):d.yaw+=n,Object.assign(F,{x:t.clientX,y:t.clientY,last:t.timeStamp}),w()});for(let t of["pointerup","pointercancel","lostpointercapture"])g.addEventListener(t,n=>{F?.id===n.pointerId&&((n.timeStamp-F.last>81||t==="pointercancel")&&(D=0),P||Ft(Math.round(d.yaw/90)*90),F=null,g.classList.remove("holding"),w())});g.onkeydown=t=>{if(T!==4)return;let n=P?18:90;if(t.key==="ArrowRight")Ft(d.yaw+n);else if(t.key==="ArrowLeft")Ft(d.yaw-n);else if(t.key==="+"||t.key==="=")Ut(1.3);else if(t.key==="-")Ut(1/1.3);else return;t.preventDefault()};var Wt=b("#film-room"),tt=b("#film"),Ke=b("#art-credit");for(let t of V("[data-film]"))t.onclick=()=>{nt();let{url:n,title:e,poster:o}=Ce[t.dataset.film];tt.src=n,tt.poster=o,tt.setAttribute("aria-label",e),Wt.setAttribute("aria-label",e),Wt.showModal(),tt.play().catch(()=>{})};r["view-credits"].onclick=()=>Ke.showModal();for(let t of Qt)t.querySelector(".leave").onclick=()=>t.close(),t.addEventListener("click",n=>{if(n.target!==t)return;let e=t.getBoundingClientRect();(n.clientX<e.left||n.clientX>e.right||n.clientY<e.top||n.clientY>e.bottom)&&t.close()}),t.addEventListener("close",()=>{t===Wt&&(tt.pause(),tt.removeAttribute("src"),tt.removeAttribute("poster"),tt.load()),w()});var re=b("#studio"),Mt=r["enter-editor"],Jt=r["kit-status"];function ge(){!pt||!window.openKit||(pt=!1,nt(),vt(),Jt.textContent="",Mt.disabled=!1,yt.hidden=!0,document.body.classList.add("editing"),window.openKit())}window.kitError=()=>{pt=!1,Mt.disabled=!1,Jt.textContent="The editor couldn\u2019t open. Please check the connection and reload."};window.addEventListener("kitform-ready",ge);Mt.onclick=()=>{if(pt)return;if(pt=!0,Mt.disabled=!0,Jt.textContent="Opening Kitform\u2026",window.openKit)return ge();let t=document.createElement("script");t.onerror=window.kitError,oe?t.src=oe:t.textContent=b("#local-editor").textContent,document.body.appendChild(t)};function we(){document.body.classList.remove("editing","focus"),re.inert=!0,re.hidden=!0,yt.hidden=!1,It(),ht(4),T=-1,w(),requestAnimationFrame(()=>Mt.focus({preventScroll:!0}))}b("#home").onclick=we;window.addEventListener("popstate",()=>{yt.hidden&&we(),vt(),Rt(ye(),!1,!1)});async function xe(){try{if(P=await ne(g,ie),!P)throw Error("WebGL unavailable");$.dataset.mode="3d",r["interaction-hint"].textContent="Drag to rotate"}catch(t){P=null,$.dataset.mode="poster",r["interaction-hint"].textContent="Still views \xB7 choose a side",console.warn("Using suit views",t.message)}w()}g.addEventListener("webglcontextlost",t=>{t.preventDefault(),nt(),P=null,$.dataset.mode="poster",r["interaction-hint"].textContent="Still views \xB7 choose a side",w()});g.addEventListener("webglcontextrestored",xe);It();ht(ye());xe();})();
+</script></body></html>
