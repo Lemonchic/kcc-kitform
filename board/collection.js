@@ -17,6 +17,10 @@ const collection = {
    "Rides"
   ],
   [
+   "motion",
+   "In motion"
+  ],
+  [
    "facebook",
    "Facebook"
   ],
@@ -57,6 +61,11 @@ const collection = {
    "id": "rides",
    "name": "Sunday rides",
    "cols": 3
+  },
+  {
+   "id": "motion",
+   "name": "In motion",
+   "cols": 4
   },
   {
    "id": "facebook",
@@ -160,8 +169,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "43b09b9fc74c",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-9/KCC-Paper-Crown.mp4",
+   "revision": "a6cb500b41e4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-10/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -173,11 +182,12 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "Spot the little crown above the riders. Watch the poster open onto the yellow sleeve and see the checks turn into a winding road. He leaps off the suit to take his place above the club name. The instrumental is On the Rivet.",
+   "note": "A pencil crown turns to gold between the horns. Watch the checks at the waist lift to show both sides of the Puck Fair suit. King Puck jumps off the back and lands on the club name. Music by the club studio, On the Rivet.",
    "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
-   ]
+   ],
+   "object": "crown"
   },
   {
    "id": "new-look",
@@ -356,11 +366,11 @@ const collection = {
    "name": "High Tide",
    "group": "rides",
    "src": "media/tide.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/race-edition-1/KCC-Inch-Beach-Out-and-Back-High-Tide.mp4",
-   "preview": "thumb/tide.webp",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-High-Tide-3D.mp4",
+   "preview": "thumb/motion-cover-tide.webp",
    "w": 1080,
    "h": 1920,
-   "aspect": "1808/2400",
+   "aspect": "4/5",
    "detail": "Inch Beach · 66 km",
    "format": "MP4",
    "length": "0:26",
@@ -369,18 +379,21 @@ const collection = {
    "gpx": "media/KCC-Inch-Beach-Out-and-Back.gpx",
    "map": "tide-route",
    "note": "Out & back · Main group · 66 km, about 260 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
-   "tags": []
+   "tags": [],
+   "post": "motion-cover-tide",
+   "object": "wheel",
+   "revision": "0b532a75f6bf"
   },
   {
    "id": "wind",
    "name": "Trade Winds",
    "group": "rides",
    "src": "media/wind.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/race-edition-1/KCC-Inch-Beach-Loop-Trade-Winds.mp4",
-   "preview": "thumb/wind.webp",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Trade-Winds-3D.mp4",
+   "preview": "thumb/motion-cover-wind.webp",
    "w": 1080,
    "h": 1920,
-   "aspect": "1808/2400",
+   "aspect": "4/5",
    "detail": "Inch Beach · 97 km",
    "format": "MP4",
    "length": "0:27",
@@ -389,18 +402,21 @@ const collection = {
    "gpx": "media/KCC-Inch-Beach-Loop.gpx",
    "map": "wind-route",
    "note": "Loop via Camp · Main group · 97 km, about 710 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
-   "tags": []
+   "tags": [],
+   "post": "motion-cover-wind",
+   "object": "mill",
+   "revision": "97c342fd977b"
   },
   {
    "id": "glass",
    "name": "Looking Glass",
    "group": "rides",
    "src": "media/glass.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/race-edition-1/KCC-Molls-Gap-Looking-Glass.mp4",
-   "preview": "thumb/glass.webp",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Looking-Glass-3D.mp4",
+   "preview": "thumb/motion-cover-glass.webp",
    "w": 1080,
    "h": 1920,
-   "aspect": "1808/2400",
+   "aspect": "4/5",
    "detail": "Molls Gap · 90 km",
    "format": "MP4",
    "length": "0:28",
@@ -409,7 +425,320 @@ const collection = {
    "gpx": "media/KCC-Molls-Gap.gpx",
    "map": "glass-route",
    "note": "Via Ladies View · Main group · 90 km, about 550 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
-   "tags": []
+   "tags": [],
+   "post": "motion-cover-glass",
+   "object": "shield",
+   "revision": "9286eda959a6"
+  },
+  {
+   "id": "half",
+   "name": "Half Eight",
+   "group": "motion",
+   "kind": "film",
+   "src": "media/half.mp4",
+   "preview": "thumb/motion-clock.webp",
+   "post": "motion-clock",
+   "w": 1080,
+   "h": 1920,
+   "aspect": "4/5",
+   "detail": "The Sunday roll-out",
+   "format": "MP4",
+   "length": "0:20",
+   "note": "From the kitchen clock to the first turn of a wheel. Meet at 8.30am at Killorglin Library Square. Music by the club studio, On the Dot.",
+   "alt": "Half Eight, a Sunday morning in Killorglin, from coffee to the club roll-out.",
+   "keywords": "morning clock coffee bike shoe wheel flag meet Sunday ride all welcome",
+   "object": "clock",
+   "tags": [
+    "facebook"
+   ],
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Half-Eight.mp4",
+   "revision": "77619084ed58"
+  },
+  {
+   "id": "motion-cover-glass",
+   "name": "Looking Glass",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-cover-glass.png",
+   "preview": "thumb/motion-cover-glass.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses.",
+   "alt": "Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses.",
+   "object": "shield",
+   "film": "glass",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print shield Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses."
+  },
+  {
+   "id": "motion-cover-tide",
+   "name": "High Tide",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-cover-tide.png",
+   "preview": "thumb/motion-cover-tide.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Inch Beach, out and back. The front wheel meets the line of the coast.",
+   "alt": "Inch Beach, out and back. The front wheel meets the line of the coast.",
+   "object": "wheel",
+   "film": "tide",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print wheel Inch Beach, out and back. The front wheel meets the line of the coast."
+  },
+  {
+   "id": "motion-cover-wind",
+   "name": "Trade Winds",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-cover-wind.png",
+   "preview": "thumb/motion-cover-wind.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Inch Beach via Camp. The sails of the windmill turn across the Sunday sky.",
+   "alt": "Inch Beach via Camp. The sails of the windmill turn across the Sunday sky.",
+   "object": "mill",
+   "film": "wind",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print mill Inch Beach via Camp. The sails of the windmill turn across the Sunday sky."
+  },
+  {
+   "id": "motion-clock",
+   "name": "Half eight",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-clock.png",
+   "preview": "thumb/motion-clock.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
+   "alt": "The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
+   "object": "clock",
+   "film": "half",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print clock The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride."
+  },
+  {
+   "id": "motion-sign",
+   "name": "Which way next?",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-sign.png",
+   "preview": "thumb/motion-sign.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?",
+   "alt": "The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?",
+   "object": "sign",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print sign The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?"
+  },
+  {
+   "id": "motion-relief-glass",
+   "name": "Molls Gap · 90 km",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-relief-glass.png",
+   "preview": "thumb/motion-relief-glass.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Molls Gap via Ladies View. The main group climbs about 550 m over 90 km.",
+   "alt": "Molls Gap via Ladies View. The main group climbs about 550 m over 90 km.",
+   "object": "glass",
+   "film": "glass",
+   "map": "glass-route",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print glass Molls Gap via Ladies View. The main group climbs about 550 m over 90 km."
+  },
+  {
+   "id": "motion-relief-tide",
+   "name": "Inch Beach · 66 km",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-relief-tide.png",
+   "preview": "thumb/motion-relief-tide.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Inch Beach, out and back. The main group climbs about 260 m over 66 km.",
+   "alt": "Inch Beach, out and back. The main group climbs about 260 m over 66 km.",
+   "object": "tide",
+   "film": "tide",
+   "map": "tide-route",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print tide Inch Beach, out and back. The main group climbs about 260 m over 66 km."
+  },
+  {
+   "id": "motion-relief-wind",
+   "name": "Via Camp · 97 km",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-relief-wind.png",
+   "preview": "thumb/motion-relief-wind.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "The loop to Inch Beach via Camp and Tralee. The main group climbs about 710 m over 97 km.",
+   "alt": "The loop to Inch Beach via Camp and Tralee. The main group climbs about 710 m over 97 km.",
+   "object": "wind",
+   "film": "wind",
+   "map": "wind-route",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print wind The loop to Inch Beach via Camp and Tralee. The main group climbs about 710 m over 97 km."
+  },
+  {
+   "id": "motion-cassette",
+   "name": "Molls Gap · Climbing",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-cassette.png",
+   "preview": "thumb/motion-cassette.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Twelve sprockets rise over Molls Gap. About 90 km and 550 m of climbing for the main group.",
+   "alt": "Twelve sprockets rise over Molls Gap. About 90 km and 550 m of climbing for the main group.",
+   "object": "cassette",
+   "film": "glass",
+   "map": "glass-route",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print cassette Twelve sprockets rise over Molls Gap. About 90 km and 550 m of climbing for the main group."
+  },
+  {
+   "id": "motion-chain",
+   "name": "Two groups, one club",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-chain.png",
+   "preview": "thumb/motion-chain.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Two groups connected by one chain. Choose the full route with the main group or a lighter route with the novice group.",
+   "alt": "Two groups connected by one chain. Choose the full route with the main group or a lighter route with the novice group.",
+   "object": "chain",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print chain Two groups connected by one chain. Choose the full route with the main group or a lighter route with the novice group."
+  },
+  {
+   "id": "motion-king",
+   "name": "Meet King Puck",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-king.png",
+   "preview": "thumb/motion-king.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "King Puck wears his gold crown in front of a burst of green and yellow.",
+   "alt": "King Puck wears his gold crown in front of a burst of green and yellow.",
+   "object": "crown",
+   "film": "paper-crown",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print crown King Puck wears his gold crown in front of a burst of green and yellow."
+  },
+  {
+   "id": "motion-shoe",
+   "name": "Clip in",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-shoe.png",
+   "preview": "thumb/motion-shoe.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "A white road shoe and a last click of the dial. Meet at 8.30am at Killorglin Library Square.",
+   "alt": "A white road shoe and a last click of the dial. Meet at 8.30am at Killorglin Library Square.",
+   "object": "shoe",
+   "film": "half",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print shoe A white road shoe and a last click of the dial. Meet at 8.30am at Killorglin Library Square."
+  },
+  {
+   "id": "motion-bidon",
+   "name": "Fill up",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-bidon.png",
+   "preview": "thumb/motion-bidon.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Fill the bottle and meet the riders at the square.",
+   "alt": "Fill the bottle and meet the riders at the square.",
+   "object": "bidon",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print bidon Fill the bottle and meet the riders at the square."
+  },
+  {
+   "id": "motion-coffee",
+   "name": "Coffee stop",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-coffee.png",
+   "preview": "thumb/motion-coffee.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Coffee before the Sunday spin. A green club cup and saucer sit beside a rider.",
+   "alt": "Coffee before the Sunday spin. A green club cup and saucer sit beside a rider.",
+   "object": "coffee",
+   "film": "half",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print coffee Coffee before the Sunday spin. A green club cup and saucer sit beside a rider."
+  },
+  {
+   "id": "motion-flag",
+   "name": "The Race Edition",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-flag.png",
+   "preview": "thumb/motion-flag.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "Three riders climb past a green and ivory chequered flag in County Kerry.",
+   "alt": "Three riders climb past a green and ivory chequered flag in County Kerry.",
+   "object": "flag",
+   "film": "half",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print flag Three riders climb past a green and ivory chequered flag in County Kerry."
   },
   {
    "id": "tide-post",

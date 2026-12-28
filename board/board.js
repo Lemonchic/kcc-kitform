@@ -276,6 +276,7 @@ function show(a,play=false){
   if(url.startsWith('media/'))link.download=url.split('/').pop();
   actions.append(link)
  }
+ if(a.object&&!collection.offline)actions.append(btn('Turn in 3D','art',null,'btn','../motion/?object='+encodeURIComponent(a.object)));
  if(a.map)actions.append(btn('Route','map',()=>show(find(a.map))));
  if(a.film)actions.append(btn('Reel','play',()=>show(find(a.film),true)));
  if(a.gpx){const b=btn('GPX',null,null,'btn',a.gpx);b.download=a.gpx.split('/').pop();actions.append(b)}
