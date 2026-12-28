@@ -2,7 +2,7 @@
 // A single print routine for the editor, saved copies, proofs and full-size PNGs.
 // Photo layers only use the original bitmap. All ink and paper are separate layers.
 const drawPrint=(()=>{
- const face={Bold:'900 160px Arial, Helvetica, sans-serif',Serif:'bold 160px Georgia, "Times New Roman", serif',Italic:'italic bold 160px Georgia, "Times New Roman", serif',Mono:'bold 160px "Courier New", monospace',Regular:'500 160px Arial, Helvetica, sans-serif'};
+ const face={'Club semibold':'600 160px "Oswald", Arial, sans-serif','Club bold':'700 160px "Oswald", Arial, sans-serif',Bold:'900 160px Arial, Helvetica, sans-serif',Serif:'bold 160px Georgia, "Times New Roman", serif',Italic:'italic bold 160px Georgia, "Times New Roman", serif',Mono:'bold 160px "Courier New", monospace',Regular:'500 160px Arial, Helvetica, sans-serif'};
  const sin=Math.sin,rad=Math.PI/180;
  function rng(seed){let k=seed;return ()=>((k=Math.imul(1664525,k)+1013904223>>>0)/4294967296)}
  // Torn paper and specks are drawn from a fixed seed so preview and export agree.
@@ -31,6 +31,22 @@ const drawPrint=(()=>{
   c.fillStyle=color;c.font=face[font]||face.Bold;c.textBaseline='alphabetic';
   if('letterSpacing' in c)c.letterSpacing=font==='Mono'?'0px':font==='Italic'?'-4px':'-6px';
   const height=(h-pad*2)/lines.length;
+  // Practical details have one optical size per block. Keep natural glyph
+  // proportions when a member edits the time or a line of the address.
+  if(font==='Club semibold'||font==='Club bold'){
+   if('letterSpacing' in c)c.letterSpacing='-2px';
+   const metrics=lines.map(t=>c.measureText(t.trim()));
+   const width=m=>m.actualBoundingBoxLeft+m.actualBoundingBoxRight;
+   const lead=162,ascent=metrics[0].actualBoundingBoxAscent,descent=metrics.at(-1).actualBoundingBoxDescent;
+   const span=ascent+(lines.length-1)*lead+descent;
+   const scale=Math.min((w-2*pad)/Math.max(1,...metrics.map(width)),(h-2*pad)/Math.max(1,span));
+   c.save();c.translate(0,(h-span*scale)/2);c.scale(scale,scale);
+   metrics.forEach((m,i)=>{
+    const x=l.align==='Left'?pad/scale:l.align==='Right'?(w-pad)/scale-width(m):(w/scale-width(m))/2;
+    c.fillText(lines[i].trim(),x+m.actualBoundingBoxLeft,ascent+i*lead)
+   });
+   c.restore();return
+  }
   for(let i=0;i<lines.length;i++){
    const line=lines[i].trim();if(!line)continue;
    const m=c.measureText(line),gw=Math.max(1,m.actualBoundingBoxLeft+m.actualBoundingBoxRight),gh=Math.max(1,m.actualBoundingBoxAscent+m.actualBoundingBoxDescent);

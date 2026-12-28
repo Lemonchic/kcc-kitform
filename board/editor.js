@@ -4,7 +4,14 @@ const studio=(()=>{
  const picker=by('choose'), newBox=by('new'), scroll=by('settings'), details=by('details');
  let quick=false;
  const inks=['#121610','#082e21','#075338','#39a33a','#ffda12','#ff781b','#f6eed5','#ffffff'];
- const fonts=['Bold','Serif','Italic','Mono','Regular'];
+ async function loadType(){
+  if(!document.fonts)return;
+  const result=await Promise.allSettled([600,700].map(w=>document.fonts.load(w+' 160px "Oswald"')));
+  if(doc.layers.some(l=>l.font?.startsWith('Club '))&&result.some(r=>r.status==='rejected')){
+   say('The club font could not load. The preview uses a fallback font.')
+  }
+ }
+ const fonts=['Club semibold','Club bold','Bold','Serif','Italic','Mono','Regular'];
  const sin=Math.sin,cos=Math.cos,rad=Math.PI/180;
  const sizes=[['Portrait',1080,1350],['Square',1080,1080],['Story',1080,1920],['Landscape',1920,1080]];
  let art=new Map(), files={}, doc, savedId, index=-1, drag, pending, last, dirty=false, busy=false;
@@ -382,7 +389,8 @@ function point(e){
   title.value=doc.name;by('save').querySelector('span').hidden=!!savedId;paper.width=doc.w;paper.height=doc.h;
   editor.showModal();paper.focus({preventScroll:true});layout();refresh();scroll.scrollTop=0;
   try{
-   await Promise.all([...new Set(doc.layers.filter(l=>l.kind==='image').map(l=>l.src))].map(bitmap));
+   const sources=new Set(doc.layers.filter(l=>l.kind==='image').map(l=>l.src));
+   await Promise.all([loadType(),...Array.from(sources,bitmap)]);
    busy=false;refresh()
   }catch{
    busy=false;editor.close();say('Artwork did not load. Check your connection and reopen the design.')

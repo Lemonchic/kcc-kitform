@@ -111,14 +111,16 @@ function download(a,mini=false){
 }
 function makeCard(a,group){
  const wrap=mk('article','card');wrap.dataset.id=a.id;
- const tile=mk('button','tile'+(a.w===a.h?' square':''));tile.setAttribute('aria-label',(a.kind==='film'?'Play ':'Open ')+a.name);
+ const playable=a.kind==='film'||!!a.clip;
+ const tile=mk('button','tile'+(a.w===a.h?' square':''));tile.setAttribute('aria-label',(playable?'Play ':'Open ')+a.name+(a.clip?' · 4 second silent loop':''));
+ if(a.clip)tile.classList.add('moving-print');
  const im=mk('img');im.alt=a.alt||a.name;im.draggable=false;im.loading='lazy';im.decoding='async';im.src=imageURL(a);
  if(group==='identity')im.fetchPriority='high';
  if(a.layered||a.template)wrap.classList.add('editable');
  tile.style.setProperty('--ratio',group==='added'?'1':a.aspect||a.w+'/'+a.h);
  if(a.bg)tile.style.setProperty('--base',a.bg);
  if(a.scene)tile.classList.add('paper-film');
- tile.append(im);if(a.kind==='film'){const play=mk('span','play');play.append(icon('play'));tile.append(play,mk('span','stamp',a.length))}
+ tile.append(im);if(playable){const play=mk('span','play');play.append(icon('play'));tile.append(play,mk('span','stamp',a.length))}
  tile.onclick=e=>{if(!state.hand&&!state.space)show(a,true)};
  const caption=mk('div','tagline');
  const grip=mk('span','grip');grip.title='Drag to move';grip.append(icon('grip'));
@@ -255,20 +257,35 @@ narrow.addEventListener('change',placeArrows);placeArrows();
 function show(a,play=false){
  if(!a)return;
  state.focus=a;
- const media=by('media'),video=a.kind==='film';
+ const media=by('media'),clip=!!a.clip&&play,video=a.kind==='film'||clip;
+ const clipURL=a.clip&&assetURL({revision:a.clipRevision},a.clip);
+ const size=clip?'1080 × 1350':a.w+' × '+a.h;
+ const current=media.querySelector('video');
+ if(current)current.pause();
  by('assetName').textContent=a.name;
- by('assetInfo').textContent=[a.detail,a.w+' × '+a.h,video?a.length:a.format,a.local?'On this device':''].filter(Boolean).join('  ·  ');
+ by('assetInfo').textContent=[a.detail,size,clip?a.length+' · Silent':video?a.length:a.format,a.local?'On this device':''].filter(Boolean).join('  ·  ');
  by('share').hidden=!!a.local||!!collection.offline;
  const img=mk(video?'video':'img');
- img.src=assetURL(a);
+ img.src=clip?clipURL:assetURL(a);
  img.onerror=()=>say('This file did not load. Check the connection and try again.');
  if(video){
   img.setAttribute('aria-label',a.name);img.playsInline=true;img.controls=true;img.preload='metadata';img.poster=(a.cover&&find(a.cover)?.preview)||imageURL(a);
-  img.onvolumechange=()=>{if(!img.muted&&img.volume>0)retain('volume',img.volume)};
-  img.volume=memory('volume',.76);
+  if(clip){
+   img.muted=true;img.loop=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+   img.setAttribute('aria-label',a.alt+' The goat hops and looks back at you. Silent loop.');
+  }else{
+   img.onvolumechange=()=>{if(!img.muted&&img.volume>0)retain('volume',img.volume)};
+   img.volume=memory('volume',.76);
+  }
  }else img.alt=a.alt||a.name;
  media.replaceChildren(img);media.style.background=a.bg||'';
  const actions=by('assetActions');actions.replaceChildren(mk('p','',a.note||''));
+ if(a.clip){
+  const swap=btn(clip?'View poster':'Play 4s',clip?'art':'play',()=>{
+   show(a,!clip);by('posterMode').focus({preventScroll:true})
+  },'btn');
+  swap.id='posterMode';actions.append(swap)
+ }
  if(a.cover)actions.append(btn('Cover','art',()=>show(find(a.cover))));
  if(a.post)actions.append(btn('Facebook post',null,()=>show(find(a.post))));
  if(a.caption)actions.append(btn('Caption','type',()=>{
@@ -300,7 +317,7 @@ function show(a,play=false){
    b.download=saveAs(a.gpx)
    actions.append(b)
  }
- if(!video)actions.append(btn(a.template?'Edit template':a.project?'Edit design':a.layered?'Edit layers':'Edit a copy','edit',()=>{view.close();studio.open(a)}));
+ if(a.kind!=='film')actions.append(btn(a.template?'Edit template':a.project?'Edit design':a.layered?'Edit layers':'Edit a copy','edit',()=>{view.close();studio.open(a)}));
  if(a.local){
   const trash=ico('Remove from this device','trash',async()=>{
    if(!await ask('Remove this local copy?','The public collection will stay as it is. Download a copy first if you still need it.','Remove'))return;
@@ -309,9 +326,13 @@ function show(a,play=false){
   });
   actions.prepend(trash)
  }
+ if(a.clip){
+  const file=btn('MP4','download',null,'btn',clipURL);
+  file.download=saveAs(a.clip);file.setAttribute('aria-label','Download silent MP4');actions.append(file)
+ }
  actions.append(download(a));
  if(!view.open)view.showModal();
- if(play&&video){img.muted=false;img.play().catch(()=>{if(img.isConnected)say('Press play to hear this film.')})}
+ if(play&&video){img.muted=clip;img.play().catch(()=>{if(img.isConnected)say(clip?'Press play to watch the loop.':'Press play to hear this film.')})}
  routeTo(a);
  by('next').hidden=by('prev').hidden=state.items.length<=1
 }

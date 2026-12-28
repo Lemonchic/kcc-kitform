@@ -376,18 +376,18 @@ const collection = {
    "format": "MP4",
    "length": "0:34",
    "note": "Sunday at 8.30am, Killorglin Library Square. Main group to Molls Gap via Ladies View, 90 km with about 550 m of climbing. A lighter route is available for the novice group. All welcome.",
-   "alt": "A gold clock over the rooftops of Killorglin at half eight. We meet at Killorglin Library Square.",
+   "alt": "A gold clock with a little green crown above the rooftops of Killorglin. We meet at half eight at Killorglin Library Square.",
    "keywords": "Sunday ride morning sunrise clock paper we meet at half eight main group Killorglin Library Square novice all welcome paper cut 3D study Molls Gap via Ladies View 90 km relief map 3D route",
    "object": "clock",
    "tags": [
     "motion"
    ],
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Half-Eight.mp4",
-   "revision": "d8b33fa069ad",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-6/Killorglin-Half-Eight.mp4",
+   "revision": "9adbb7ea5fdb",
    "study": {
     "src": "media/half.mp4",
-    "revision": "6566eaf4662f",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Half-Eight-3D.mp4"
+    "revision": "bf16eda4dc24",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-6/Killorglin-Half-Eight-3D.mp4"
    },
    "scene": {
     "note": "The sun becomes a clock. Follow the road past the lakes, then the main group route to Molls Gap via Ladies View.",
@@ -598,7 +598,7 @@ const collection = {
    ],
    "keywords": "3D poster clock Molls Gap Via Ladies View Sunday Ride print",
    "caption": "Sunday Ride  /  Molls Gap via Ladies View\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 90 km with 550 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!",
-   "revision": "81b69c914c4a"
+   "revision": "49dcfae034ff"
   },
   {
    "id": "motion-cover-tide",
@@ -817,14 +817,14 @@ const collection = {
    "h": 1350,
    "detail": "3D print",
    "note": "The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
-   "alt": "The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
+   "alt": "A green crown sits under twelve on a gold club clock. Sunday Ride. Half eight. Killorglin Library Square.",
    "object": "clock",
    "film": "half",
    "tags": [
     "facebook"
    ],
    "keywords": "3D motion print clock The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
-   "revision": "7a094d032c8f"
+   "revision": "45011da0fde5"
   },
   {
    "id": "motion-sign",
@@ -932,13 +932,13 @@ const collection = {
    "h": 1350,
    "detail": "3D print",
    "note": "Fill the bottle and meet the riders at the square.",
-   "alt": "Fill the bottle and meet the riders at the square.",
+   "alt": "A yellow bidon marked Killorglin in ivory on a green band. Fill up for the Sunday ride.",
    "object": "bidon",
    "tags": [
     "facebook"
    ],
    "keywords": "3D motion print bidon Fill the bottle and meet the riders at the square.",
-   "revision": "0c49288ea98f"
+   "revision": "8ee066c49ac7"
   },
   {
    "id": "motion-coffee",
@@ -978,6 +978,32 @@ const collection = {
     "facebook"
    ],
    "keywords": "3D motion print flag Three riders climb past a green and ivory chequered flag in County Kerry."
+  },
+  {
+   "id": "first-spin",
+   "name": "First spin?",
+   "group": "facebook",
+   "src": "media/Killorglin-First-Spin.png",
+   "preview": "thumb/first-spin.webp",
+   "format": "PNG",
+   "w": 2160,
+   "h": 2700,
+   "detail": "Novice group",
+   "aspect": "4/5",
+   "note": "A lighter Sunday spin. Meet at 8.30am at Killorglin Library Square. All welcome.",
+   "object": "goat",
+   "layered": true,
+   "caption": "First spin with a group? Join Killorglin Cycling Club for a lighter ride this Sunday.\n\nOur novice group meets at 8.30am at Killorglin Library Square. All welcome.",
+   "alt": "A black and ivory baby goat looks up in the Kerry hills. First spin? All welcome. Novice group. A lighter Sunday spin. 8.30am, Killorglin Library Square.",
+   "tags": [
+    "motion",
+    "templates"
+   ],
+   "keywords": "Sunday ride first spin novice group hop baby goat all welcome time invitation editable poster animation",
+   "clip": "media/Killorglin-First-Spin.mp4",
+   "length": "0:04",
+   "clipRevision": "2a7b34fa842c",
+   "revision": "1fa96e996f91"
   },
   {
    "id": "tide-post",
@@ -1417,7 +1443,8 @@ const collection = {
    "tags": [
     "cutouts",
     "motion"
-   ]
+   ],
+   "post": "first-spin"
   },
   {
    "id": "cut-lead",
@@ -2705,6 +2732,27 @@ const collection = {
    "src": "parts/label-product.webp",
    "w": 553,
    "h": 114
+  },
+  {
+   "id": "kid-hill",
+   "name": "Kerry valley",
+   "src": "parts/kid-hill.webp",
+   "w": 2160,
+   "h": 2700
+  },
+  {
+   "id": "kid-spin",
+   "name": "First spin?",
+   "src": "parts/kid-spin.webp",
+   "w": 1780,
+   "h": 763
+  },
+  {
+   "id": "kid-look",
+   "name": "The kid",
+   "src": "parts/kid-look.webp",
+   "w": 2160,
+   "h": 2160
   }
  ],
  "plates": {
@@ -3124,6 +3172,177 @@ const collection = {
      "h": 114,
      "angle": 0,
      "locked": false
+    }
+   ]
+  },
+  "first-spin": {
+   "name": "First spin?",
+   "w": 2160,
+   "h": 2700,
+   "bg": "#fff4d8",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "kid-hill",
+     "name": "Kerry valley",
+     "x": 1080,
+     "y": 1350,
+     "w": 2160,
+     "h": 2700,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "cut-nameplate",
+     "name": "Original masthead",
+     "x": 386,
+     "y": 228,
+     "w": 600,
+     "h": 360.8294930875576,
+     "angle": -4,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "press-all-welcome",
+     "name": "All welcome · Press",
+     "x": 1768,
+     "y": 218,
+     "w": 564,
+     "h": 243.0828025477707,
+     "angle": -2,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "kid-spin",
+     "name": "First spin?",
+     "x": 1074,
+     "y": 616,
+     "w": 2264,
+     "h": 970.467415730337,
+     "angle": -6,
+     "locked": false,
+     "outline": [[125,272],[130,266],[138,270],[143,265],[151,268],[157,266],[164,266],[172,268],[177,265],[186,269],[191,265],[200,270],[205,266],[214,270],[219,267],[227,268],[233,267],[239,265],[247,267],[252,262],[260,266],[265,260],[273,264],[278,259],[287,263],[292,260],[300,261],[307,262],[313,261],[322,264],[327,260],[336,265],[341,260],[350,265],[354,260],[363,263],[368,260],[375,260],[382,259],[387,256],[395,259],[400,254],[409,258],[414,253],[423,258],[428,254],[436,257],[443,256],[450,257],[457,259],[463,256],[472,260],[476,255],[485,259],[490,253],[498,257],[503,252],[510,254],[517,252],[523,251],[530,252],[536,248],[544,253],[549,248],[558,253],[564,249],[572,254],[578,251],[586,253],[593,253],[599,251],[607,254],[612,249],[620,253],[625,247],[633,251],[638,245],[646,248],[652,245],[659,246],[666,246],[672,244],[680,247],[685,243],[694,249],[699,244],[708,249],[714,245],[722,248],[728,246],[735,246],[742,247],[748,245],[752,239],[761,244],[766,240],[774,243],[781,242],[788,242],[796,244],[801,241],[810,246],[815,241],[824,246],[828,240],[837,244],[842,240],[849,241],[856,240],[862,238],[869,240],[874,235],[883,240],[888,234],[897,240],[902,235],[910,239],[916,237],[924,239],[931,239],[937,238],[945,241],[950,236],[959,241],[963,235],[972,239],[977,234],[984,236],[990,233],[997,233],[1004,234],[1010,231],[1018,235],[1023,230],[1032,236],[1037,231],[1046,236],[1051,233],[1060,236],[1066,234],[1073,234],[1080,235],[1085,232],[1094,235],[1098,229],[1107,234],[1111,228],[1120,232],[1125,227],[1133,231],[1132,238],[1135,255],[1134,263],[1136,277],[1137,288],[1137,299],[1139,312],[1138,320],[1141,335],[1139,341],[1142,357],[1140,362],[1142,377],[1141,384],[1143,397],[1143,408],[1143,418],[1145,432],[1144,439],[1147,456],[1146,463],[1149,480],[1148,487],[1151,503],[1150,511],[1152,524],[1152,535],[1152,544],[1154,558],[1153,565],[1155,580],[1153,585],[1156,601],[1154,607],[1156,622],[1156,631],[1157,643],[1159,655],[1159,665],[1161,681],[1160,688],[1163,705],[1162,711],[1165,728],[1165,738],[1156,733],[1152,738],[1144,734],[1138,736],[1131,735],[1124,734],[1118,735],[1109,730],[1104,734],[1095,728],[1090,732],[1081,726],[1076,730],[1068,726],[1062,728],[1056,728],[1049,727],[1043,730],[1036,727],[1031,732],[1022,727],[1018,732],[1009,727],[1004,730],[996,727],[990,727],[983,726],[975,724],[969,726],[961,721],[956,725],[947,719],[942,724],[934,720],[929,723],[922,721],[916,723],[909,724],[902,722],[897,726],[889,721],[884,726],[875,720],[870,724],[861,719],[856,721],[848,718],[841,717],[835,718],[827,714],[822,718],[813,713],[809,718],[800,713],[796,718],[788,715],[782,718],[775,717],[768,717],[763,719],[755,715],[750,718],[741,712],[736,717],[727,711],[721,714],[713,710],[707,711],[700,710],[693,709],[688,711],[679,707],[675,713],[666,708],[662,713],[654,709],[649,713],[641,710],[635,711],[629,713],[620,708],[615,712],[607,708],[601,710],[593,708],[586,706],[580,707],[572,703],[567,707],[558,702],[553,707],[544,702],[540,707],[532,704],[526,706],[520,706],[513,706],[507,708],[499,705],[494,709],[485,703],[480,708],[471,702],[466,706],[458,702],[451,702],[444,702],[437,700],[431,703],[423,698],[418,703],[410,699],[405,704],[397,700],[392,704],[384,702],[378,703],[372,704],[364,701],[358,704],[350,699],[345,703],[335,697],[330,701],[322,696],[316,699],[309,697],[302,696],[296,698],[288,695],[283,700],[275,696],[270,701],[262,697],[257,702],[249,698],[243,700],[236,699],[229,698],[223,699],[214,695],[209,698],[200,692],[195,697],[186,691],[181,695],[173,692],[169,699],[166,682],[166,675],[163,660],[163,651],[161,638],[160,627],[160,618],[157,604],[158,598],[155,582],[156,578],[154,562],[154,556],[152,543],[152,534],[151,523],[149,511],[149,502],[146,487],[147,480],[143,463],[144,457],[140,440],[141,433],[138,419],[138,410],[137,399],[135,387],[136,380],[133,366],[134,360],[131,345],[133,339],[130,324],[130,317],[128,304],[127,293],[126,282]],
+     "border": 2.9
+    },
+    {
+     "name": "Green hillside",
+     "kind": "shape",
+     "x": 1010,
+     "y": 2530,
+     "w": 3280,
+     "h": 1076,
+     "angle": -7,
+     "color": "#003827",
+     "form": "Torn",
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "stock-green",
+     "name": "Club green",
+     "x": 1010,
+     "y": 2530,
+     "w": 3280,
+     "h": 1076,
+     "angle": -7,
+     "locked": true,
+     "crop": true,
+     "edge": true,
+     "alpha": 0.31
+    },
+    {
+     "name": "Ground shadow",
+     "kind": "shape",
+     "x": 654,
+     "y": 2068,
+     "w": 820,
+     "h": 69.7,
+     "angle": -2,
+     "color": "#10180d88",
+     "form": "Circle",
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "kid-look",
+     "name": "The kid",
+     "x": 670,
+     "y": 1422,
+     "w": 1674,
+     "h": 1674,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "press-novice",
+     "name": "Novice group · Press",
+     "x": 1634,
+     "y": 1706,
+     "w": 790,
+     "h": 344.68152866242036,
+     "angle": -4,
+     "locked": false
+    },
+    {
+     "name": "Light paper",
+     "kind": "shape",
+     "x": 1626,
+     "y": 1912,
+     "w": 906,
+     "h": 152,
+     "angle": -4,
+     "color": "#fff2ce",
+     "form": "Torn",
+     "locked": false
+    },
+    {
+     "kind": "text",
+     "name": "Ride",
+     "text": "A lighter Sunday spin",
+     "x": 1626,
+     "y": 1910,
+     "w": 820,
+     "h": 124,
+     "angle": -4,
+     "font": "Club semibold",
+     "style": "Plain",
+     "align": "Center",
+     "color": "#10130f",
+     "bg": "#fff4d8"
+    },
+    {
+     "kind": "text",
+     "name": "Meeting time",
+     "text": "8.30am",
+     "x": 518,
+     "y": 2412,
+     "w": 852,
+     "h": 322,
+     "angle": -2,
+     "font": "Club semibold",
+     "style": "Plain",
+     "align": "Center",
+     "color": "#ffda32",
+     "bg": "#fff4d8"
+    },
+    {
+     "kind": "text",
+     "name": "Meeting place",
+     "text": "Killorglin\nLibrary Square",
+     "x": 1564,
+     "y": 2388,
+     "w": 948,
+     "h": 364,
+     "angle": -2,
+     "font": "Club semibold",
+     "style": "Plain",
+     "align": "Left",
+     "color": "#fff4d8",
+     "bg": "#fff4d8"
     }
    ]
   }

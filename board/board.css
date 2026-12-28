@@ -1,3 +1,5 @@
+@font-face{font-family:Oswald;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/oswald-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Oswald;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/oswald-latin-700-normal.woff2) format("woff2")}
 *{box-sizing:border-box}
 :root{--ink:#092e25;--paper:#f7f6ed;--white:#fffef9;--line:#0b312421;--dim:#51665d;--gold:#ffdf32;--moss:#115847;--tile:#edede2;color-scheme:light}
 body{margin:0;height:100dvh;background:var(--paper);color:var(--ink);font:15px/1.35 "Helvetica Neue",Arial,Helvetica,sans-serif;display:flex;flex-direction:column;overflow:hidden;-webkit-font-smoothing:antialiased}
@@ -271,3 +273,9 @@ button.chip.clear{background:linear-gradient(45deg,white 45%,#da4023 46% 52%,whi
  #trace p{font-size:12px;padding:0 12px 6px}
  .tracing,.traceTools{padding:5px 8px}
 }
+
+/* Put the preview control in the open part of the valley, clear of the ride details. */
+.tile.moving-print .play{left:auto;right:17%;top:46%;bottom:auto;transform:translate(50%,-50%);box-shadow:0 2px 6px #1018124f}
+.tile.moving-print .stamp{left:auto;right:17%;bottom:auto;top:calc(46% + 28px);transform:translateX(50%)}
+#posterMode{background:var(--gold);color:var(--ink)}
+@media(max-width:700px){.tile.moving-print .stamp{display:none}}
