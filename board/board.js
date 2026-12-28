@@ -67,7 +67,8 @@ const find=id=>all().find(a=>a.id===id);
 // Only a previously saved project can refer to a retired cutting.
 const sourceFor=id=>find(id)||collection.pieces?.find(a=>a.id===id)
  ||collection.inserts?.find(a=>a.id===id)||collection.savedPieces?.find(a=>a.id===id);
-function imageURL(a){return a.preview||a.src}
+function assetURL(a,path=a.src){return path+(a.revision&&!collection.offline?'?v='+encodeURIComponent(a.revision):'')}
+function imageURL(a){return assetURL(a,a.preview||a.src)}
 async function remember(record){
  let stored=true;
  try{await db('put',record)}catch{stored=false}
@@ -101,7 +102,7 @@ window.ondragover=e=>{if(e.dataTransfer.types.includes('Files')){e.preventDefaul
 window.ondragleave=e=>{if(!e.relatedTarget)box.classList.remove('over')};
 window.ondrop=e=>{e.preventDefault();box.classList.remove('over');if(by('editor').open)return studio.insertFile(e.dataTransfer.files[0]);if(!document.querySelector('dialog[open]'))pin(e.dataTransfer.files)};
 function download(a,mini=false){
- const movie=a.kind==='film',url=a.master||a.src;
+ const movie=a.kind==='film',url=a.master||assetURL(a);
  const b=btn(mini?'':movie?'HD video':(a.format||'PNG'),'download',null,'btn '+(mini?'':'dark'),url);
  if(!a.master)b.download=a.local?a.name+'.'+a.format.toLowerCase():(a.filename||a.src.split('/').pop());
  b.title='Download '+a.name;b.setAttribute('aria-label',b.title);return b
@@ -257,10 +258,10 @@ function show(a,play=false){
  by('assetInfo').textContent=[a.detail,a.w+' × '+a.h,video?a.length:a.format,a.local?'On this device':''].filter(Boolean).join('  ·  ');
  by('share').hidden=!!a.local||!!collection.offline;
  const img=mk(video?'video':'img');
- img.src=video&&a.revision?a.src+'?v='+encodeURIComponent(a.revision):a.src;
+ img.src=assetURL(a);
  img.onerror=()=>say('This file did not load. Check the connection and try again.');
  if(video){
-  img.setAttribute('aria-label',a.name);img.playsInline=true;img.controls=true;img.preload='metadata';img.poster=(a.cover&&find(a.cover)?.preview)||a.preview;
+  img.setAttribute('aria-label',a.name);img.playsInline=true;img.controls=true;img.preload='metadata';img.poster=(a.cover&&find(a.cover)?.preview)||imageURL(a);
   img.onvolumechange=()=>{if(!img.muted&&img.volume>0)retain('volume',img.volume)};
   img.volume=memory('volume',.76);
  }else img.alt=a.alt||a.name;

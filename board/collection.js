@@ -169,8 +169,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "1121a6647756",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-12/KCC-Paper-Crown.mp4",
+   "revision": "343da21b0520",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-13/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -366,7 +366,7 @@ const collection = {
    "name": "High Tide",
    "group": "rides",
    "src": "media/paper-tide.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-High-Tide.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-High-Tide.mp4",
    "preview": "thumb/paper-tide.webp",
    "w": 1080,
    "h": 1920,
@@ -382,15 +382,15 @@ const collection = {
    "tags": [],
    "post": "tide-post",
    "object": "tide",
-   "revision": "2eebc17f9e3a",
+   "revision": "d23c27aab317",
    "study": {
     "src": "media/tide.mp4",
-    "revision": "0b532a75f6bf",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-High-Tide-3D.mp4"
+    "revision": "56610c89a14b",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-High-Tide-3D.mp4"
    },
-   "alt": "A folded paper gull flies past a rider at a seaside coffee stop.",
+   "alt": "Three riders in cream, yellow and green follow the coast towards Inch Beach.",
    "scene": {
-    "note": "A wave opens the 66 km route to Inch Beach and back. At the coffee stop, follow the gull.",
+    "note": "Three riders follow the shore. A wave opens the 66 km route to Inch Beach and back. Look for the folded gull at the coffee stop in the paper cut.",
     "cut": 18.3,
     "routeAt": 3.85,
     "duration": 26.5
@@ -401,7 +401,7 @@ const collection = {
    "name": "Trade Winds",
    "group": "rides",
    "src": "media/paper-wind.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-Trade-Winds.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-Trade-Winds.mp4",
    "preview": "thumb/paper-wind.webp",
    "w": 1080,
    "h": 1920,
@@ -436,7 +436,7 @@ const collection = {
    "name": "Looking Glass",
    "group": "rides",
    "src": "media/paper-glass.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-Looking-Glass.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-Looking-Glass.mp4",
    "preview": "thumb/paper-glass.webp",
    "w": 1080,
    "h": 1920,
@@ -482,22 +482,22 @@ const collection = {
    "length": "0:34",
    "note": "Sunday at 8.30am, Killorglin Library Square. Main group to Molls Gap via Ladies View, 90 km with about 550 m of climbing. A lighter route is available for the novice group. All welcome.",
    "alt": "A gold club clock over an illustrated town at sunrise, with the Sunday Ride headline.",
-   "keywords": "Sunday ride morning sunrise clock paper out the door group square novice all welcome paper cut 3D study Molls Gap via Ladies View 90 km relief map 3D route",
+   "keywords": "Sunday ride morning sunrise clock paper we meet at half eight main group Killorglin Library Square novice all welcome paper cut 3D study Molls Gap via Ladies View 90 km relief map 3D route",
    "object": "clock",
    "tags": [
     "facebook"
    ],
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-Half-Eight.mp4",
-   "revision": "b70c99bcc8a3",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-Half-Eight.mp4",
+   "revision": "0dd7f8c06701",
    "study": {
     "src": "media/half.mp4",
-    "revision": "39bde99fd390",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-Half-Eight-3D.mp4"
+    "revision": "8d5f52d9c715",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-Half-Eight-3D.mp4"
    },
    "scene": {
-    "note": "One rider becomes a bunch. The hillside opens onto the 90 km route to Molls Gap via Ladies View.",
+    "note": "We meet at half eight. The main group rides to Molls Gap via Ladies View. The novice group has a lighter option.",
     "cut": 1.04,
-    "routeAt": 15.22,
+    "routeAt": 11.04,
     "duration": 34
    },
    "map": "glass-route",
@@ -1694,12 +1694,13 @@ const collection = {
    "h": 5824,
    "film": "paper-crown",
    "detail": "Closing illustration",
-   "alt": "Three cyclists follow an orange road over yellow and green hills beneath a broad green sky.",
-   "keywords": "hills road closing cyclists Kerry illustration sunset Paper Crown",
-   "note": "The last few seconds of Paper Crown. A strip of orange leads three riders home, leaving the sky clear for the question.",
+   "alt": "Three cyclists in yellow jerseys ride into the hills on a winding road between banks of orange flowers.",
+   "keywords": "hills road closing cyclists Kerry illustration yellow jerseys Paper Crown",
+   "note": "The final print in Paper Crown. The bend in the road leads the eye down to three yellow jerseys as the sheet of paper rolls away.",
    "tags": [
     "prints"
-   ]
+   ],
+   "revision": "96f49eb2f332"
   },
   {
    "id": "art-dark-hills",
