@@ -160,20 +160,20 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "44cb8e29be33",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-7/KCC-Paper-Crown.mp4",
+   "revision": "609f239266db",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-8/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
    "detail": "Club reveal",
    "format": "MP4",
-   "length": "0:20",
+   "length": "0:24",
    "kind": "film",
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "Three riders cross a mirrored lens. Follow King Puck’s eye onto the yellow sleeve and the green and white checks around the suit. King Puck lifts off the back to join the club name. What do you think? Let us know in the comments below.",
+   "note": "Spot the little crown above the riders. Follow King Puck’s eye onto the sleeve and see the checks turn into a winding road. He leaps off the suit to take his place above the club name. The instrumental is On the Rivet.",
    "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
@@ -1163,6 +1163,142 @@ const collection = {
    "note": "A transparent paper cutting from Paper Crown. Add it to the board or download the PNG.",
    "tags": [
     "cutouts"
+   ]
+  },
+  {
+   "id": "press-news",
+   "name": "We’ve got something new.",
+   "group": "press",
+   "src": "media/KCC-Something-New.png",
+   "preview": "thumb/press-news.webp",
+   "format": "PNG",
+   "w": 1313,
+   "h": 736,
+   "film": "paper-crown",
+   "aspect": "1.72",
+   "bg": "#ece8da",
+   "detail": "Paper Crown",
+   "alt": "Gold lettering on rough black newsprint. We’ve got something new.",
+   "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
+   "note": "A transparent cutting from Paper Crown. Gold lettering on rough black newsprint.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "press-think",
+   "name": "What do you think?",
+   "group": "press",
+   "src": "media/KCC-Your-Thoughts.png",
+   "preview": "thumb/press-think.webp",
+   "format": "PNG",
+   "w": 1248,
+   "h": 831,
+   "film": "paper-crown",
+   "aspect": "1.72",
+   "bg": "#084b30",
+   "detail": "Paper Crown",
+   "alt": "A question brushed in yellow paint. What do you think?",
+   "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
+   "note": "A transparent cutting from Paper Crown. A question brushed in yellow paint.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "press-below",
+   "name": "Let us know in the comments below.",
+   "group": "press",
+   "src": "media/KCC-Comments-Below.png",
+   "preview": "thumb/press-below.webp",
+   "format": "PNG",
+   "w": 1344,
+   "h": 756,
+   "film": "paper-crown",
+   "aspect": "1.72",
+   "bg": "#23704d",
+   "detail": "Paper Crown",
+   "alt": "Black type on torn ivory paper. Let us know in the comments below.",
+   "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
+   "note": "A transparent cutting from Paper Crown. Black type on torn ivory paper.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "press-arrows",
+   "name": "Down here",
+   "group": "press",
+   "src": "media/KCC-Pencil-Arrows.png",
+   "preview": "thumb/press-arrows.webp",
+   "format": "PNG",
+   "w": 1248,
+   "h": 831,
+   "film": "paper-crown",
+   "aspect": "1.72",
+   "bg": "#084b30",
+   "detail": "Paper Crown",
+   "alt": "Two lines of white pencil point down the page. Down here",
+   "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
+   "note": "A transparent cutting from Paper Crown. Two lines of white pencil point down the page.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "press-crown",
+   "name": "Spot the crown",
+   "group": "press",
+   "src": "media/KCC-Pencil-Crown.png",
+   "preview": "thumb/press-crown.webp",
+   "format": "PNG",
+   "w": 1248,
+   "h": 831,
+   "film": "paper-crown",
+   "aspect": "1.72",
+   "bg": "#084b30",
+   "detail": "Paper Crown",
+   "alt": "A three-point crown drawn in yellow wax pencil. Spot the crown",
+   "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
+   "note": "A transparent cutting from Paper Crown. A three-point crown drawn in yellow wax pencil.",
+   "tags": [
+    "cutouts"
+   ]
+  },
+  {
+   "id": "art-check-road",
+   "name": "The checked road",
+   "group": "art",
+   "src": "media/KCC-Checked-Road.png",
+   "preview": "thumb/art-check-road.webp",
+   "format": "PNG",
+   "w": 3264,
+   "h": 5824,
+   "film": "paper-crown",
+   "detail": "Scene artwork",
+   "alt": "A green and white road winds between yellow fields and dark green hills.",
+   "keywords": "Puck Fair landscape valley mountains grass poster green and yellow hills illustration cycling road checkers ride",
+   "note": "A green and white road winds between yellow fields and dark green hills. Download the full artwork without lettering.",
+   "tags": [
+    "prints"
+   ]
+  },
+  {
+   "id": "art-last-three",
+   "name": "The last three",
+   "group": "art",
+   "src": "media/KCC-Last-Three.png",
+   "preview": "thumb/art-last-three.webp",
+   "format": "PNG",
+   "w": 3264,
+   "h": 5824,
+   "film": "paper-crown",
+   "detail": "Scene artwork",
+   "alt": "Three cyclists ride downhill through green and gold hills below a broad green sky.",
+   "keywords": "Puck Fair landscape valley mountains grass poster green and yellow hills illustration cycling road checkers ride",
+   "note": "Three cyclists ride downhill through green and gold hills below a broad green sky. Download the full artwork without lettering.",
+   "tags": [
+    "prints"
    ]
   },
   {
