@@ -74,6 +74,7 @@ kbd{font:13px Arial;color:var(--dim);padding:2px 6px;border:1px solid var(--line
 .pop{max-height:calc(100dvh - 130px);overflow-y:auto}
 #assetActions p:not(:empty){min-width:min(100%,180px)}
 .rides .tile img{object-position:center 35%}
+.card .tile.paper-film img{object-position:center top}
 .moving *,.hand *{cursor:grab!important}
 .moving *{cursor:grabbing!important}
 #empty{text-align:center;padding:11vh 0}

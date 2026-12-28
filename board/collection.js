@@ -365,9 +365,9 @@ const collection = {
    "id": "tide",
    "name": "High Tide",
    "group": "rides",
-   "src": "media/tide.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-High-Tide-3D.mp4",
-   "preview": "thumb/motion-cover-tide.webp",
+   "src": "media/paper-tide.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-cuts-1/KCC-High-Tide.mp4",
+   "preview": "thumb/paper-tide.webp",
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
@@ -375,22 +375,32 @@ const collection = {
    "format": "MP4",
    "length": "0:26",
    "kind": "film",
-   "keywords": "Out & back Inch Beach video main group Seabird",
+   "keywords": "Out & back Inch Beach video main group Seabird paper cut 3D study",
    "gpx": "media/KCC-Inch-Beach-Out-and-Back.gpx",
    "map": "tide-route",
    "note": "Out & back · Main group · 66 km, about 260 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
    "tags": [],
-   "post": "motion-cover-tide",
-   "object": "wheel",
-   "revision": "0b532a75f6bf"
+   "post": "tide-post",
+   "object": "tide",
+   "revision": "9b5a0d61fe04",
+   "study": {
+    "src": "media/tide.mp4",
+    "revision": "0b532a75f6bf",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-High-Tide-3D.mp4"
+   },
+   "alt": "A folded paper gull flies past a rider at a seaside coffee stop.",
+   "scene": {
+    "note": "A gull crosses the coffee stop. Follow the fold of its wing to the breaking wave on Inch Beach.",
+    "cut": 18.3
+   }
   },
   {
    "id": "wind",
    "name": "Trade Winds",
    "group": "rides",
-   "src": "media/wind.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Trade-Winds-3D.mp4",
-   "preview": "thumb/motion-cover-wind.webp",
+   "src": "media/paper-wind.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-cuts-1/KCC-Trade-Winds.mp4",
+   "preview": "thumb/paper-wind.webp",
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
@@ -398,22 +408,32 @@ const collection = {
    "format": "MP4",
    "length": "0:27",
    "kind": "film",
-   "keywords": "Loop via Camp Inch Beach video main group Tralee",
+   "keywords": "Loop via Camp Inch Beach video main group Tralee paper cut 3D study",
    "gpx": "media/KCC-Inch-Beach-Loop.gpx",
    "map": "wind-route",
    "note": "Loop via Camp · Main group · 97 km, about 710 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
    "tags": [],
-   "post": "motion-cover-wind",
+   "post": "wind-post",
    "object": "mill",
-   "revision": "97c342fd977b"
+   "revision": "7e54df6e409c",
+   "study": {
+    "src": "media/wind.mp4",
+    "revision": "97c342fd977b",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Trade-Winds-3D.mp4"
+   },
+   "alt": "A windmill over the village with yellow and ivory sails and green checks.",
+   "scene": {
+    "note": "The wind catches a yellow sail. Its chequered tip sweeps across the page and uncovers the loop to Inch Beach.",
+    "cut": 3
+   }
   },
   {
    "id": "glass",
    "name": "Looking Glass",
    "group": "rides",
-   "src": "media/glass.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Looking-Glass-3D.mp4",
-   "preview": "thumb/motion-cover-glass.webp",
+   "src": "media/paper-glass.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-cuts-1/KCC-Looking-Glass.mp4",
+   "preview": "thumb/paper-glass.webp",
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
@@ -421,22 +441,32 @@ const collection = {
    "format": "MP4",
    "length": "0:28",
    "kind": "film",
-   "keywords": "Via Ladies View Molls Gap video main group Skipping Stones",
+   "keywords": "Via Ladies View Molls Gap video main group Skipping Stones paper cut 3D study",
    "gpx": "media/KCC-Molls-Gap.gpx",
    "map": "glass-route",
    "note": "Via Ladies View · Main group · 90 km, about 550 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
    "tags": [],
-   "post": "motion-cover-glass",
-   "object": "shield",
-   "revision": "9286eda959a6"
+   "post": "glass-post",
+   "object": "glass",
+   "revision": "117a3e2e0360",
+   "study": {
+    "src": "media/glass.mp4",
+    "revision": "9286eda959a6",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Looking-Glass-3D.mp4"
+   },
+   "alt": "A brass compass lifts out of a mountain lake on the route to Molls Gap.",
+   "scene": {
+    "note": "A brass compass rises from the lake and settles on the map.",
+    "cut": 3.85
+   }
   },
   {
    "id": "half",
    "name": "Half Eight",
    "group": "motion",
    "kind": "film",
-   "src": "media/half.mp4",
-   "preview": "thumb/motion-clock.webp",
+   "src": "media/paper-half.mp4",
+   "preview": "thumb/paper-half.webp",
    "post": "motion-clock",
    "w": 1080,
    "h": 1920,
@@ -444,15 +474,24 @@ const collection = {
    "detail": "The Sunday roll-out",
    "format": "MP4",
    "length": "0:20",
-   "note": "From the kitchen clock to the first turn of a wheel. Meet at 8.30am at Killorglin Library Square. Music by the club studio, On the Dot.",
-   "alt": "Half Eight, a Sunday morning in Killorglin, from coffee to the club roll-out.",
-   "keywords": "morning clock coffee bike shoe wheel flag meet Sunday ride all welcome",
+   "note": "One rider, then two, then the whole bunch. Meet at 8.30am at Killorglin Library Square. All welcome. Original music · On the Dot.",
+   "alt": "A gold club clock over an illustrated town at sunrise, with the Sunday Ride headline.",
+   "keywords": "Sunday ride morning sunrise clock paper out the door group square novice all welcome paper cut 3D study",
    "object": "clock",
    "tags": [
     "facebook"
    ],
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Half-Eight.mp4",
-   "revision": "77619084ed58"
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-cuts-1/KCC-Half-Eight.mp4",
+   "revision": "726f050cc09e",
+   "study": {
+    "src": "media/half.mp4",
+    "revision": "77619084ed58",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Half-Eight.mp4"
+   },
+   "scene": {
+    "note": "The clock slips behind the headline. One rider leaves home, finds a wheel and joins the bunch.",
+    "cut": 1.04
+   }
   },
   {
    "id": "motion-cover-glass",
