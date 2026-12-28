@@ -169,8 +169,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "55cebd225284",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-11/KCC-Paper-Crown.mp4",
+   "revision": "1121a6647756",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-12/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -1635,6 +1635,24 @@ const collection = {
    ]
   },
   {
+   "id": "art-home-stretch",
+   "name": "The home stretch",
+   "group": "art",
+   "src": "media/KCC-Home-Stretch.png",
+   "preview": "thumb/art-home-stretch.webp",
+   "format": "PNG",
+   "w": 3264,
+   "h": 5824,
+   "film": "paper-crown",
+   "detail": "Closing illustration",
+   "alt": "Three cyclists follow an orange road over yellow and green hills beneath a broad green sky.",
+   "keywords": "hills road closing cyclists Kerry illustration sunset Paper Crown",
+   "note": "The last few seconds of Paper Crown. A strip of orange leads three riders home, leaving the sky clear for the question.",
+   "tags": [
+    "prints"
+   ]
+  },
+  {
    "id": "art-dark-hills",
    "name": "The last three · Dusk",
    "group": "art",
@@ -1647,7 +1665,7 @@ const collection = {
    "detail": "Scene artwork",
    "alt": "Three cyclists in the valley below a bottle-green sky.",
    "keywords": "mountain landscape hills cycling rider Kerry sun valley backdrop sky closing comments green",
-   "note": "The bottle-green sky behind the closing question in Paper Crown. Pair it with The last three for the original hillside and riders.",
+   "note": "An early study for Paper Crown. The valley sits beneath a bottle-green sky.",
    "tags": [
     "prints"
    ]
@@ -1683,7 +1701,7 @@ const collection = {
    "detail": "Scene artwork",
    "alt": "Three cyclists ride downhill through green and gold hills below a broad green sky.",
    "keywords": "Puck Fair landscape valley mountains grass poster green and yellow hills illustration cycling road checkers ride",
-   "note": "The original valley print. Its fine grass, tarmac and three cyclists fill the lower half of the closing page in Paper Crown.",
+   "note": "The first valley study for Paper Crown. Look for three riders on the crest of the road.",
    "tags": [
     "prints"
    ]
