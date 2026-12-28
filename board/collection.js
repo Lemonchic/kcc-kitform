@@ -160,8 +160,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "cae2d21ce7d2",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-5/KCC-Paper-Crown.mp4",
+   "revision": "bbc8210986ad",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-6/KCC-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -173,7 +173,7 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "Three riders cross a mirrored lens. Look for King Puck’s eye in the yellow sleeve of the Puck Fair suit. The goat on the back lifts away to take his place above the club name.",
+   "note": "Three riders cross a mirrored lens. Follow King Puck’s eye onto the yellow sleeve and the green and white checks around the suit. The goat on the back lifts away to take his place above the club name.",
    "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
