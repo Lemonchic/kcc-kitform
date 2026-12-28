@@ -366,7 +366,7 @@ const collection = {
    "name": "High Tide",
    "group": "rides",
    "src": "media/paper-tide.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-cuts-1/KCC-High-Tide.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-High-Tide.mp4",
    "preview": "thumb/paper-tide.webp",
    "w": 1080,
    "h": 1920,
@@ -382,7 +382,7 @@ const collection = {
    "tags": [],
    "post": "tide-post",
    "object": "tide",
-   "revision": "9b5a0d61fe04",
+   "revision": "2eebc17f9e3a",
    "study": {
     "src": "media/tide.mp4",
     "revision": "0b532a75f6bf",
@@ -390,8 +390,10 @@ const collection = {
    },
    "alt": "A folded paper gull flies past a rider at a seaside coffee stop.",
    "scene": {
-    "note": "A gull crosses the coffee stop. Follow the fold of its wing to the breaking wave on Inch Beach.",
-    "cut": 18.3
+    "note": "A wave opens the 66 km route to Inch Beach and back. At the coffee stop, follow the gull.",
+    "cut": 18.3,
+    "routeAt": 3.85,
+    "duration": 26.5
    }
   },
   {
@@ -399,7 +401,7 @@ const collection = {
    "name": "Trade Winds",
    "group": "rides",
    "src": "media/paper-wind.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-cuts-1/KCC-Trade-Winds.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-Trade-Winds.mp4",
    "preview": "thumb/paper-wind.webp",
    "w": 1080,
    "h": 1920,
@@ -415,7 +417,7 @@ const collection = {
    "tags": [],
    "post": "wind-post",
    "object": "mill",
-   "revision": "7e54df6e409c",
+   "revision": "53b8ba2a0989",
    "study": {
     "src": "media/wind.mp4",
     "revision": "97c342fd977b",
@@ -423,8 +425,10 @@ const collection = {
    },
    "alt": "A windmill over the village with yellow and ivory sails and green checks.",
    "scene": {
-    "note": "The wind catches a yellow sail. Its chequered tip sweeps across the page and uncovers the loop to Inch Beach.",
-    "cut": 3
+    "note": "The sails catch the wind and open the 97 km loop to Inch Beach, over Camp and home through Tralee.",
+    "cut": 3,
+    "routeAt": 4.35,
+    "duration": 27
    }
   },
   {
@@ -432,7 +436,7 @@ const collection = {
    "name": "Looking Glass",
    "group": "rides",
    "src": "media/paper-glass.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-cuts-1/KCC-Looking-Glass.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-Looking-Glass.mp4",
    "preview": "thumb/paper-glass.webp",
    "w": 1080,
    "h": 1920,
@@ -448,7 +452,7 @@ const collection = {
    "tags": [],
    "post": "glass-post",
    "object": "glass",
-   "revision": "117a3e2e0360",
+   "revision": "a90f64b2cefc",
    "study": {
     "src": "media/glass.mp4",
     "revision": "9286eda959a6",
@@ -456,8 +460,10 @@ const collection = {
    },
    "alt": "A brass compass lifts out of a mountain lake on the route to Molls Gap.",
    "scene": {
-    "note": "A brass compass rises from the lake and settles on the map.",
-    "cut": 3.85
+    "note": "A compass lifts out of the lake and settles on the road to Molls Gap via Ladies View.",
+    "cut": 3.85,
+    "routeAt": 4.12,
+    "duration": 28
    }
   },
   {
@@ -471,27 +477,31 @@ const collection = {
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
-   "detail": "The Sunday roll-out",
+   "detail": "Molls Gap · 90 km",
    "format": "MP4",
-   "length": "0:20",
-   "note": "One rider, then two, then the whole bunch. Meet at 8.30am at Killorglin Library Square. All welcome. Original music · On the Dot.",
+   "length": "0:34",
+   "note": "Sunday at 8.30am, Killorglin Library Square. Main group to Molls Gap via Ladies View, 90 km with about 550 m of climbing. A lighter route is available for the novice group. All welcome.",
    "alt": "A gold club clock over an illustrated town at sunrise, with the Sunday Ride headline.",
-   "keywords": "Sunday ride morning sunrise clock paper out the door group square novice all welcome paper cut 3D study",
+   "keywords": "Sunday ride morning sunrise clock paper out the door group square novice all welcome paper cut 3D study Molls Gap via Ladies View 90 km relief map 3D route",
    "object": "clock",
    "tags": [
     "facebook"
    ],
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-cuts-1/KCC-Half-Eight.mp4",
-   "revision": "726f050cc09e",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-Half-Eight.mp4",
+   "revision": "b70c99bcc8a3",
    "study": {
     "src": "media/half.mp4",
-    "revision": "77619084ed58",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Half-Eight.mp4"
+    "revision": "39bde99fd390",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-1/KCC-Half-Eight-3D.mp4"
    },
    "scene": {
-    "note": "The clock slips behind the headline. One rider leaves home, finds a wheel and joins the bunch.",
-    "cut": 1.04
-   }
+    "note": "One rider becomes a bunch. The hillside opens onto the 90 km route to Molls Gap via Ladies View.",
+    "cut": 1.04,
+    "routeAt": 15.22,
+    "duration": 34
+   },
+   "map": "glass-route",
+   "gpx": "media/KCC-Molls-Gap.gpx"
   },
   {
    "id": "motion-cover-glass",
@@ -868,7 +878,7 @@ const collection = {
   },
   {
    "id": "glass-route",
-   "name": "Looking Glass · Route",
+   "name": "Molls Gap · Route",
    "group": "facebook",
    "src": "media/KCC-Looking-Glass-Route.png",
    "preview": "thumb/glass-route.webp",
@@ -878,7 +888,7 @@ const collection = {
    "film": "glass",
    "gpx": "media/KCC-Molls-Gap.gpx",
    "detail": "90 km · 550 m",
-   "keywords": "Elevation terrain map GPX Molls Gap Via Ladies View",
+   "keywords": "Elevation terrain map GPX Molls Gap Via Ladies View Half Eight Looking Glass",
    "note": "Molls Gap · Via Ladies View. Proposed course. Check conditions with the club before riding.",
    "tags": [
     "facebook"

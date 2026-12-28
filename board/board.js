@@ -280,7 +280,11 @@ function show(a,play=false){
  if(a.study&&!collection.offline)actions.append(btn('Compare cuts','play',null,'btn','../motion/?film='+encodeURIComponent(a.id)+'#films'));
  if(a.object&&!collection.offline)actions.append(btn('Turn in 3D','art',null,'btn','../motion/?object='+encodeURIComponent(a.object)));
  if(a.map)actions.append(btn('Route','map',()=>show(find(a.map))));
- if(a.film)actions.append(btn('Reel','play',()=>show(find(a.film),true)));
+ // A course may belong to more than one Sunday film.
+ const rides=collection.items.filter(item=>item.kind==='film'&&item.map===a.id);
+ if(rides.length>1){
+  for(const ride of rides)actions.append(btn(ride.name,'play',()=>show(ride,true)));
+ }else if(a.film)actions.append(btn('Reel','play',()=>show(find(a.film),true)));
  if(a.gpx){const b=btn('GPX',null,null,'btn',a.gpx);b.download=a.gpx.split('/').pop();actions.append(b)}
  if(!video)actions.append(btn(a.template?'Edit template':a.project?'Edit design':a.layered?'Edit layers':'Edit a copy','edit',()=>{view.close();studio.open(a)}));
  if(a.local){
