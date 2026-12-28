@@ -60,12 +60,12 @@ const collection = {
   {
    "id": "rides",
    "name": "Sunday rides",
-   "cols": 3
+   "cols": 5
   },
   {
    "id": "motion",
    "name": "In motion",
-   "cols": 4
+   "cols": 5
   },
   {
    "id": "facebook",
@@ -362,11 +362,48 @@ const collection = {
    "tags": []
   },
   {
+   "id": "half",
+   "name": "Half Eight",
+   "group": "rides",
+   "kind": "film",
+   "src": "media/paper-half.mp4",
+   "preview": "thumb/paper-half.webp",
+   "post": "motion-cover-half",
+   "w": 1080,
+   "h": 1920,
+   "aspect": "4/5",
+   "detail": "Molls Gap · 90 km",
+   "format": "MP4",
+   "length": "0:34",
+   "note": "Sunday at 8.30am, Killorglin Library Square. Main group to Molls Gap via Ladies View, 90 km with about 550 m of climbing. A lighter route is available for the novice group. All welcome.",
+   "alt": "A gold clock over the rooftops of Killorglin at half eight. We meet at Killorglin Library Square.",
+   "keywords": "Sunday ride morning sunrise clock paper we meet at half eight main group Killorglin Library Square novice all welcome paper cut 3D study Molls Gap via Ladies View 90 km relief map 3D route",
+   "object": "clock",
+   "tags": [
+    "motion"
+   ],
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Half-Eight.mp4",
+   "revision": "0ec5e0394b03",
+   "study": {
+    "src": "media/half.mp4",
+    "revision": "c1fdcacbc181",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Half-Eight-3D.mp4"
+   },
+   "scene": {
+    "note": "The sun becomes a clock. Follow the road past the lakes, then the main group route to Molls Gap via Ladies View.",
+    "cut": 1.04,
+    "routeAt": 11.04,
+    "duration": 34
+   },
+   "map": "glass-route",
+   "gpx": "media/KCC-Molls-Gap.gpx"
+  },
+  {
    "id": "tide",
    "name": "High Tide",
    "group": "rides",
    "src": "media/paper-tide.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-High-Tide.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-High-Tide.mp4",
    "preview": "thumb/paper-tide.webp",
    "w": 1080,
    "h": 1920,
@@ -379,18 +416,20 @@ const collection = {
    "gpx": "media/KCC-Inch-Beach-Out-and-Back.gpx",
    "map": "tide-route",
    "note": "Out & back · Main group · 66 km, about 260 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
-   "tags": [],
+   "tags": [
+    "motion"
+   ],
    "post": "tide-post",
    "object": "tide",
-   "revision": "d23c27aab317",
+   "revision": "42510d7fd11a",
    "study": {
     "src": "media/tide.mp4",
     "revision": "56610c89a14b",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-High-Tide-3D.mp4"
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-High-Tide-3D.mp4"
    },
-   "alt": "Three riders in cream, yellow and green follow the coast towards Inch Beach.",
+   "alt": "Three riders follow the line of the waves towards Inch Beach.",
    "scene": {
-    "note": "Three riders follow the shore. A wave opens the 66 km route to Inch Beach and back. Look for the folded gull at the coffee stop in the paper cut.",
+    "note": "A line of riders follows the tide. A wave opens the 66 km route to Inch Beach and back, then the group stops for coffee.",
     "cut": 18.3,
     "routeAt": 3.85,
     "duration": 26.5
@@ -401,7 +440,7 @@ const collection = {
    "name": "Trade Winds",
    "group": "rides",
    "src": "media/paper-wind.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-Trade-Winds.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Trade-Winds.mp4",
    "preview": "thumb/paper-wind.webp",
    "w": 1080,
    "h": 1920,
@@ -414,7 +453,9 @@ const collection = {
    "gpx": "media/KCC-Inch-Beach-Loop.gpx",
    "map": "wind-route",
    "note": "Loop via Camp · Main group · 97 km, about 710 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
-   "tags": [],
+   "tags": [
+    "motion"
+   ],
    "post": "wind-post",
    "object": "mill",
    "revision": "53b8ba2a0989",
@@ -432,16 +473,80 @@ const collection = {
    }
   },
   {
+   "id": "line",
+   "name": "Tight Lines",
+   "group": "rides",
+   "src": "media/paper-line.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Tight-Lines.mp4",
+   "preview": "thumb/paper-line.webp",
+   "w": 1080,
+   "h": 1920,
+   "aspect": "4/5",
+   "detail": "Caragh Lake · 42 km",
+   "format": "MP4",
+   "length": "0:32",
+   "kind": "film",
+   "keywords": "Tight Lines Caragh Lake Via Glencar Sunday Ride 3D main group novice reel music",
+   "gpx": "media/KCC-Caragh-Lake.gpx",
+   "map": "motion-relief-line",
+   "note": "Caragh Lake via Glencar. Main group, about 42 km with 360 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "tags": [
+    "motion"
+   ],
+   "post": "motion-cover-line",
+   "object": "reel",
+   "alt": "The line slips from a brass fly reel and lands on the start of the ride at Killorglin.",
+   "scene": {
+    "note": "The line slips from a brass fly reel and lands on the start of the ride at Killorglin.",
+    "cut": 5.88,
+    "routeAt": 9.1,
+    "duration": 32
+   },
+   "revision": "dff7bd93613a"
+  },
+  {
+   "id": "wing",
+   "name": "Wingbeat",
+   "group": "rides",
+   "src": "media/paper-wing.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Wingbeat.mp4",
+   "preview": "thumb/paper-wing.webp",
+   "w": 1080,
+   "h": 1920,
+   "aspect": "4/5",
+   "detail": "Rossbeigh · 36 km",
+   "format": "MP4",
+   "length": "0:30",
+   "kind": "film",
+   "keywords": "Wingbeat Rossbeigh Via Glenbeigh Sunday Ride 3D main group novice gull music",
+   "gpx": "media/KCC-Rossbeigh.gpx",
+   "map": "motion-relief-wing",
+   "note": "Rossbeigh via Glenbeigh. Main group, about 36 km with 170 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "tags": [
+    "motion"
+   ],
+   "post": "motion-cover-wing",
+   "object": "gull",
+   "alt": "A gull races a rider’s shadow along the coast, then banks over Rossbeigh Strand.",
+   "scene": {
+    "note": "A gull races a rider’s shadow along the coast, then banks over Rossbeigh Strand.",
+    "cut": 0.73,
+    "routeAt": 8.44,
+    "duration": 30
+   },
+   "revision": "7bed41c9f821"
+  },
+  {
    "id": "glass",
    "name": "Looking Glass",
-   "group": "rides",
+   "group": "motion",
    "src": "media/paper-glass.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-Looking-Glass.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-3/KCC-Looking-Glass.mp4",
    "preview": "thumb/paper-glass.webp",
    "w": 1080,
    "h": 1920,
    "aspect": "4/5",
-   "detail": "Molls Gap · 90 km",
+   "detail": "Molls Gap · alternate",
    "format": "MP4",
    "length": "0:28",
    "kind": "film",
@@ -449,7 +554,9 @@ const collection = {
    "gpx": "media/KCC-Molls-Gap.gpx",
    "map": "glass-route",
    "note": "Via Ladies View · Main group · 90 km, about 550 m of climbing. Meet at 8.30am at Killorglin Library Square. A lighter route is available for the novice group.",
-   "tags": [],
+   "tags": [
+    "rides"
+   ],
    "post": "glass-post",
    "object": "glass",
    "revision": "a90f64b2cefc",
@@ -467,60 +574,24 @@ const collection = {
    }
   },
   {
-   "id": "half",
+   "id": "motion-cover-half",
    "name": "Half Eight",
    "group": "motion",
-   "kind": "film",
-   "src": "media/paper-half.mp4",
-   "preview": "thumb/paper-half.webp",
-   "post": "motion-clock",
-   "w": 1080,
-   "h": 1920,
-   "aspect": "4/5",
-   "detail": "Molls Gap · 90 km",
-   "format": "MP4",
-   "length": "0:34",
-   "note": "Sunday at 8.30am, Killorglin Library Square. Main group to Molls Gap via Ladies View, 90 km with about 550 m of climbing. A lighter route is available for the novice group. All welcome.",
-   "alt": "A gold club clock over an illustrated town at sunrise, with the Sunday Ride headline.",
-   "keywords": "Sunday ride morning sunrise clock paper we meet at half eight main group Killorglin Library Square novice all welcome paper cut 3D study Molls Gap via Ladies View 90 km relief map 3D route",
-   "object": "clock",
-   "tags": [
-    "facebook"
-   ],
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-Half-Eight.mp4",
-   "revision": "0dd7f8c06701",
-   "study": {
-    "src": "media/half.mp4",
-    "revision": "8d5f52d9c715",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-2/KCC-Half-Eight-3D.mp4"
-   },
-   "scene": {
-    "note": "We meet at half eight. The main group rides to Molls Gap via Ladies View. The novice group has a lighter option.",
-    "cut": 1.04,
-    "routeAt": 11.04,
-    "duration": 34
-   },
-   "map": "glass-route",
-   "gpx": "media/KCC-Molls-Gap.gpx"
-  },
-  {
-   "id": "motion-cover-glass",
-   "name": "Looking Glass",
-   "group": "motion",
-   "src": "media/KCC-In-Motion-cover-glass.png",
-   "preview": "thumb/motion-cover-glass.webp",
+   "src": "media/KCC-In-Motion-cover-half.png",
+   "preview": "thumb/motion-cover-half.webp",
    "format": "PNG",
-   "w": 1080,
-   "h": 1350,
-   "detail": "3D print",
-   "note": "Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses.",
-   "alt": "Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses.",
-   "object": "shield",
-   "film": "glass",
+   "w": 2160,
+   "h": 2700,
+   "detail": "Sunday Ride",
+   "note": "Molls Gap via Ladies View. Main group, about 90 km with 550 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "alt": "A gold clock strikes half eight above the lakes on the road to Molls Gap. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "object": "clock",
+   "film": "half",
    "tags": [
     "facebook"
    ],
-   "keywords": "3D motion print shield Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses."
+   "keywords": "3D poster clock Molls Gap Via Ladies View Sunday Ride print",
+   "caption": "Sunday Ride  /  Molls Gap via Ladies View\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 90 km with 550 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!"
   },
   {
    "id": "motion-cover-tide",
@@ -561,41 +632,63 @@ const collection = {
    "keywords": "3D motion print mill Inch Beach via Camp. The sails of the windmill turn across the Sunday sky."
   },
   {
-   "id": "motion-clock",
-   "name": "Half eight",
+   "id": "motion-cover-line",
+   "name": "Tight Lines",
    "group": "motion",
-   "src": "media/KCC-In-Motion-clock.png",
-   "preview": "thumb/motion-clock.webp",
+   "src": "media/KCC-In-Motion-cover-line.png",
+   "preview": "thumb/motion-cover-line.webp",
    "format": "PNG",
-   "w": 1080,
-   "h": 1350,
-   "detail": "3D print",
-   "note": "The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
-   "alt": "The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
-   "object": "clock",
-   "film": "half",
+   "w": 2160,
+   "h": 2700,
+   "detail": "Sunday Ride",
+   "note": "Caragh Lake via Glencar. Main group, about 42 km with 360 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "alt": "The line slips from a brass fly reel and lands on the start of the ride at Killorglin. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "object": "reel",
+   "film": "line",
    "tags": [
     "facebook"
    ],
-   "keywords": "3D motion print clock The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride."
+   "keywords": "3D poster reel Caragh Lake Via Glencar Sunday Ride print",
+   "caption": "Sunday Ride  /  Caragh Lake via Glencar\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 42 km with 360 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!"
   },
   {
-   "id": "motion-sign",
-   "name": "Which way next?",
+   "id": "motion-cover-wing",
+   "name": "Wingbeat",
    "group": "motion",
-   "src": "media/KCC-In-Motion-sign.png",
-   "preview": "thumb/motion-sign.webp",
+   "src": "media/KCC-In-Motion-cover-wing.png",
+   "preview": "thumb/motion-cover-wing.webp",
+   "format": "PNG",
+   "w": 2160,
+   "h": 2700,
+   "detail": "Sunday Ride",
+   "note": "Rossbeigh via Glenbeigh. Main group, about 36 km with 170 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "alt": "A gull races a rider’s shadow along the coast, then banks over Rossbeigh Strand. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "object": "gull",
+   "film": "wing",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D poster gull Rossbeigh Via Glenbeigh Sunday Ride print",
+   "caption": "Sunday Ride  /  Rossbeigh via Glenbeigh\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 36 km with 170 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!"
+  },
+  {
+   "id": "motion-cover-glass",
+   "name": "Looking Glass",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-cover-glass.png",
+   "preview": "thumb/motion-cover-glass.webp",
    "format": "PNG",
    "w": 1080,
    "h": 1350,
    "detail": "3D print",
-   "note": "The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?",
-   "alt": "The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?",
-   "object": "sign",
+   "note": "Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses.",
+   "alt": "Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses.",
+   "object": "shield",
+   "film": "glass",
    "tags": [
     "facebook"
    ],
-   "keywords": "3D motion print sign The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?"
+   "keywords": "3D motion print shield Molls Gap via Ladies View. A green valley follows the curve of a pair of road glasses."
   },
   {
    "id": "motion-relief-glass",
@@ -656,6 +749,85 @@ const collection = {
     "facebook"
    ],
    "keywords": "3D motion print wind The loop to Inch Beach via Camp and Tralee. The main group climbs about 710 m over 97 km."
+  },
+  {
+   "id": "motion-relief-line",
+   "name": "Caragh Lake · 42 km",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-relief-line.png",
+   "preview": "thumb/motion-relief-line.webp",
+   "format": "PNG",
+   "w": 2160,
+   "h": 2700,
+   "detail": "42 km · 360 m",
+   "note": "Caragh Lake via Glencar. Main group, about 42 km with 360 m of climbing. A lighter route is available for the novice group. Proposed course. Check conditions with the club before riding.",
+   "alt": "North-up map and elevation profile of the 42 km main group route to Caragh Lake.",
+   "object": "line",
+   "film": "line",
+   "gpx": "media/KCC-Caragh-Lake.gpx",
+   "tags": [
+    "facebook",
+    "maps"
+   ],
+   "keywords": "North-up route GPX elevation Caragh Lake Via Glencar"
+  },
+  {
+   "id": "motion-relief-wing",
+   "name": "Rossbeigh · 36 km",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-relief-wing.png",
+   "preview": "thumb/motion-relief-wing.webp",
+   "format": "PNG",
+   "w": 2160,
+   "h": 2700,
+   "detail": "36 km · 170 m",
+   "note": "Rossbeigh via Glenbeigh. Main group, about 36 km with 170 m of climbing. A lighter route is available for the novice group. Proposed course. Check conditions with the club before riding.",
+   "alt": "North-up map and elevation profile of the 36 km main group route to Rossbeigh.",
+   "object": "wing",
+   "film": "wing",
+   "gpx": "media/KCC-Rossbeigh.gpx",
+   "tags": [
+    "facebook",
+    "maps"
+   ],
+   "keywords": "North-up route GPX elevation Rossbeigh Via Glenbeigh"
+  },
+  {
+   "id": "motion-clock",
+   "name": "Half eight",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-clock.png",
+   "preview": "thumb/motion-clock.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
+   "alt": "The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
+   "object": "clock",
+   "film": "half",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print clock The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride."
+  },
+  {
+   "id": "motion-sign",
+   "name": "Which way next?",
+   "group": "motion",
+   "src": "media/KCC-In-Motion-sign.png",
+   "preview": "thumb/motion-sign.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "3D print",
+   "note": "The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?",
+   "alt": "The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?",
+   "object": "sign",
+   "tags": [
+    "facebook"
+   ],
+   "keywords": "3D motion print sign The two arms of a Kerry signpost point to Inch Beach and Molls Gap. Which way next?"
   },
   {
    "id": "motion-cassette",

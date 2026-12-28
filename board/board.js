@@ -109,13 +109,13 @@ function download(a,mini=false){
 }
 function makeCard(a,group){
  const wrap=mk('article','card');wrap.dataset.id=a.id;
- const tile=mk('button','tile'+(a.w===a.h?' square':''));tile.setAttribute('aria-label','Open '+a.name);
+ const tile=mk('button','tile'+(a.w===a.h?' square':''));tile.setAttribute('aria-label',(a.kind==='film'?'Play ':'Open ')+a.name);
  const im=mk('img');im.alt=a.alt||a.name;im.draggable=false;im.loading='lazy';im.decoding='async';im.src=imageURL(a);
  if(group==='identity')im.fetchPriority='high';
  if(a.layered||a.template)wrap.classList.add('editable');
  tile.style.setProperty('--ratio',group==='added'?'1':a.aspect||a.w+'/'+a.h);
  if(a.bg)tile.style.setProperty('--base',a.bg);
- if(a.study)tile.classList.add('paper-film');
+ if(a.scene)tile.classList.add('paper-film');
  tile.append(im);if(a.kind==='film'){const play=mk('span','play');play.append(icon('play'));tile.append(play,mk('span','stamp',a.length))}
  tile.onclick=e=>{if(!state.hand&&!state.space)show(a,true)};
  const caption=mk('div','tagline');
@@ -277,6 +277,12 @@ function show(a,play=false){
   const link=btn(label,'download',null,'btn',url);
   if(url.startsWith('media/'))link.download=url.split('/').pop();
   actions.append(link)
+ }
+ if(video&&a.scene){
+  const cue=btn('Watch 3D route','map',()=>{
+   img.currentTime=a.scene.routeAt;img.play().catch(()=>say('Press play to watch the route.'))
+  });
+  actions.append(cue)
  }
  if(a.study&&!collection.offline)actions.append(btn('Compare cuts','play',null,'btn','../motion/?film='+encodeURIComponent(a.id)+'#films'));
  if(a.object&&!collection.offline)actions.append(btn('Turn in 3D','art',null,'btn','../motion/?object='+encodeURIComponent(a.object)));
