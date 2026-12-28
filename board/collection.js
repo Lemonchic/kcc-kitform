@@ -169,8 +169,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "343da21b0520",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Paper-Crown.mp4",
+   "revision": "ecf2a98393d3",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-7/Killorglin-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -182,7 +182,7 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "A pencil crown turns to gold between the horns. Follow the check band around the Puck Fair suit. As the front turns away, King Puck comes into view on the back and jumps onto the club name. Music by the club studio, On the Rivet.",
+   "note": "A pencil crown turns to gold between the horns. Watch King Puck jump from the back of the Puck Fair suit to the club name. Two white arrows point down the lane. Original music by the club studio, On the Rivet.",
    "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
@@ -382,12 +382,12 @@ const collection = {
    "tags": [
     "motion"
    ],
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-6/Killorglin-Half-Eight.mp4",
-   "revision": "9adbb7ea5fdb",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-7/Killorglin-Half-Eight.mp4",
+   "revision": "1a6af2397eb4",
    "study": {
     "src": "media/half.mp4",
-    "revision": "bf16eda4dc24",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-6/Killorglin-Half-Eight-3D.mp4"
+    "revision": "3db351d32911",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-7/Killorglin-Half-Eight-3D.mp4"
    },
    "scene": {
     "note": "The sun becomes a clock. Follow the road past the lakes, then the main group route to Molls Gap via Ladies View.",
@@ -404,7 +404,7 @@ const collection = {
    "name": "High Tide",
    "group": "rides",
    "src": "media/paper-tide.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-High-Tide.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-7/Killorglin-High-Tide.mp4",
    "preview": "thumb/paper-tide.webp",
    "w": 1080,
    "h": 1920,
@@ -422,13 +422,13 @@ const collection = {
    ],
    "post": "tide-post",
    "object": "compass",
-   "revision": "c3f89655b2f7",
+   "revision": "aad433e98605",
    "study": {
     "src": "media/tide.mp4",
     "revision": "56610c89a14b",
     "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-High-Tide-3D.mp4"
    },
-   "alt": "A compass lifts off the lead rider’s wheel and finds north over the road to Inch Beach.",
+   "alt": "Three riders pedal along the seafront. A compass rises from the lead rider’s wheel and points north on the map of the 66 km ride to Inch Beach.",
    "scene": {
     "note": "The lead rider’s wheel becomes a compass. It finds north as the 66 km route to Inch Beach opens beneath it.",
     "cut": 3.1,
@@ -442,7 +442,7 @@ const collection = {
    "name": "Trade Winds",
    "group": "rides",
    "src": "media/paper-wind.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Trade-Winds.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-7/Killorglin-Trade-Winds.mp4",
    "preview": "thumb/paper-wind.webp",
    "w": 1080,
    "h": 1920,
@@ -460,7 +460,7 @@ const collection = {
    ],
    "post": "wind-post",
    "object": "mill",
-   "revision": "d75fdbd1e1b0",
+   "revision": "9440153d6ac3",
    "study": {
     "src": "media/wind.mp4",
     "revision": "97c342fd977b",
@@ -468,7 +468,7 @@ const collection = {
    },
    "alt": "The sails of a windmill turn into the Inch loop. The last lap bell leads the riders into the final climb.",
    "scene": {
-    "note": "The windmill opens the 97 km loop via Camp and Tralee. A lap bell swings across the last climb into Killorglin.",
+    "note": "The map appears between the sails of the windmill. The 97 km loop returns via Camp and Tralee. A lap bell calls the riders home.",
     "cut": 20.73,
     "routeAt": 5.37,
     "duration": 27
@@ -480,7 +480,7 @@ const collection = {
    "name": "The Back Pages",
    "group": "rides",
    "src": "media/paper-line.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/The-Back-Pages.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-7/The-Back-Pages.mp4",
    "preview": "thumb/paper-line.webp",
    "w": 1080,
    "h": 1920,
@@ -489,7 +489,7 @@ const collection = {
    "format": "MP4",
    "length": "0:32",
    "kind": "film",
-   "keywords": "The Back Pages Caragh Lake Via Glencar Sunday Ride 3D main group novice book music Heritage race scrapbook 1955 Rás Gene Mangan 1958 Mick Murphy Iron Man history",
+   "keywords": "The Back Pages Caragh Lake via Glencar Sunday Ride 3D main group novice book music Heritage Rás Mumhan 2006 number 35 1895 Foundation 1958 Mick Murphy Iron Man history",
    "gpx": "media/KCC-Caragh-Lake.gpx",
    "map": "motion-relief-line",
    "note": "Caragh Lake via Glencar. Main group, about 67 km with 500 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
@@ -498,14 +498,14 @@ const collection = {
    ],
    "post": "motion-cover-line",
    "object": "book",
-   "alt": "Heritage opens at the 1955 and 1958 Rás wins of Gene Mangan and Mick Murphy. The next page unfolds into the Caragh Lake route.",
+   "alt": "A yellow race number turns over to reveal an 1895 bicycle and a tribute to Mick Murphy. The page becomes the Caragh Lake map.",
    "scene": {
-    "note": "Heritage opens at the 1955 and 1958 Rás wins of Gene Mangan and Mick Murphy. The next page unfolds into the Caragh Lake route.",
+    "note": "Turn the 2006 Rás Mumhan number for a page from 1895 and a tribute to Mick Murphy. The right page unfolds into the 67 km Caragh Lake route.",
     "cut": 5.93,
     "routeAt": 9.1,
     "duration": 32
    },
-   "revision": "79f11d663c0c",
+   "revision": "8f4f7399cae5",
    "gpxRevision": "1b4b28aa488f"
   },
   {
@@ -1911,6 +1911,27 @@ const collection = {
    ]
   },
   {
+   "id": "press-white",
+   "name": "Down here · White",
+   "group": "press",
+   "src": "media/Killorglin-White-Arrows.png",
+   "preview": "thumb/press-white.webp",
+   "format": "PNG",
+   "w": 5376,
+   "h": 3584,
+   "film": "paper-crown",
+   "aspect": "1.5",
+   "bg": "#101811",
+   "detail": "Paper Crown",
+   "alt": "Two solid white arrows curve down and inwards on black paper.",
+   "keywords": "Paper Crown white paper arrows closing scene comment invitation down here screen print",
+   "note": "The two white arrows from the end of Paper Crown. Use the black backing as a luma matte in the film.",
+   "tags": [
+    "motion"
+   ],
+   "revision": "ad3a893bd120"
+  },
+  {
    "id": "press-red",
    "name": "Down here · Red",
    "group": "press",
@@ -1925,7 +1946,7 @@ const collection = {
    "detail": "Paper Crown",
    "alt": "Two strokes of red pencil point down the page. Down here · Red",
    "keywords": "hand drawn red pencil ink lettering film comments question answer Paper Crown",
-   "note": "A transparent cutting from Paper Crown. Two strokes of red pencil point down the page.",
+   "note": "Earlier pencil study for Paper Crown. The film now uses the white paper arrows.",
    "tags": [
     "cutouts"
    ]
