@@ -142,7 +142,7 @@ const collection = {
    "extras": [
     [
      "Centre crop",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-The-Crossing-Centre-Crop.jpg"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-The-Crossing-Centre-Crop.jpg"
     ]
    ],
    "tags": [
@@ -170,7 +170,7 @@ const collection = {
    "group": "launch",
    "src": "media/crown.mp4",
    "revision": "343da21b0520",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-13/KCC-Paper-Crown.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -208,7 +208,7 @@ const collection = {
    "extras": [
     [
      "Post ZIP",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-Carousel.zip"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Carousel.zip"
     ]
    ],
    "tags": [
@@ -266,16 +266,16 @@ const collection = {
    "detail": "Primary logo",
    "alt": "King Puck sits above the full Killorglin Cycling Club name.",
    "note": "King Puck sits above the full Killorglin Cycling Club name. Use this version on club posters and at the end of the film.",
-   "keywords": "Killorglin Cycling Club KCC goat logo King Puck crown identity green PNG SVG Above",
+   "keywords": "Killorglin Cycling Club Killorglin goat logo King Puck crown identity green PNG SVG Above",
    "insertId": "insert-above",
    "extras": [
     [
      "Transparent PNG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Above.png"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-King-Puck-Above.png"
     ],
     [
      "Layered SVG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Above-Layers.svg"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-King-Puck-Above-Layers.svg"
     ]
    ],
    "tags": []
@@ -293,16 +293,16 @@ const collection = {
    "detail": "Name first",
    "alt": "The club name leads, with the crowned goat beneath the two strips of lettering.",
    "note": "The club name leads, with the crowned goat beneath the two strips of lettering.",
-   "keywords": "Killorglin Cycling Club KCC goat logo King Puck crown identity green PNG SVG Below",
+   "keywords": "Killorglin Cycling Club Killorglin goat logo King Puck crown identity green PNG SVG Below",
    "insertId": "insert-below",
    "extras": [
     [
      "Transparent PNG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Below.png"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-King-Puck-Below.png"
     ],
     [
      "Layered SVG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Below-Layers.svg"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-King-Puck-Below-Layers.svg"
     ]
    ],
    "tags": []
@@ -320,16 +320,16 @@ const collection = {
    "detail": "Wide logo",
    "alt": "King Puck sits beside the name.",
    "note": "King Puck sits beside the name. His horn slips behind the K and his head matches the height of both strips.",
-   "keywords": "Killorglin Cycling Club KCC goat logo King Puck crown identity green PNG SVG Beside",
+   "keywords": "Killorglin Cycling Club Killorglin goat logo King Puck crown identity green PNG SVG Beside",
    "insertId": "cut-club",
    "extras": [
     [
      "Transparent PNG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Beside.png"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-King-Puck-Beside.png"
     ],
     [
      "Layered SVG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Beside-Layers.svg"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-King-Puck-Beside-Layers.svg"
     ]
    ],
    "tags": []
@@ -347,16 +347,16 @@ const collection = {
    "detail": "Split name",
    "alt": "King Puck sits between the Killorglin and cycling club clippings.",
    "note": "King Puck sits between the Killorglin and cycling club clippings.",
-   "keywords": "Killorglin Cycling Club KCC goat logo King Puck crown identity green PNG SVG Between",
+   "keywords": "Killorglin Cycling Club Killorglin goat logo King Puck crown identity green PNG SVG Between",
    "insertId": "insert-between",
    "extras": [
     [
      "Transparent PNG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Between.png"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-King-Puck-Between.png"
     ],
     [
      "Layered SVG",
-     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-crown-2/KCC-King-Puck-Between-Layers.svg"
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-King-Puck-Between-Layers.svg"
     ]
    ],
    "tags": []
@@ -382,12 +382,12 @@ const collection = {
    "tags": [
     "motion"
    ],
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Half-Eight.mp4",
-   "revision": "0ec5e0394b03",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Half-Eight.mp4",
+   "revision": "d8b33fa069ad",
    "study": {
     "src": "media/half.mp4",
-    "revision": "c1fdcacbc181",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Half-Eight-3D.mp4"
+    "revision": "6566eaf4662f",
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Half-Eight-3D.mp4"
    },
    "scene": {
     "note": "The sun becomes a clock. Follow the road past the lakes, then the main group route to Molls Gap via Ladies View.",
@@ -404,7 +404,7 @@ const collection = {
    "name": "High Tide",
    "group": "rides",
    "src": "media/paper-tide.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-High-Tide.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-High-Tide.mp4",
    "preview": "thumb/paper-tide.webp",
    "w": 1080,
    "h": 1920,
@@ -426,7 +426,7 @@ const collection = {
    "study": {
     "src": "media/tide.mp4",
     "revision": "56610c89a14b",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-High-Tide-3D.mp4"
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-High-Tide-3D.mp4"
    },
    "alt": "A compass lifts off the lead rider’s wheel and finds north over the road to Inch Beach.",
    "scene": {
@@ -442,7 +442,7 @@ const collection = {
    "name": "Trade Winds",
    "group": "rides",
    "src": "media/paper-wind.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Trade-Winds.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Trade-Winds.mp4",
    "preview": "thumb/paper-wind.webp",
    "w": 1080,
    "h": 1920,
@@ -464,7 +464,7 @@ const collection = {
    "study": {
     "src": "media/wind.mp4",
     "revision": "97c342fd977b",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Trade-Winds-3D.mp4"
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Trade-Winds-3D.mp4"
    },
    "alt": "The sails of a windmill turn into the Inch loop. The last lap bell leads the riders into the final climb.",
    "scene": {
@@ -480,7 +480,7 @@ const collection = {
    "name": "The Back Pages",
    "group": "rides",
    "src": "media/paper-line.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-The-Back-Pages.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/The-Back-Pages.mp4",
    "preview": "thumb/paper-line.webp",
    "w": 1080,
    "h": 1920,
@@ -489,7 +489,7 @@ const collection = {
    "format": "MP4",
    "length": "0:32",
    "kind": "film",
-   "keywords": "The Back Pages Caragh Lake Via Glencar Sunday Ride 3D main group novice book music race scrapbook 1955 Rás history",
+   "keywords": "The Back Pages Caragh Lake Via Glencar Sunday Ride 3D main group novice book music Heritage race scrapbook 1955 Rás Gene Mangan 1958 Mick Murphy Iron Man history",
    "gpx": "media/KCC-Caragh-Lake.gpx",
    "map": "motion-relief-line",
    "note": "Caragh Lake via Glencar. Main group, about 67 km with 500 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
@@ -498,14 +498,14 @@ const collection = {
    ],
    "post": "motion-cover-line",
    "object": "book",
-   "alt": "A club scrapbook turns from the 1955 Rás to the main group route around Caragh Lake.",
+   "alt": "Heritage opens at the 1955 and 1958 Rás wins of Gene Mangan and Mick Murphy. The next page unfolds into the Caragh Lake route.",
    "scene": {
-    "note": "A club scrapbook turns from the 1955 Rás to the main group route around Caragh Lake.",
+    "note": "Heritage opens at the 1955 and 1958 Rás wins of Gene Mangan and Mick Murphy. The next page unfolds into the Caragh Lake route.",
     "cut": 5.93,
     "routeAt": 9.1,
     "duration": 32
    },
-   "revision": "0cba205bc1a8",
+   "revision": "79f11d663c0c",
    "gpxRevision": "1b4b28aa488f"
   },
   {
@@ -513,7 +513,7 @@ const collection = {
    "name": "Wingbeat",
    "group": "rides",
    "src": "media/paper-wing.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Wingbeat.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Wingbeat.mp4",
    "preview": "thumb/paper-wing.webp",
    "w": 1080,
    "h": 1920,
@@ -546,7 +546,7 @@ const collection = {
    "name": "Looking Glass",
    "group": "motion",
    "src": "media/paper-glass.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-4/KCC-Looking-Glass.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Looking-Glass.mp4",
    "preview": "thumb/paper-glass.webp",
    "w": 1080,
    "h": 1920,
@@ -568,7 +568,7 @@ const collection = {
    "study": {
     "src": "media/glass.mp4",
     "revision": "9286eda959a6",
-    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/in-motion-1/KCC-Looking-Glass-3D.mp4"
+    "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-Looking-Glass-3D.mp4"
    },
    "alt": "A brass compass lifts out of a mountain lake on the route to Molls Gap.",
    "scene": {
@@ -597,7 +597,8 @@ const collection = {
     "facebook"
    ],
    "keywords": "3D poster clock Molls Gap Via Ladies View Sunday Ride print",
-   "caption": "Sunday Ride  /  Molls Gap via Ladies View\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 90 km with 550 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!"
+   "caption": "Sunday Ride  /  Molls Gap via Ladies View\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 90 km with 550 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!",
+   "revision": "81b69c914c4a"
   },
   {
    "id": "motion-cover-tide",
@@ -649,15 +650,15 @@ const collection = {
    "h": 2700,
    "detail": "Sunday Ride",
    "note": "Caragh Lake via Glencar. Main group, about 67 km with 500 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
-   "alt": "A green scrapbook with a pinned KCC race number against Caragh Lake. Sunday at 8.30am at Killorglin Library Square. All welcome.",
+   "alt": "A green book with Heritage pinned to its cover against Caragh Lake. Sunday at 8.30am at Killorglin Library Square. All welcome.",
    "object": "book",
    "film": "line",
    "tags": [
     "facebook"
    ],
-   "keywords": "3D poster book Caragh Lake Via Glencar Sunday Ride print",
+   "keywords": "3D poster book Caragh Lake Via Glencar Sunday Ride print Heritage",
    "caption": "Sunday Ride  /  Caragh Lake via Glencar\n\nMeet us at Killorglin Library Square at 8.30am.\n\nThe main group will ride about 67 km with 500 m of climbing. There’s a lighter route for the novice group.\n\nAll welcome!",
-   "revision": "8ba6f049e93c"
+   "revision": "76d865e22ae6"
   },
   {
    "id": "motion-cover-wing",
@@ -822,7 +823,8 @@ const collection = {
    "tags": [
     "facebook"
    ],
-   "keywords": "3D motion print clock The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride."
+   "keywords": "3D motion print clock The clock reads half eight. Meet at Killorglin Library Square for the Sunday ride.",
+   "revision": "7a094d032c8f"
   },
   {
    "id": "motion-sign",
@@ -916,7 +918,8 @@ const collection = {
    "tags": [
     "facebook"
    ],
-   "keywords": "3D motion print shoe A white road shoe and a last click of the dial. Meet at 8.30am at Killorglin Library Square."
+   "keywords": "3D motion print shoe A white road shoe and a last click of the dial. Meet at 8.30am at Killorglin Library Square.",
+   "revision": "b9d86ce0be7e"
   },
   {
    "id": "motion-bidon",
@@ -934,7 +937,8 @@ const collection = {
    "tags": [
     "facebook"
    ],
-   "keywords": "3D motion print bidon Fill the bottle and meet the riders at the square."
+   "keywords": "3D motion print bidon Fill the bottle and meet the riders at the square.",
+   "revision": "0c49288ea98f"
   },
   {
    "id": "motion-coffee",
@@ -953,7 +957,8 @@ const collection = {
    "tags": [
     "facebook"
    ],
-   "keywords": "3D motion print coffee Coffee before the Sunday spin. A green club cup and saucer sit beside a rider."
+   "keywords": "3D motion print coffee Coffee before the Sunday spin. A green club cup and saucer sit beside a rider.",
+   "revision": "0a75bf8f7404"
   },
   {
    "id": "motion-flag",
@@ -1385,6 +1390,33 @@ const collection = {
    "keywords": "King Puck gold sunrise",
    "tags": [
     "cutouts"
+   ]
+  },
+  {
+   "id": "cut-kid",
+   "name": "The kid",
+   "group": "cutouts",
+   "src": "media/Killorglin-The-Kid.png",
+   "preview": "thumb/cut-kid.webp",
+   "detail": "Baby goat",
+   "format": "PNG",
+   "w": 2160,
+   "h": 2160,
+   "aspect": "1",
+   "bg": "#075338",
+   "note": "Watch the ears just before the hop. Turn the model to pick a pose, or use the transparent loop in a film.",
+   "alt": "A black and ivory baby goat with little horn buds and a green and yellow collar.",
+   "object": "goat",
+   "extras": [
+    [
+     "4s loop",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-5/Killorglin-goat.webm"
+    ]
+   ],
+   "keywords": "3D model icon kid baby goat sprite paper transparent loop",
+   "tags": [
+    "cutouts",
+    "motion"
    ]
   },
   {

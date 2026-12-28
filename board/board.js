@@ -101,10 +101,12 @@ document.addEventListener('paste',e=>{
 window.ondragover=e=>{if(e.dataTransfer.types.includes('Files')){e.preventDefault();if(!document.querySelector('dialog[open]'))box.classList.add('over')}};
 window.ondragleave=e=>{if(!e.relatedTarget)box.classList.remove('over')};
 window.ondrop=e=>{e.preventDefault();box.classList.remove('over');if(by('editor').open)return studio.insertFile(e.dataTransfer.files[0]);if(!document.querySelector('dialog[open]'))pin(e.dataTransfer.files)};
+// The original media paths remain permanent, including links in old posts.
+const saveAs=path=>path.split('/').pop().split('?')[0].replace(/^KCC-/, 'Killorglin-');
 function download(a,mini=false){
  const movie=a.kind==='film',url=a.master||assetURL(a);
  const b=btn(mini?'':movie?'HD video':(a.format||'PNG'),'download',null,'btn '+(mini?'':'dark'),url);
- if(!a.master)b.download=a.local?a.name+'.'+a.format.toLowerCase():(a.filename||a.src.split('/').pop());
+ if(!a.master)b.download=a.local?a.name+'.'+a.format.toLowerCase():saveAs(a.filename||a.src);
  b.title='Download '+a.name;b.setAttribute('aria-label',b.title);return b
 }
 function makeCard(a,group){
@@ -275,7 +277,7 @@ function show(a,play=false){
  }));
  for(const [label,url] of a.extras||[]){
   const link=btn(label,'download',null,'btn',url);
-  if(url.startsWith('media/'))link.download=url.split('/').pop();
+  if(url.startsWith('media/'))link.download=saveAs(url);
   actions.append(link)
  }
  if(video&&a.scene){
@@ -295,7 +297,7 @@ function show(a,play=false){
  if(a.gpx){
    const url=assetURL({revision:a.gpxRevision},a.gpx)
    const b=btn('GPX',null,null,'btn',url)
-   b.download=a.gpx.split('/').pop()
+   b.download=saveAs(a.gpx)
    actions.append(b)
  }
  if(!video)actions.append(btn(a.template?'Edit template':a.project?'Edit design':a.layered?'Edit layers':'Edit a copy','edit',()=>{view.close();studio.open(a)}));
