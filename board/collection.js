@@ -169,8 +169,8 @@ const collection = {
    "name": "Paper Crown",
    "group": "launch",
    "src": "media/crown.mp4",
-   "revision": "ecf2a98393d3",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-7/Killorglin-Paper-Crown.mp4",
+   "revision": "62b8f1956d35",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-8/Killorglin-Paper-Crown.mp4",
    "preview": "thumb/paper-crown.webp",
    "w": 1080,
    "h": 1920,
@@ -182,7 +182,7 @@ const collection = {
    "post": "new-look",
    "cover": "paper-cover",
    "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "A pencil crown turns to gold between the horns. Watch King Puck jump from the back of the Puck Fair suit to the club name. Two white arrows point down the lane. Original music by the club studio, On the Rivet.",
+   "note": "A pencil crown turns to gold between the horns. Watch King Puck jump from the back of the Puck Fair suit to the club name. Two torn white paper arrows point down the lane. Original music by the club studio, On the Rivet.",
    "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
    "tags": [
     "facebook"
@@ -480,7 +480,7 @@ const collection = {
    "name": "The Back Pages",
    "group": "rides",
    "src": "media/paper-line.mp4",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-7/The-Back-Pages.mp4",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-8/The-Back-Pages.mp4",
    "preview": "thumb/paper-line.webp",
    "w": 1080,
    "h": 1920,
@@ -489,7 +489,7 @@ const collection = {
    "format": "MP4",
    "length": "0:32",
    "kind": "film",
-   "keywords": "The Back Pages Caragh Lake via Glencar Sunday Ride 3D main group novice book music Heritage Rás Mumhan 2006 number 35 1895 Foundation 1958 Mick Murphy Iron Man history",
+   "keywords": "The Back Pages Caragh Lake via Glencar Sunday Ride 3D main group novice book music Heritage Rás Mumhan 1998 chequered flag 1895 Foundation 1958 Mick Murphy Iron Man history",
    "gpx": "media/KCC-Caragh-Lake.gpx",
    "map": "motion-relief-line",
    "note": "Caragh Lake via Glencar. Main group, about 67 km with 500 m of climbing. A lighter route is available for the novice group. Sunday at 8.30am at Killorglin Library Square. All welcome.",
@@ -498,14 +498,14 @@ const collection = {
    ],
    "post": "motion-cover-line",
    "object": "book",
-   "alt": "A yellow race number turns over to reveal an 1895 bicycle and a tribute to Mick Murphy. The page becomes the Caragh Lake map.",
+   "alt": "A yellow clipping with a chequered flag turns over to reveal an 1895 bicycle and a tribute to Mick Murphy. The page becomes the Caragh Lake map.",
    "scene": {
-    "note": "Turn the 2006 Rás Mumhan number for a page from 1895 and a tribute to Mick Murphy. The right page unfolds into the 67 km Caragh Lake route.",
+    "note": "In 1998, Rás Mumhan came to Killorglin. Turn the flag page for the club’s beginnings in 1895 and a tribute to Mick Murphy. The right page unfolds into the 67 km Caragh Lake route.",
     "cut": 5.93,
     "routeAt": 9.1,
     "duration": 32
    },
-   "revision": "8f4f7399cae5",
+   "revision": "07903dea9af6",
    "gpxRevision": "1b4b28aa488f"
   },
   {
@@ -1912,7 +1912,7 @@ const collection = {
   },
   {
    "id": "press-white",
-   "name": "Down here · White",
+   "name": "Down here · Torn paper",
    "group": "press",
    "src": "media/Killorglin-White-Arrows.png",
    "preview": "thumb/press-white.webp",
@@ -1923,13 +1923,13 @@ const collection = {
    "aspect": "1.5",
    "bg": "#101811",
    "detail": "Paper Crown",
-   "alt": "Two solid white arrows curve down and inwards on black paper.",
-   "keywords": "Paper Crown white paper arrows closing scene comment invitation down here screen print",
-   "note": "The two white arrows from the end of Paper Crown. Use the black backing as a luma matte in the film.",
+   "alt": "Two arrows torn from white paper point down and inwards against black. Folds cross the shafts and tips.",
+   "keywords": "Paper Crown white paper arrows closing scene comment invitation down here torn edges creases",
+   "note": "Two torn scraps from the last shot of Paper Crown. Keep the folds visible when you lift the white arrows off the black backing.",
    "tags": [
     "motion"
    ],
-   "revision": "ad3a893bd120"
+   "revision": "106a492d44a3"
   },
   {
    "id": "press-red",
