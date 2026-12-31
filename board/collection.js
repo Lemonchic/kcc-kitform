@@ -5,6 +5,10 @@ const collection = {
    "All assets"
   ],
   [
+   "goat-year",
+   "2027"
+  ],
+  [
    "launch",
    "Paper Crown"
   ],
@@ -46,6 +50,11 @@ const collection = {
    "id": "identity",
    "name": "Club identity",
    "cols": 2
+  },
+  {
+   "id": "goat-year",
+   "name": "2027 · Year of the Goat",
+   "cols": 4
   },
   {
    "id": "launch",
@@ -160,6 +169,107 @@ const collection = {
    "h": 1080,
    "detail": "Profile picture",
    "alt": "The crowned King Puck on a yellow disc.",
+   "tags": [
+    "facebook"
+   ]
+  },
+  {
+   "id": "year-of-the-goat",
+   "name": "Year of the Goat",
+   "group": "goat-year",
+   "src": "media/Killorglin-2027.mp4",
+   "revision": "c86090d3ea6d",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/goat-2027/Killorglin-Year-of-the-Goat.mp4",
+   "preview": "thumb/year-of-the-goat.webp",
+   "w": 1080,
+   "h": 1920,
+   "aspect": "4/5",
+   "detail": "2027 reveal",
+   "format": "MP4",
+   "length": "0:24",
+   "kind": "film",
+   "post": "goat-year-sunrise",
+   "cover": "goat-year-cover",
+   "keywords": "2027 Puck Fair cycling club mascot jersey new kit road suit crown Kerry launch",
+   "note": "Look for the wheel in 2027. Follow the crown across the bridge, onto King Puck and down the road on the back of our Puck Fair suit. Music · On the Rivet.",
+   "alt": "Play the 2027 club reveal. Three cyclists cross a stone bridge with a little crown over the middle rider.",
+   "tags": [
+    "facebook"
+   ],
+   "object": "crown",
+   "extras": [
+    [
+     "Launch ZIP",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/goat-2027/Killorglin-2027-Launch.zip"
+    ]
+   ]
+  },
+  {
+   "id": "goat-year-sunrise",
+   "name": "2027 · Year of the Goat",
+   "group": "goat-year",
+   "src": "media/Killorglin-01-Year-of-the-Goat.webp",
+   "revision": "7da0d74507a3",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/goat-2027/Killorglin-01-Year-of-the-Goat.png",
+   "preview": "thumb/goat-year-sunrise.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "Post 1/3",
+   "layered": true,
+   "alt": "Two riders crest the hill at dawn. A spoked wheel stands in for the zero in 2027 above the words Year of the Goat.",
+   "keywords": "2027 Year of the Goat Facebook Puck Fair King Puck road kit launch carousel",
+   "film": "year-of-the-goat",
+   "note": "Two riders crest the hill at dawn. A spoked wheel stands in for the zero in 2027 above the words Year of the Goat.",
+   "tags": [
+    "facebook"
+   ],
+   "caption": "2027 is the Year of the Goat. In Killorglin? Every year. 🐐\n\nMeet King Puck, the new face of Killorglin Cycling Club. He’s claimed the spot above our name and the best seat in the bunch, right on the back of our new Puck Fair road suit.\n\nSit on our wheel and you’ll see him looking back at you. Come alongside and you’ll spot his eye on the sleeve.\n\nWhat do you think of the new kit?",
+   "extras": [
+    [
+     "Launch ZIP",
+     "https://github.com/Lemonchic/kcc-kitform/releases/download/goat-2027/Killorglin-2027-Launch.zip"
+    ]
+   ]
+  },
+  {
+   "id": "goat-year-puck",
+   "name": "Meet King Puck",
+   "group": "goat-year",
+   "src": "media/Killorglin-02-King-Puck.webp",
+   "revision": "535c4f871368",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/goat-2027/Killorglin-02-King-Puck.png",
+   "preview": "thumb/goat-year-puck.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "Post 2/3",
+   "layered": true,
+   "alt": "Meet King Puck, our new club mascot. His gold crown sits between his horns against a green sunburst.",
+   "keywords": "2027 Year of the Goat Facebook Puck Fair King Puck road kit launch carousel",
+   "film": "year-of-the-goat",
+   "note": "Meet King Puck, our new club mascot. His gold crown sits between his horns against a green sunburst.",
+   "tags": [
+    "facebook"
+   ]
+  },
+  {
+   "id": "goat-year-suit",
+   "name": "Puck Fair",
+   "group": "goat-year",
+   "src": "media/Killorglin-03-Puck-Fair.webp",
+   "revision": "ea25617fedeb",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/goat-2027/Killorglin-03-Puck-Fair.png",
+   "preview": "thumb/goat-year-suit.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1350,
+   "detail": "Post 3/3",
+   "layered": true,
+   "alt": "The Puck Fair road suit, front and back. The club name runs across the chest and King Puck looks out from the back.",
+   "keywords": "2027 Year of the Goat Facebook Puck Fair King Puck road kit launch carousel",
+   "film": "year-of-the-goat",
+   "note": "The Puck Fair road suit, front and back. The club name runs across the chest and King Puck looks out from the back.",
    "tags": [
     "facebook"
    ]
@@ -2291,6 +2401,27 @@ const collection = {
    ]
   },
   {
+   "id": "goat-year-cover",
+   "name": "Year of the Goat · Cover",
+   "group": "posters",
+   "src": "media/Killorglin-2027-Cover.webp",
+   "revision": "9d6301e772dc",
+   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/goat-2027/Killorglin-2027-Cover.png",
+   "preview": "thumb/goat-year-cover.webp",
+   "format": "PNG",
+   "w": 1080,
+   "h": 1920,
+   "detail": "Reel cover",
+   "layered": true,
+   "alt": "The crowned goat and Killorglin Cycling Club name sit above 2027. Two riders approach the crest of the road at sunrise.",
+   "keywords": "2027 Year of the Goat Facebook Puck Fair King Puck road kit launch carousel",
+   "film": "year-of-the-goat",
+   "note": "The crowned goat and Killorglin Cycling Club name sit above 2027. Two riders approach the crest of the road at sunrise.",
+   "tags": [
+    "goat-year"
+   ]
+  },
+  {
    "id": "paper-cover",
    "name": "Paper Crown · Cover",
    "group": "posters",
@@ -2774,6 +2905,111 @@ const collection = {
    "src": "parts/kid-look.webp",
    "w": 2160,
    "h": 2160
+  },
+  {
+   "id": "annual-sunrise",
+   "name": "Two riders at dawn",
+   "w": 1080,
+   "h": 1920,
+   "src": "parts/annual-sunrise.webp"
+  },
+  {
+   "id": "annual-club",
+   "name": "Club mark",
+   "w": 622,
+   "h": 280,
+   "src": "parts/annual-club.webp"
+  },
+  {
+   "id": "annual-above",
+   "name": "King Puck above the name",
+   "w": 594,
+   "h": 875,
+   "src": "parts/annual-above.webp"
+  },
+  {
+   "id": "annual-digits",
+   "name": "2027 · wheel",
+   "w": 1034,
+   "h": 455,
+   "src": "parts/annual-digits.webp"
+  },
+  {
+   "id": "annual-headline",
+   "name": "Year of the Goat",
+   "w": 945,
+   "h": 464,
+   "src": "parts/annual-headline.webp"
+  },
+  {
+   "id": "annual-rays",
+   "name": "Sunburst",
+   "w": 1080,
+   "h": 1350,
+   "src": "parts/annual-rays.webp"
+  },
+  {
+   "id": "annual-face",
+   "name": "King Puck",
+   "w": 920,
+   "h": 920,
+   "src": "parts/annual-face.webp"
+  },
+  {
+   "id": "annual-king",
+   "name": "King Puck headline",
+   "w": 1000,
+   "h": 585,
+   "src": "parts/annual-king.webp"
+  },
+  {
+   "id": "annual-meet",
+   "name": "Meet",
+   "w": 514,
+   "h": 367,
+   "src": "parts/annual-meet.webp"
+  },
+  {
+   "id": "annual-mascot",
+   "name": "Our new club mascot",
+   "w": 900,
+   "h": 352,
+   "src": "parts/annual-mascot.webp"
+  },
+  {
+   "id": "annual-light",
+   "name": "Sun on ivory paper",
+   "w": 1080,
+   "h": 1350,
+   "src": "parts/annual-light.webp"
+  },
+  {
+   "id": "annual-front",
+   "name": "Puck Fair · Front",
+   "w": 568,
+   "h": 981,
+   "src": "parts/annual-front.webp"
+  },
+  {
+   "id": "annual-back",
+   "name": "Puck Fair · Back",
+   "w": 562,
+   "h": 981,
+   "src": "parts/annual-back.webp"
+  },
+  {
+   "id": "annual-puck-fair",
+   "name": "Puck Fair",
+   "w": 706,
+   "h": 373,
+   "src": "parts/annual-puck-fair.webp"
+  },
+  {
+   "id": "annual-road-suit",
+   "name": "Our new road suit",
+   "w": 596,
+   "h": 181,
+   "src": "parts/annual-road-suit.webp"
   }
  ],
  "plates": {
@@ -3364,6 +3600,236 @@ const collection = {
      "align": "Left",
      "color": "#fff4d8",
      "bg": "#fff4d8"
+    }
+   ]
+  },
+  "goat-year-cover": {
+   "name": "Cover · Year of the Goat",
+   "w": 1080,
+   "h": 1920,
+   "bg": "#f9f1d9",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "annual-sunrise",
+     "name": "Two riders at dawn",
+     "x": 540,
+     "y": 1049.111111111111,
+     "w": 1190,
+     "h": 2115.5555555555557,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "annual-above",
+     "name": "King Puck above the name",
+     "x": 541.16,
+     "y": 513.85,
+     "w": 368.28,
+     "h": 542.5,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-digits",
+     "name": "2027 · wheel",
+     "x": 538.065,
+     "y": 907.3224999999999,
+     "w": 966.7900000000001,
+     "h": 425.425,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-headline",
+     "name": "Year of the Goat",
+     "x": 541.3375,
+     "y": 1226.625,
+     "w": 883.575,
+     "h": 433.84000000000003,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "goat-year-sunrise": {
+   "name": "Year of the Goat",
+   "w": 1080,
+   "h": 1350,
+   "bg": "#f9f1d9",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "annual-sunrise",
+     "name": "Two riders at dawn",
+     "x": 540,
+     "y": 558.3333333333334,
+     "w": 1140,
+     "h": 2026.6666666666667,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "annual-club",
+     "name": "Club mark",
+     "x": 790.04,
+     "y": 1196.8,
+     "w": 422.96000000000004,
+     "h": 190.4,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-digits",
+     "name": "2027 · wheel",
+     "x": 531.0709999999999,
+     "y": 265.3215,
+     "w": 960.586,
+     "h": 422.69500000000005,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-headline",
+     "name": "Year of the Goat",
+     "x": 534.3225,
+     "y": 582.575,
+     "w": 877.9050000000001,
+     "h": 431.05600000000004,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "goat-year-puck": {
+   "name": "Meet King Puck",
+   "w": 1080,
+   "h": 1350,
+   "bg": "#f9f1d9",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "annual-rays",
+     "name": "Sunburst",
+     "x": 540,
+     "y": 675,
+     "w": 1080,
+     "h": 1350,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "annual-face",
+     "name": "King Puck",
+     "x": 540,
+     "y": 482,
+     "w": 920,
+     "h": 920,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-king",
+     "name": "King Puck headline",
+     "x": 540,
+     "y": 986.5,
+     "w": 1000,
+     "h": 585,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-meet",
+     "name": "Meet",
+     "x": 289,
+     "y": 823.5,
+     "w": 514,
+     "h": 367,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-mascot",
+     "name": "Our new club mascot",
+     "x": 577,
+     "y": 1186,
+     "w": 900,
+     "h": 352,
+     "angle": 0,
+     "locked": false
+    }
+   ]
+  },
+  "goat-year-suit": {
+   "name": "Puck Fair",
+   "w": 1080,
+   "h": 1350,
+   "bg": "#f9f1d9",
+   "layers": [
+    {
+     "kind": "image",
+     "src": "annual-light",
+     "name": "Sun on ivory paper",
+     "x": 540,
+     "y": 675,
+     "w": 1080,
+     "h": 1350,
+     "angle": 0,
+     "locked": true
+    },
+    {
+     "kind": "image",
+     "src": "annual-front",
+     "name": "Puck Fair · Front",
+     "x": 296,
+     "y": 834.5,
+     "w": 568,
+     "h": 981,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-back",
+     "name": "Puck Fair · Back",
+     "x": 799,
+     "y": 834.5,
+     "w": 562,
+     "h": 981,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-puck-fair",
+     "name": "Puck Fair",
+     "x": 500,
+     "y": 199.5,
+     "w": 706,
+     "h": 373,
+     "angle": 0,
+     "locked": false
+    },
+    {
+     "kind": "image",
+     "src": "annual-road-suit",
+     "name": "Our new road suit",
+     "x": 638,
+     "y": 307.5,
+     "w": 596,
+     "h": 181,
+     "angle": 0,
+     "locked": false
     }
    ]
   }
