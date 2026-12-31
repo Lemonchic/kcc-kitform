@@ -374,7 +374,11 @@ window.addEventListener('keyup',e=>{if(e.key===' ')releaseHand()});
 window.addEventListener('blur',()=>{releaseHand();endDrag()});
 function follow(){
  const hash=location.hash.slice(1);
- const id=hash==='missing-o'?'mark-above':hash==='cut-logo'?'cut-club':hash;
+ const reveal=find(collection.reveal);
+ // Keep old film shares working without introducing duplicate cards.
+ const links=new Map([['paper-crown',reveal?.id],['paper-cover',reveal?.cover],['launch',reveal?.group],
+  ['missing-o','mark-above'],['cut-logo','cut-club']]);
+ const id=links.get(hash)||hash;
  if(collection.categories.some(q=>q[0]===id)||collection.groups.some(g=>g.id===id)||(id==='added'&&state.local.length)){if(view.open)view.close();select(id);return}
  const a=find(id);if(a)show(a,false);else if(view.open)view.close();else if(state.filter!=='all'||id==='added')select('all')
 }

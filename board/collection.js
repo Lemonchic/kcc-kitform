@@ -9,10 +9,6 @@ const collection = {
    "2027"
   ],
   [
-   "launch",
-   "Paper Crown"
-  ],
-  [
    "marks",
    "Logos"
   ],
@@ -54,11 +50,6 @@ const collection = {
   {
    "id": "goat-year",
    "name": "2027 · Year of the Goat",
-   "cols": 4
-  },
-  {
-   "id": "launch",
-   "name": "Paper Crown",
    "cols": 4
   },
   {
@@ -275,34 +266,9 @@ const collection = {
    ]
   },
   {
-   "id": "paper-crown",
-   "name": "Paper Crown",
-   "group": "launch",
-   "src": "media/crown.mp4",
-   "revision": "62b8f1956d35",
-   "master": "https://github.com/Lemonchic/kcc-kitform/releases/download/paper-routes-8/Killorglin-Paper-Crown.mp4",
-   "preview": "thumb/paper-crown.webp",
-   "w": 1080,
-   "h": 1920,
-   "aspect": "4/5",
-   "detail": "Club reveal",
-   "format": "MP4",
-   "length": "0:24",
-   "kind": "film",
-   "post": "new-look",
-   "cover": "paper-cover",
-   "keywords": "new club logo Puck Fair jersey mascot suit kit King Puck Kerry reveal new look eye print reflection",
-   "note": "A pencil crown turns to gold between the horns. Watch King Puck jump from the back of the Puck Fair suit to the club name. Two torn white paper arrows point down the lane. Original music by the club studio, On the Rivet.",
-   "alt": "A reflection of three riders leads to King Puck and the front and back of the club road suit. Play Paper Crown.",
-   "tags": [
-    "facebook"
-   ],
-   "object": "crown"
-  },
-  {
    "id": "new-look",
    "name": "A new look",
-   "group": "launch",
+   "group": "facebook",
    "src": "media/KCC-01-A-New-Look.png",
    "preview": "thumb/new-look.webp",
    "format": "PNG",
@@ -312,7 +278,7 @@ const collection = {
    "layered": true,
    "alt": "King Puck fills the back of the green, black and yellow Puck Fair road suit beside our new club logo.",
    "keywords": "Facebook carousel new club identity kit King Puck jersey",
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "note": "King Puck fills the back of the green, black and yellow Puck Fair road suit beside our new club logo.",
    "caption": "There’s a new face in the bunch. 👑\n\nMeet King Puck, the new mascot of Killorglin Cycling Club. He’s perched above our name on the new club badge and riding on the back of our Puck Fair road suit.\n\nSit on our wheel and you’ll see him looking straight at you. Pull alongside and you’ll spot his eye on the yellow sleeve, too.\n\nWho’s telling him it’s his turn on the front?",
    "extras": [
@@ -328,7 +294,7 @@ const collection = {
   {
    "id": "meet-puck",
    "name": "Meet King Puck",
-   "group": "launch",
+   "group": "facebook",
    "src": "media/KCC-02-Meet-King-Puck.png",
    "preview": "thumb/meet-puck.webp",
    "format": "PNG",
@@ -338,7 +304,7 @@ const collection = {
    "layered": true,
    "alt": "Our crowned goat mascot in a yellow sun with green paper rays.",
    "keywords": "Facebook carousel new club identity kit King Puck jersey",
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "note": "Our crowned goat mascot in a yellow sun with green paper rays.",
    "tags": [
     "facebook"
@@ -347,7 +313,7 @@ const collection = {
   {
    "id": "road-suit",
    "name": "Puck Fair",
-   "group": "launch",
+   "group": "facebook",
    "src": "media/KCC-03-Puck-Fair.png",
    "preview": "thumb/road-suit.webp",
    "format": "PNG",
@@ -357,7 +323,7 @@ const collection = {
    "layered": true,
    "alt": "The club road suit from the front and back. The crowned goat on the back also appears in the pattern on the yellow sleeves.",
    "keywords": "Facebook carousel new club identity kit King Puck jersey",
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "note": "The club road suit from the front and back. The crowned goat on the back also appears in the pattern on the yellow sleeves.",
    "tags": [
     "facebook"
@@ -1005,7 +971,7 @@ const collection = {
    "note": "King Puck wears his gold crown in front of a burst of green and yellow.",
    "alt": "King Puck wears his gold crown in front of a burst of green and yellow.",
    "object": "crown",
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "tags": [
     "facebook"
    ],
@@ -1436,7 +1402,7 @@ const collection = {
    "aspect": "4/5",
    "bg": "#efeada",
    "keywords": "suit club kit road Puck Fair sleeve eye King Puck chequer",
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Puck Fair",
    "tags": [
     "cutouts"
@@ -1454,7 +1420,7 @@ const collection = {
    "aspect": "4/5",
    "bg": "#efeada",
    "keywords": "suit club kit road Puck Fair sleeve eye King Puck chequer",
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Puck Fair",
    "tags": [
     "cutouts"
@@ -1472,7 +1438,7 @@ const collection = {
    "aspect": "4/5",
    "bg": "#efeada",
    "keywords": "suit club kit road Puck Fair sleeve eye King Puck chequer",
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Puck Fair",
    "tags": [
     "cutouts"
@@ -1490,7 +1456,7 @@ const collection = {
    "aspect": "4/5",
    "bg": "#efeada",
    "keywords": "suit club kit road Puck Fair sleeve eye King Puck chequer",
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Puck Fair",
    "tags": [
     "cutouts"
@@ -1650,7 +1616,7 @@ const collection = {
    "keywords": "yellow green jersey cyclist modern racing bicycle sprite sticker Sunday",
    "detail": "Transparent rider",
    "alt": "A single rider in a green jersey, yellow sleeves and a white helmet banks through a bend.",
-   "note": "A rider study for Paper Crown. Place this transparent cutting over a road.",
+   "note": "A rider study for the club reveal. Place this transparent cutting over a road.",
    "tags": [
     "cutouts"
    ]
@@ -1829,7 +1795,7 @@ const collection = {
    "format": "PNG",
    "w": 1493,
    "h": 640,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "2.08",
    "bg": "#eae7dc",
    "detail": "Letterpress",
@@ -1849,13 +1815,13 @@ const collection = {
    "format": "PNG",
    "w": 1493,
    "h": 640,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "2.08",
    "bg": "#eae7dc",
    "detail": "Letterpress",
    "alt": "We’ve got something new. Black ink on torn ivory paper.",
    "keywords": "torn paper launch lettering cutout announcement introduction end card comments press film ink ivory",
-   "note": "A transparent paper cutting from Paper Crown. Add it to the board or download the PNG.",
+   "note": "A transparent paper cutting from the club reveal. Add it to the board or download the PNG.",
    "tags": [
     "cutouts"
    ]
@@ -1869,13 +1835,13 @@ const collection = {
    "format": "PNG",
    "w": 1493,
    "h": 640,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "2.08",
    "bg": "#eae7dc",
    "detail": "Letterpress",
    "alt": "What do you think? Black ink on torn yellow paper.",
    "keywords": "torn paper launch lettering cutout announcement introduction end card comments press film ink yellow",
-   "note": "A transparent paper cutting from Paper Crown. Add it to the board or download the PNG.",
+   "note": "A transparent paper cutting from the club reveal. Add it to the board or download the PNG.",
    "tags": [
     "cutouts"
    ]
@@ -1889,13 +1855,13 @@ const collection = {
    "format": "PNG",
    "w": 1493,
    "h": 640,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "2.08",
    "bg": "#eae7dc",
    "detail": "Letterpress",
    "alt": "Let us know in the comments below. Black ink on torn ivory paper.",
    "keywords": "torn paper launch lettering cutout announcement introduction end card comments press film ink ivory",
-   "note": "A transparent paper cutting from Paper Crown. Add it to the board or download the PNG.",
+   "note": "A transparent paper cutting from the club reveal. Add it to the board or download the PNG.",
    "tags": [
     "cutouts"
    ]
@@ -1909,13 +1875,13 @@ const collection = {
    "format": "PNG",
    "w": 1313,
    "h": 736,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "1.72",
    "bg": "#ece8da",
-   "detail": "Paper Crown",
+   "detail": "Club reveal",
    "alt": "Gold lettering on rough black newsprint. We’ve got something new.",
    "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
-   "note": "A transparent cutting from Paper Crown. Gold lettering on rough black newsprint.",
+   "note": "A transparent cutting from the club reveal. Gold lettering on rough black newsprint.",
    "tags": [
     "cutouts"
    ]
@@ -1929,13 +1895,13 @@ const collection = {
    "format": "PNG",
    "w": 1248,
    "h": 831,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "1.72",
    "bg": "#084b30",
-   "detail": "Paper Crown",
+   "detail": "Club reveal",
    "alt": "A question brushed in yellow paint. What do you think?",
    "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
-   "note": "A transparent cutting from Paper Crown. A question brushed in yellow paint.",
+   "note": "A transparent cutting from the club reveal. A question brushed in yellow paint.",
    "tags": [
     "cutouts"
    ]
@@ -1949,13 +1915,13 @@ const collection = {
    "format": "PNG",
    "w": 1344,
    "h": 756,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "1.72",
    "bg": "#23704d",
-   "detail": "Paper Crown",
+   "detail": "Club reveal",
    "alt": "Black type on torn ivory paper. Let us know in the comments below.",
    "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
-   "note": "A transparent cutting from Paper Crown. Black type on torn ivory paper.",
+   "note": "A transparent cutting from the club reveal. Black type on torn ivory paper.",
    "tags": [
     "cutouts"
    ]
@@ -1969,13 +1935,13 @@ const collection = {
    "format": "PNG",
    "w": 1248,
    "h": 831,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "1.72",
    "bg": "#084b30",
-   "detail": "Paper Crown",
+   "detail": "Club reveal",
    "alt": "Two lines of white pencil point down the page. Down here",
    "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
-   "note": "A transparent cutting from Paper Crown. Two lines of white pencil point down the page.",
+   "note": "A transparent cutting from the club reveal. Two lines of white pencil point down the page.",
    "tags": [
     "cutouts"
    ]
@@ -1989,13 +1955,13 @@ const collection = {
    "format": "PNG",
    "w": 1248,
    "h": 831,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "1.72",
    "bg": "#084b30",
-   "detail": "Paper Crown",
+   "detail": "Club reveal",
    "alt": "A three-point crown drawn in yellow wax pencil. Spot the crown",
    "keywords": "hand drawn marker pencil crown ink lettering club reel launch answer Paper Crown",
-   "note": "A transparent cutting from Paper Crown. A three-point crown drawn in yellow wax pencil.",
+   "note": "A transparent cutting from the club reveal. A three-point crown drawn in yellow wax pencil.",
    "tags": [
     "cutouts"
    ]
@@ -2009,13 +1975,13 @@ const collection = {
    "format": "PNG",
    "w": 1248,
    "h": 831,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "1.72",
    "bg": "#043323",
-   "detail": "Paper Crown",
+   "detail": "Club reveal",
    "alt": "A bright lemon question for the darker sky. What do you think? · Lemon",
    "keywords": "hand drawn red pencil ink lettering film comments question answer Paper Crown",
-   "note": "A transparent cutting from Paper Crown. A bright lemon question for the darker sky.",
+   "note": "A transparent cutting from the club reveal. A bright lemon question for the darker sky.",
    "tags": [
     "cutouts"
    ]
@@ -2029,13 +1995,13 @@ const collection = {
    "format": "PNG",
    "w": 5376,
    "h": 3584,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "1.5",
    "bg": "#101811",
-   "detail": "Paper Crown",
+   "detail": "Club reveal",
    "alt": "Two arrows torn from white paper point down and inwards against black. Folds cross the shafts and tips.",
    "keywords": "Paper Crown white paper arrows closing scene comment invitation down here torn edges creases",
-   "note": "Two torn scraps from the last shot of Paper Crown. Keep the folds visible when you lift the white arrows off the black backing.",
+   "note": "Two torn paper arrows point down the page in the final shot of Year of the Goat.",
    "tags": [
     "motion"
    ],
@@ -2050,13 +2016,13 @@ const collection = {
    "format": "PNG",
    "w": 1248,
    "h": 831,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "aspect": "1.72",
    "bg": "#f1e7c7",
-   "detail": "Paper Crown",
+   "detail": "Club reveal",
    "alt": "Two strokes of red pencil point down the page. Down here · Red",
    "keywords": "hand drawn red pencil ink lettering film comments question answer Paper Crown",
-   "note": "Earlier pencil study for Paper Crown. The film now uses the white paper arrows.",
+   "note": "A pencil study. The release uses white paper arrows.",
    "tags": [
     "cutouts"
    ]
@@ -2070,11 +2036,11 @@ const collection = {
    "format": "PNG",
    "w": 3264,
    "h": 5824,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Closing illustration",
    "alt": "Three cyclists in yellow jerseys ride into the hills on a winding road between banks of orange flowers.",
    "keywords": "hills road closing cyclists Kerry illustration yellow jerseys Paper Crown",
-   "note": "The final print in Paper Crown. The bend in the road leads the eye down to three yellow jerseys as the sheet of paper rolls away.",
+   "note": "A study for the closing scene. The bend in the road leads the eye down to three yellow jerseys.",
    "tags": [
     "prints"
    ],
@@ -2089,11 +2055,11 @@ const collection = {
    "format": "JPG",
    "w": 1512,
    "h": 2688,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Scene artwork",
    "alt": "Three cyclists in the valley below a bottle-green sky.",
    "keywords": "mountain landscape hills cycling rider Kerry sun valley backdrop sky closing comments green",
-   "note": "An early study for Paper Crown. The valley sits beneath a bottle-green sky.",
+   "note": "An early study for the reveal. The valley sits beneath a bottle-green sky.",
    "tags": [
     "prints"
    ]
@@ -2107,7 +2073,7 @@ const collection = {
    "format": "PNG",
    "w": 3264,
    "h": 5824,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Scene artwork",
    "alt": "A green and white road winds between yellow fields and dark green hills.",
    "keywords": "Puck Fair landscape valley mountains grass poster green and yellow hills illustration cycling road checkers ride",
@@ -2125,11 +2091,11 @@ const collection = {
    "format": "PNG",
    "w": 3264,
    "h": 5824,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Scene artwork",
    "alt": "Three cyclists ride downhill through green and gold hills below a broad green sky.",
    "keywords": "Puck Fair landscape valley mountains grass poster green and yellow hills illustration cycling road checkers ride",
-   "note": "The first valley study for Paper Crown. Look for three riders on the crest of the road.",
+   "note": "The first valley study. Look for three riders on the crest of the road.",
    "tags": [
     "prints"
    ]
@@ -2143,11 +2109,11 @@ const collection = {
    "format": "PNG",
    "w": 1080,
    "h": 1920,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Film still",
    "keywords": "reel print reflection mirrored glasses amber helmet cycling bunch Kerry",
    "alt": "Three riders on a road through green hills are reflected in an amber cycling lens.",
-   "note": "The opening reflection from Paper Crown. The full-height PNG has no lettering.",
+   "note": "An earlier opening study, seen through the rider’s glasses. The full-height PNG has no lettering.",
    "tags": [
     "prints"
    ]
@@ -2161,11 +2127,11 @@ const collection = {
    "format": "PNG",
    "w": 1080,
    "h": 1920,
-   "film": "paper-crown",
+   "film": "year-of-the-goat",
    "detail": "Film still",
    "keywords": "road Kerry lake hills green mountains closing",
    "alt": "An ivory road winds through green Kerry hills below a flash of orange water.",
-   "note": "The closing landscape of Paper Crown without the club mark or lettering.",
+   "note": "An earlier logo backdrop without the club mark or lettering.",
    "tags": [
     "prints"
    ]
@@ -2182,7 +2148,7 @@ const collection = {
    "detail": "Study",
    "keywords": "reel print Kerry sunrise sun sprint rider bank road pass",
    "alt": "A green and yellow rider banks into a bend below the rising orange sun.",
-   "note": "A rider study for Paper Crown, set on the pass at sunrise.",
+   "note": "A rider study for the club reveal, set on the pass at sunrise.",
    "tags": [
     "prints"
    ]
@@ -2419,21 +2385,6 @@ const collection = {
    "note": "The crowned goat and Killorglin Cycling Club name sit above 2027. Two riders approach the crest of the road at sunrise.",
    "tags": [
     "goat-year"
-   ]
-  },
-  {
-   "id": "paper-cover",
-   "name": "Paper Crown · Cover",
-   "group": "posters",
-   "src": "media/KCC-Paper-Crown-Cover.png",
-   "preview": "thumb/paper-cover.webp",
-   "format": "PNG",
-   "w": 1080,
-   "h": 1920,
-   "film": "paper-crown",
-   "keywords": "Puck Fair new club identity logo mascot jersey",
-   "tags": [
-    "launch"
    ]
   },
   {
@@ -2679,6 +2630,13 @@ const collection = {
    "src": "parts/missing-o.png",
    "w": 1760,
    "h": 1190
+  },
+  {
+   "id": "paper-cover",
+   "name": "Original cover",
+   "src": "parts/paper-cover.png",
+   "w": 1080,
+   "h": 1920
   }
  ],
  "pieces": [
@@ -3833,5 +3791,6 @@ const collection = {
     }
    ]
   }
- }
+ },
+ "reveal": "year-of-the-goat"
 };
