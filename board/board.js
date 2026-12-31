@@ -351,7 +351,13 @@ by('copyCaption').onclick=async()=>{
 };
 by('prev').onclick=()=>step(-1);by('next').onclick=()=>step(1);
 by('share').onclick=async()=>{try{await navigator.clipboard.writeText(linkFor(state.focus));say('Link copied.')}catch{window.prompt('Copy this link',linkFor(state.focus))}};
-view.addEventListener('close',()=>{if(view.open)return;by('media').replaceChildren();state.focus=null;routeTo(null)});
+view.addEventListener('close',()=>{
+ if(view.open)return;
+ // Dialog close is queued. A new shared URL may already be awaiting hashchange.
+ const current=state.focus;
+ by('media').replaceChildren();state.focus=null;
+ if(current&&location.hash==='#'+encodeURIComponent(current.id))routeTo(null)
+});
 document.addEventListener('keydown',e=>{
  if(e.target.matches('input,textarea,select')){if(e.key==='Escape'&&e.target.id==='query')select(state.filter);return}
  if(view.open&&!by('confirm').open&&!by('caption').open){
